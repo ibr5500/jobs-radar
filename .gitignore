@@ -1,0 +1,25 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and environment-variable files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.idea/
+.vscode/
+
+# Raw data file
+/data/raw/ # ignore raw data files, as they are large and can be downloaded from the source
