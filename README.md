@@ -20,7 +20,7 @@ An end-to-end ETL and exploratory data analytics pipeline built with **DuckDB**,
 
 4. **Country-Tier Salary Normalization (`Section 6`)**
    - Converts `salary_min` and `salary_max` to annual USD using static FX rates (`fx_to_usd`) and pay-period multipliers (`PERIOD_MULT`).
-   - Infers missing pay periods (`year`, `month`, `hour`) only when a single candidate period falls plausibly inside country-tier annual USD bounds (`high`, `gulf`, `upper_mid`, `lower_mid`, `low`, `default`).
+   - Infers missing pay periods (`year`, `month`, `hour`) only when a single candidate period falls plausibly inside country-tier annual USD bounds (`high`, `upper_mid`, `lower_mid`, `low`, `default`).
 
 5. **Benchmark Gap Analysis, Checkpoint & Sanity Checks (`Sections 7–9`)**
    - Compares extracted description skill frequencies against the 2026 role-skills benchmark (`skills-2026-by-role.csv`, cached locally in `data/interim/benchmark_skills_by_role.csv`) in `data/outputs/benchmark_gap.csv` without polluting posting-level `skills`.
