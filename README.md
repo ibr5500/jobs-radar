@@ -1,110 +1,94 @@
-# Jobs Radar
+# Global Tech & Data Hiring Intelligence
 
-A repeatable data and AI jobs intelligence project for Saudi Arabia.
+An end-to-end ETL and exploratory data analytics pipeline built with **DuckDB**, **pandas**, and **NumPy** to process ~8.8M global job postings, filter non-technical and guard/physical-security noise, extract technical skills from job descriptions, normalize salaries across countries and pay periods, and generate reproducible summary tables.
 
-## Project Brief
+---
 
-Jobs Radar analyzes real job postings to show employers' most-requested skills, locations, experience levels, and monthly hiring patterns for Data Analyst, Data Scientist, and ML/AI Engineer roles.
+## Pipeline Overview (`01_cleaning_eda_v2.ipynb`)
 
-The project collects and cleans at least 400 postings, extracts and validates relevant skills, and turns the results into an accessible dashboard and a concise written report.
+1. **Title Filtering & Audit (`Section 2`)**
+   - Uses non-alphanumeric boundary regexes (`bnd`) in DuckDB SQL to keep relevant tech/data/IT roles while applying **hard exclusions** (e.g., data entry, retail sales, cashiers) and **soft exclusions with rescue anchors** (e.g., retaining *Data Engineer – Manufacturing* or *Chief Information Security Officer*, while dropping non-infosec guard/officer titles).
+   - Exports a title-filter breakdown to `data/outputs/title_filter_audit.csv` and runs unit tests on title rules.
 
-## Problem It Solves
+2. **Single-Pass Skill Extraction (`Section 3`)**
+   - Scans `data/raw/all.parquet` once to filter titles and extract description-level skills (`skills` list column and `skill_count`) without merging benchmark skills into individual postings.
+   - Uses case-sensitive context patterns for ambiguous terms (`R`, `Go`, `Spark`, `RAG`, `SAS`) alongside literal pre-checks and regex rules for other skills, verified by unit tests.
 
-Job seekers and graduates often lack a clear, data-based view of employer demand. They may spend time learning skills that are rarely requested, while universities, trainers, recruiters, and policy teams also have limited evidence about the Saudi data and AI labor market.
+3. **SQL & Pandas Deduplication (`Sections 4–5`)**
+   - Deduplicates first by `global_id` and then by normalized business key (`company` + `title` + `location`), using window ordering (`ROW_NUMBER`) that prefers records containing salary bounds and a job description.
+   - Filters to ASCII/English titles and tags `role_family`, `role_detail` (splitting out Data Analyst, BI/Reporting, Business/Systems Analyst, Data Engineer, Data Scientist, and ML/AI Engineer), `seniority` (including `Mid-level` and separating PM/program roles from `Lead / Manager`), and `work_mode` (preserving missing values as `Unknown`).
 
-Jobs Radar replaces guesswork with a visible, repeatable view of real posting data.
+4. **Country-Tier Salary Normalization (`Section 6`)**
+   - Converts `salary_min` and `salary_max` to annual USD using static FX rates (`fx_to_usd`) and pay-period multipliers (`PERIOD_MULT`).
+   - Infers missing pay periods (`year`, `month`, `hour`) only when a single candidate period falls plausibly inside country-tier annual USD bounds (`high`, `gulf`, `upper_mid`, `lower_mid`, `low`, `default`).
 
-## Who Needs It
+5. **Benchmark Gap Analysis, Checkpoint & Sanity Checks (`Sections 7–9`)**
+   - Compares extracted description skill frequencies against the 2026 role-skills benchmark (`skills-2026-by-role.csv`, cached locally in `data/interim/benchmark_skills_by_role.csv`) in `data/outputs/benchmark_gap.csv` without polluting posting-level `skills`.
+   - Saves the cleaned dataset to `data/processed/clean_data_jobs.parquet` and enforces automated `assert` sanity checks across uniqueness, skill validity, guard-title removal, salary bounds, and disclosure rates.
 
-- Job seekers and recent graduates
-- University career offices
-- Training providers and bootcamps
-- Recruiters and hiring teams
-- Policymakers and organizations tracking digital talent
+6. **Analytics Summaries & Role / Regional Slices (`Sections 10–15`)**
+   - Generates summary tables and CSV exports in `data/outputs/`, enforcing a minimum sample threshold (`MIN_N = 30`) before displaying salary medians and using postings with descriptions as the skill-share denominator.
+   - Includes dedicated deep-dives for **Data Analyst** and **Data Scientist** roles plus a **Saudi / GCC** slice check.
 
-## Business Requirements
+---
 
-1. Answer key labor-market questions from real Saudi job postings.
-2. Provide a dashboard that a non-technical user can understand in about two minutes.
-3. Build a repeatable pipeline that can be refreshed monthly.
-4. Document the source, methodology, coverage, and limitations of the data.
+## Repository Structure
 
-## Questions Answered
+```text
+.
+├── 01_cleaning_eda_v2.ipynb          # Main ETL & EDA pipeline
+├── data/
+│   ├── raw/                          # Source data (e.g., all.parquet) — gitignored
+│   ├── interim/                      # Intermediate Parquets & cached benchmark — gitignored
+│   ├── processed/                    # clean_data_jobs.parquet — gitignored
+│   └── outputs/                      # Summary CSVs & audit tables
+│       ├── title_filter_audit.csv
+│       ├── benchmark_gap.csv
+│       ├── data_funnel.csv
+│       ├── summary_by_role_family.csv
+│       ├── salary_top5_countries_by_role.csv
+│       ├── salary_by_seniority.csv
+│       ├── salary_by_work_mode.csv
+│       ├── salary_by_role_detail.csv
+│       ├── skills_summary.csv
+│       ├── top10_jobs_by_seniority.csv
+│       ├── top10_skills_by_role_family.csv
+│       ├── data_analyst_skills.csv
+│       ├── data_analyst_salary_by_country.csv
+│       ├── data_scientist_skills.csv
+│       ├── data_scientist_salary_by_country.csv
+│       └── gcc_slice_check.csv
+└── README.md
+```
 
-- **Q1:** Which skills appear most for Data Analyst, Data Scientist, and ML/AI Engineer roles?
-- **Q2:** Which cities have the most openings?
-- **Q3:** What share of roles are entry or junior level?
-- **Q4:** How does demand for key skills change over the collected months?
-- **Q5:** Which skills are commonly requested together, such as SQL with Power BI?
+---
 
-## Success Criteria
+## Methodology Notes & Limitations
 
-- At least 400 cleaned and deduplicated job postings
-- Skill-extraction accuracy of at least 85% on a hand-checked sample of 30 postings
-- A 3-page dashboard published with a public link
-- 3–5 written insights, each paired with a recommendation
-- A final report published alongside the project
+- **Title-based role classification:** `role_family`, `role_detail`, and `seniority` are derived from job title patterns rather than standardized taxonomy codes.
+- **Salary disclosure bias:** Salary metrics reflect only the subset of postings with valid, country-bounded compensation data (~6.9% of cleaned postings) and should not be interpreted as market-wide pay for undisclosed roles.
+- **Static FX & benchmark snapshot:** Currency conversion uses a static `fx_to_usd` lookup table (record the rate date before final reporting), and role-skill comparisons rely on the external 2026 role-skills benchmark.
+- **Work mode missingness:** Missing `workplace_type` values remain `Unknown` rather than defaulting to `On-Site`.
 
-## Planned Deliverables
+---
 
-- Data collection and cleaning pipeline
-- Standardized, deduplicated posting dataset
-- Skill extraction results with validation notes
-- Public, 3-page dashboard
-- Written analysis and final report
-- Methodology and data-limitations documentation
+## Acknowledgements
 
-## Recommended Dashboard Structure
+### Data Sources
 
-1. **Market overview:** Total postings, role mix, city coverage, and role-level distribution
-2. **Skills analysis:** Most-requested skills by role and co-occurring skill pairs
-3. **Hiring trends:** Monthly demand and changes in key skills
+- **Global Job Postings Dataset (`all.parquet`):** Sourced from the project's raw global job postings dataset (~8.8M postings). Please include the exact dataset source, collection period, and licensing terms here before public distribution.
+- **2026 Role-Skills Benchmark (`skills-2026-by-role.csv`):** Sourced via Hugging Face (`yash2111/most-in-demand-skills-2026`) and used strictly as an external comparison/gap reference rather than injected into individual job postings.
 
-## Proposed Insights Format
+### Technologies and Libraries
 
-For each insight:
+- **DuckDB:** High-performance analytical SQL engine used for single-pass filtering, regex matching, window-based deduplication, and Parquet processing.
+- **pandas and NumPy:** Used for vectorized transformations, country-tier salary normalization, exploratory analytics, sanity assertions, and CSV summary exports.
+- **Jupyter and Python:** Used for interactive pipeline development, unit-testing title and skill rules, and reproducible documentation.
 
-1. State the observed result.
-2. Quantify the result.
-3. Explain the practical implication.
-4. Give one specific recommendation.
+### Reference and Disclaimer
 
-## Data and Methodology
+Static foreign-exchange conversion rates (`fx_to_usd`) are reference snapshots and should be dated in any published report. All findings reflect empirical patterns in the processed dataset rather than financial or career advice.
 
-The pipeline should extract role title, location, experience level, posting date, and relevant skills from supported sources. Data should be cleaned, normalized, deduplicated, and summarized consistently.
+## Author
 
-Skills can include technical tools and concepts such as SQL, Python, Power BI, Excel, Tableau, cloud platforms, machine learning, statistics, and communication skills. A controlled skill taxonomy and hand-checked validation sample should be used to reduce ambiguity.
-
-## Data Limitations
-
-- Results reflect the sampled postings and may not represent the entire Saudi labor market.
-- Job-posting volume is affected by source coverage, posting frequency, and how jobs are advertised.
-- Skill mentions are not a direct measure of hiring outcomes or employer salaries.
-- Titles and level labels may vary across employers and should be normalized carefully.
-- Short collection periods may not establish a reliable long-term trend.
-- Public links and source terms should be respected in all published outputs.
-
-## Refresh Process
-
-The intended monthly workflow is:
-
-1. Collect new postings from approved sources.
-2. Remove duplicates and outdated records.
-3. Normalize titles, cities, levels, dates, and skills.
-4. Re-run analysis and dashboard updates.
-5. Re-check data quality and validate a sample.
-6. Publish refreshed outputs and update the report's collection period.
-
-## Suggested Technology Stack
-
-- Python for collection, cleaning, and skill extraction
-- pandas for data preparation
-- SQL or a structured data file for storage
-- Power BI, Tableau, or a similar tool for dashboards
-- Markdown for methodology and final reporting
-
-The final implementation may use alternative tools if they produce consistent, auditable, and reproducible results.
-
-## Success Notes
-
-Success means not only meeting the posting and dashboard targets, but also producing a transparent methodology, clearly stated limitations, and actionable recommendations that users can understand.
+**Ibrahim Ahmat** on [LinkedIn](https://www.linkedin.com/in/ibrahim-ahmat/).
