@@ -1,0 +1,7 @@
+,step,rows
+0,Raw postings (all.parquet),8802119
+1,Tech titles extracted,718643
+2,After dedup on global_id,718643
+3,After dedup on company+title+location,638605
+4,After English (ASCII) title filter,581038
+5,Valid annual USD salary subset,39957

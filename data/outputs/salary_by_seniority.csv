@@ -1,0 +1,8 @@
+seniority,n,median_usd,q25_usd,q75_usd
+Executive / Head / Director,682,200000.0,140234.0,270000.0
+Staff / Principal / Architect,4279,200000.0,137500.0,249362.0
+Senior,7577,142500.0,86526.0,188000.0
+Lead / Manager,2695,120526.0,74170.0,181514.0
+Mid-level,440,105891.0,77441.0,135000.0
+Unspecified,23157,90000.0,52008.0,150000.0
+Entry / Junior / Intern,1127,57945.0,37085.0,90394.0

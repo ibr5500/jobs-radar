@@ -1,0 +1,101 @@
+role_family,skills,postings,disclosed_salary_n,median_salary_usd,role_postings_with_description,pct_of_role_postings,rank
+"AI, ML & Data Science",llm,30643,2558,156451.5,68764,44.56,1
+"AI, ML & Data Science",python,29538,2820,151670.0,68764,42.96,2
+"AI, ML & Data Science",machine learning,21654,1696,156451.5,68764,31.49,3
+"AI, ML & Data Science",aws,12792,1023,137690.0,68764,18.6,4
+"AI, ML & Data Science",azure,11414,689,106428.75,68764,16.6,5
+"AI, ML & Data Science",sql,11027,896,135318.75,68764,16.04,6
+"AI, ML & Data Science",ci/cd,10235,727,110534.0,68764,14.88,7
+"AI, ML & Data Science",statistics,9152,742,150000.0,68764,13.31,8
+"AI, ML & Data Science",pytorch,8844,902,175000.0,68764,12.86,9
+"AI, ML & Data Science",gcp,8412,642,130000.0,68764,12.23,10
+"Cloud, DevOps & Infra",aws,17722,1547,130000.0,62825,28.21,1
+"Cloud, DevOps & Infra",ci/cd,17358,1348,115890.0,62825,27.63,2
+"Cloud, DevOps & Infra",python,17322,1388,135000.0,62825,27.57,3
+"Cloud, DevOps & Infra",kubernetes,15504,1362,131451.8761,62825,24.68,4
+"Cloud, DevOps & Infra",azure,15128,1093,106618.79999999999,62825,24.08,5
+"Cloud, DevOps & Infra",linux,14242,977,103203.375,62825,22.67,6
+"Cloud, DevOps & Infra",terraform,13605,1278,130000.0,62825,21.66,7
+"Cloud, DevOps & Infra",git,11979,871,101415.59999999999,62825,19.07,8
+"Cloud, DevOps & Infra",docker,8951,758,101182.0,62825,14.25,9
+"Cloud, DevOps & Infra",gcp,8560,691,136500.0,62825,13.63,10
+Cybersecurity,python,7337,633,162500.0,45016,16.3,1
+Cybersecurity,aws,7205,711,162246.0,45016,16.01,2
+Cybersecurity,azure,6314,438,135000.0,45016,14.03,3
+Cybersecurity,linux,4443,293,110000.0,45016,9.87,4
+Cybersecurity,ci/cd,3988,359,176152.8,45016,8.86,5
+Cybersecurity,gcp,3860,376,175000.0,45016,8.57,6
+Cybersecurity,llm,3314,281,201562.0,45016,7.36,7
+Cybersecurity,kubernetes,2888,299,193930.5,45016,6.42,8
+Cybersecurity,data visualization,2492,157,104301.0,45016,5.54,9
+Cybersecurity,terraform,1996,232,185500.0,45016,4.43,10
+Data & Analytics,sql,32140,1942,105000.0,87293,36.82,1
+Data & Analytics,python,22116,1437,115000.0,87293,25.34,2
+Data & Analytics,data visualization,18262,1075,95000.0,87293,20.92,3
+Data & Analytics,power bi,13690,654,79518.625,87293,15.68,4
+Data & Analytics,etl,12134,748,108943.75,87293,13.9,5
+Data & Analytics,azure,11457,626,105247.995,87293,13.12,6
+Data & Analytics,aws,11109,720,125000.0,87293,12.73,7
+Data & Analytics,excel,9605,505,74880.0,87293,11.0,8
+Data & Analytics,statistics,9426,484,105247.995,87293,10.8,9
+Data & Analytics,databricks,8218,461,115000.0,87293,9.41,10
+"Hardware, Embedded & Robotics",python,5846,509,155000.0,28859,20.26,1
+"Hardware, Embedded & Robotics",c++,5056,458,150000.0,28859,17.52,2
+"Hardware, Embedded & Robotics",linux,3075,246,147500.0,28859,10.66,3
+"Hardware, Embedded & Robotics",git,2142,166,137500.0,28859,7.42,4
+"Hardware, Embedded & Robotics",ci/cd,1313,106,153000.0,28859,4.55,5
+"Hardware, Embedded & Robotics",excel,1107,81,91000.0,28859,3.84,6
+"Hardware, Embedded & Robotics",c#,724,46,79527.59999999999,28859,2.51,7
+"Hardware, Embedded & Robotics",machine learning,722,61,175000.0,28859,2.5,8
+"Hardware, Embedded & Robotics",sql,661,45,108250.0,28859,2.29,9
+"Hardware, Embedded & Robotics",statistics,586,36,106250.0,28859,2.03,10
+Other / Unclassified,sql,396,12,,755,52.45,1
+Other / Unclassified,python,332,11,,755,43.97,2
+Other / Unclassified,git,121,8,,755,16.03,3
+Other / Unclassified,tableau,117,2,,755,15.5,4
+Other / Unclassified,azure,107,4,,755,14.17,5
+Other / Unclassified,ci/cd,100,5,,755,13.25,6
+Other / Unclassified,aws,98,3,,755,12.98,7
+Other / Unclassified,java,93,3,,755,12.32,8
+Other / Unclassified,data visualization,90,0,,755,11.92,9
+Other / Unclassified,etl,80,2,,755,10.6,10
+"Product, Project & Design",llm,1727,211,200000.0,21568,8.01,1
+"Product, Project & Design",data visualization,1643,176,169618.8,21568,7.62,2
+"Product, Project & Design",sql,1532,189,170000.0,21568,7.1,3
+"Product, Project & Design",javascript,1308,47,85000.0,21568,6.06,4
+"Product, Project & Design",a/b testing,896,85,155000.0,21568,4.15,5
+"Product, Project & Design",machine learning,794,75,195000.0,21568,3.68,6
+"Product, Project & Design",git,778,64,136000.0,21568,3.61,7
+"Product, Project & Design",excel,740,48,107525.0,21568,3.43,8
+"Product, Project & Design",aws,716,67,162500.0,21568,3.32,9
+"Product, Project & Design",azure,616,44,137191.75,21568,2.86,10
+QA & IT Ops,python,6485,508,116842.0,36529,17.75,1
+QA & IT Ops,ci/cd,4492,296,88613.2,36529,12.3,2
+QA & IT Ops,sql,3608,221,76346.4,36529,9.88,3
+QA & IT Ops,git,3504,224,92606.0,36529,9.59,4
+QA & IT Ops,linux,3205,202,99832.7,36529,8.77,5
+QA & IT Ops,java,3086,158,78408.59999999998,36529,8.45,6
+QA & IT Ops,azure,2609,169,81262.5,36529,7.14,7
+QA & IT Ops,excel,2291,204,54982.0,36529,6.27,8
+QA & IT Ops,aws,2064,198,70596.8,36529,5.65,9
+QA & IT Ops,javascript,2016,140,74795.18,36529,5.52,10
+Software Engineering,python,37761,3493,155000.0,205821,18.35,1
+Software Engineering,java,32963,1815,109200.0,205821,16.02,2
+Software Engineering,ci/cd,30361,2278,111261.075,205821,14.75,3
+Software Engineering,sql,29403,1828,109200.0,205821,14.29,4
+Software Engineering,git,28501,2127,105000.0,205821,13.85,5
+Software Engineering,aws,27141,2603,142500.0,205821,13.19,6
+Software Engineering,javascript,25841,1705,117520.0,205821,12.56,7
+Software Engineering,azure,21378,1304,110000.0,205821,10.39,8
+Software Engineering,c#,18782,897,92712.0,205821,9.13,9
+Software Engineering,typescript,18143,2737,160000.0,205821,8.81,10
+Solutions & Field Engineering,python,3397,565,156048.0,18028,18.84,1
+Solutions & Field Engineering,aws,2751,293,165000.0,18028,15.26,2
+Solutions & Field Engineering,llm,2438,372,175000.0,18028,13.52,3
+Solutions & Field Engineering,azure,2297,271,145000.0,18028,12.74,4
+Solutions & Field Engineering,sql,1936,347,139000.0,18028,10.74,5
+Solutions & Field Engineering,gcp,1639,171,175000.0,18028,9.09,6
+Solutions & Field Engineering,ci/cd,1267,176,130010.0,18028,7.03,7
+Solutions & Field Engineering,javascript,1260,161,150500.0,18028,6.99,8
+Solutions & Field Engineering,kubernetes,1217,210,161250.0,18028,6.75,9
+Solutions & Field Engineering,typescript,1132,234,175000.0,18028,6.28,10

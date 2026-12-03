@@ -1,0 +1,71 @@
+seniority,rank,title,postings,share_of_seniority_pct,disclosed_salary_n,median_salary_usd
+Executive / Head / Director,1,Chief Information Security Officer,59,0.41,3,
+Executive / Head / Director,2,"Director, Software Engineering",45,0.31,2,
+Executive / Head / Director,3,"Senior Director of Channel Sales, AI cybersecurity, Remote",45,0.31,0,
+Executive / Head / Director,4,Chief Information Security Officer (CISO),40,0.28,4,
+Executive / Head / Director,5,Head of Security,37,0.26,10,
+Executive / Head / Director,6,Head of Trading Desk Platform (C++),37,0.26,0,
+Executive / Head / Director,7,"Director of Technical Account Management, Customer Success, Cybersecurity / DLP",36,0.25,0,
+Executive / Head / Director,8,Consumer AI Co-Founder / Head of Growth (100 % remote) (m/f/d),30,0.21,0,
+Executive / Head / Director,9,Head of Data,29,0.2,7,
+Executive / Head / Director,10,Director of Security,26,0.18,3,
+Staff / Principal / Architect,1,Staff Software Engineer,575,0.88,86,223750.0
+Staff / Principal / Architect,2,Solution Architect,562,0.86,35,95029.8
+Staff / Principal / Architect,3,Solutions Architect,459,0.7,48,155275.0
+Staff / Principal / Architect,4,Principal Software Engineer,451,0.69,21,
+Staff / Principal / Architect,5,Data Architect,403,0.62,18,
+Staff / Principal / Architect,6,Architect,316,0.48,14,
+Staff / Principal / Architect,7,Enterprise Architect,269,0.41,16,
+Staff / Principal / Architect,8,Principal Engineer,244,0.37,15,
+Staff / Principal / Architect,9,Staff Engineer,203,0.31,29,
+Staff / Principal / Architect,10,Senior Solutions Architect,182,0.28,75,118206.5
+Lead / Manager,1,Lead Software Engineer,362,0.69,27,
+Lead / Manager,2,Quality Assurance Manager,216,0.41,21,
+Lead / Manager,3,Lead Engineer,205,0.39,10,
+Lead / Manager,4,Lead Data Engineer,200,0.38,12,
+Lead / Manager,5,Software Engineering Manager,177,0.34,13,
+Lead / Manager,6,Security Manager,137,0.26,7,
+Lead / Manager,7,Lead Data Scientist,120,0.23,9,
+Lead / Manager,8,QA Manager,107,0.2,5,
+Lead / Manager,9,Lead AI Engineer,92,0.18,6,
+Lead / Manager,10,Software Development Manager,88,0.17,5,
+Senior,1,Senior Software Engineer,2366,2.12,280,179250.0
+Senior,2,Senior Data Engineer,1055,0.95,101,142500.0
+Senior,3,Senior Product Manager,893,0.8,113,170000.0
+Senior,4,Senior DevOps Engineer,590,0.53,50,123750.0
+Senior,5,Senior Data Scientist,562,0.5,44,143968.75
+Senior,6,Senior Systems Engineer,534,0.48,31,150000.0
+Senior,7,Senior Business Analyst,461,0.41,25,
+Senior,8,Senior AI Engineer,437,0.39,41,103618.75
+Senior,9,Senior Network Engineer,422,0.38,33,122500.0
+Senior,10,Senior Backend Engineer,364,0.33,67,165000.0
+Mid-level,1,Software Engineer II,272,2.65,10,
+Mid-level,2,Engineer II,108,1.05,5,
+Mid-level,3,Systems Engineer II,79,0.77,4,
+Mid-level,4,Network Engineer II,52,0.51,1,
+Mid-level,5,Data Engineer II,52,0.51,1,
+Mid-level,6,Product Manager II,48,0.47,2,
+Mid-level,7,Design Engineer II,46,0.45,4,
+Mid-level,8,Data Scientist II,46,0.45,1,
+Mid-level,9,Test Engineer II,42,0.41,0,
+Mid-level,10,Software Development Engineer II,39,0.38,1,
+Entry / Junior / Intern,1,Associate Product Manager,132,0.5,13,
+Entry / Junior / Intern,2,Software Engineering Intern,131,0.5,8,
+Entry / Junior / Intern,3,Software Engineer Intern,114,0.43,9,
+Entry / Junior / Intern,4,Junior Software Engineer,110,0.42,12,
+Entry / Junior / Intern,5,Associate Software Engineer,71,0.27,2,
+Entry / Junior / Intern,6,Associate Engineer,69,0.26,6,
+Entry / Junior / Intern,7,Junior Software Developer,62,0.24,8,
+Entry / Junior / Intern,8,Seasonal Visual Security Associate - Part Time,55,0.21,0,
+Entry / Junior / Intern,9,Junior Engineer,54,0.21,2,
+Entry / Junior / Intern,10,Junior Java Developer,50,0.19,5,
+Unspecified,1,Software Engineer,2328,0.77,325,139068.0
+Unspecified,2,Product Manager,1621,0.54,190,130030.0
+Unspecified,3,Data Engineer,1563,0.52,148,84614.88
+Unspecified,4,Business Analyst,1357,0.45,127,74880.0
+Unspecified,5,DevOps Engineer,1096,0.36,85,74761.5
+Unspecified,6,Data Scientist,1026,0.34,97,111254.4
+Unspecified,7,Systems Engineer,858,0.29,53,115000.0
+Unspecified,8,Data Analyst,853,0.28,92,73762.5
+Unspecified,9,Network Engineer,831,0.28,86,78137.72
+Unspecified,10,AI Engineer,796,0.26,121,89142.0
