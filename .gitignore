@@ -22,9 +22,9 @@ Thumbs.db
 .vscode/
 
 # Raw data file
-/data/raw/ # ignore raw data files, as they are large and can be downloaded from the source
-/data/processed/ # ignore processed data files, as they are large and can be generated from the raw data
-/data/interim/ # ignore interim data files, as they are large and can be generated from the raw data
+data/ # Ignore raw data files, they are too large to commit to GitHub. Use the data in the /data/processed folder instead. 
+
+
 
 # Temporary files
 /.tmp/
