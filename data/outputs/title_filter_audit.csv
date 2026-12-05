@@ -1,5 +1,5 @@
 outcome,n,pct
-hard exclude,10786,0.12
-kept,718643,8.16
-no tech term in title,7953788,90.36
-soft exclude (no tech anchor),118902,1.35
+hard exclude,3057,0.05
+kept,448932,6.68
+no tech term in title,6186266,92.03
+soft exclude (no tech anchor),83391,1.24

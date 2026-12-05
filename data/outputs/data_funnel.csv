@@ -1,7 +1,8 @@
-,step,rows
-0,Raw postings (all.parquet),8802119
-1,Tech titles extracted,718643
-2,After dedup on global_id,718643
-3,After dedup on company+title+location,638605
-4,After English (ASCII) title filter,581038
-5,Valid annual USD salary subset,39957
+step,rows
+Raw postings (all source rows),8802119
+Posted 2020-01-01 to today,6721646
+Tech titles extracted,448932
+After dedup on global_id,448932
+After dedup on company+title+location,418631
+After English (ASCII) title filter,391020
+Valid annual USD salary subset,39590
