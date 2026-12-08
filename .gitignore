@@ -1,0 +1,31 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and environment-variable files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.idea/
+.vscode/
+
+# Data files
+data/raw/* # Ignore raw data files, they are too large to commit to GitHub. Use the data in the /data/processed folder instead.
+data/interim/*
+data/processed/*
+
+# Temporary files
+/.tmp/
+
