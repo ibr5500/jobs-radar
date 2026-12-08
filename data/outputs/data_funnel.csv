@@ -1,6 +1,6 @@
 step,rows
 Raw postings (all source rows),8802119
-Posted 2020-01-01 to today,6721646
+Posted 2020-01-01 to 2026-11-29,6721646
 Tech titles extracted,448932
 After dedup on global_id,448932
 After dedup on company+title+location,418631

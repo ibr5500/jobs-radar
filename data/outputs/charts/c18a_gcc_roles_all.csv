@@ -1,0 +1,58 @@
+role,country_iso,n,country
+AI Engineer,AE,29,UAE
+AI Engineer,QA,3,Qatar
+AI Engineer,SA,27,Saudi Arabia
+"Cloud, DevOps & Infra",AE,150,UAE
+"Cloud, DevOps & Infra",BH,14,Bahrain
+"Cloud, DevOps & Infra",KW,12,Kuwait
+"Cloud, DevOps & Infra",OM,10,Oman
+"Cloud, DevOps & Infra",QA,48,Qatar
+"Cloud, DevOps & Infra",SA,130,Saudi Arabia
+Cybersecurity,AE,73,UAE
+Cybersecurity,KW,5,Kuwait
+Cybersecurity,OM,1,Oman
+Cybersecurity,QA,30,Qatar
+Cybersecurity,SA,61,Saudi Arabia
+Data Analyst,AE,39,UAE
+Data Analyst,BH,1,Bahrain
+Data Analyst,KW,1,Kuwait
+Data Analyst,OM,3,Oman
+Data Analyst,QA,12,Qatar
+Data Analyst,SA,40,Saudi Arabia
+Data Engineer,AE,16,UAE
+Data Engineer,QA,8,Qatar
+Data Engineer,SA,13,Saudi Arabia
+Data Scientist,AE,13,UAE
+Data Scientist,KW,1,Kuwait
+Data Scientist,QA,5,Qatar
+Data Scientist,SA,6,Saudi Arabia
+"Hardware, Embedded & Robotics",AE,58,UAE
+"Hardware, Embedded & Robotics",BH,1,Bahrain
+"Hardware, Embedded & Robotics",KW,1,Kuwait
+"Hardware, Embedded & Robotics",OM,2,Oman
+"Hardware, Embedded & Robotics",QA,12,Qatar
+"Hardware, Embedded & Robotics",SA,23,Saudi Arabia
+ML Engineer,AE,13,UAE
+ML Engineer,QA,1,Qatar
+ML Engineer,SA,7,Saudi Arabia
+"Product, Project & Design",AE,30,UAE
+"Product, Project & Design",OM,1,Oman
+"Product, Project & Design",QA,2,Qatar
+"Product, Project & Design",SA,32,Saudi Arabia
+QA & IT Ops,AE,79,UAE
+QA & IT Ops,KW,2,Kuwait
+QA & IT Ops,OM,4,Oman
+QA & IT Ops,QA,23,Qatar
+QA & IT Ops,SA,49,Saudi Arabia
+Software Engineering,AE,491,UAE
+Software Engineering,BH,3,Bahrain
+Software Engineering,KW,13,Kuwait
+Software Engineering,OM,18,Oman
+Software Engineering,QA,91,Qatar
+Software Engineering,SA,335,Saudi Arabia
+Solutions & Field Engineering,AE,77,UAE
+Solutions & Field Engineering,BH,1,Bahrain
+Solutions & Field Engineering,KW,3,Kuwait
+Solutions & Field Engineering,OM,2,Oman
+Solutions & Field Engineering,QA,13,Qatar
+Solutions & Field Engineering,SA,55,Saudi Arabia

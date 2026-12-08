@@ -1,0 +1,101 @@
+role,rank,benchmark_skill,extractable,postings_mentioning,pct_of_role_with_description
+Software Engineering,1,java,True,19648.0,13.81
+Software Engineering,2,python,True,31852.0,22.38
+Software Engineering,3,ai,False,,
+Software Engineering,4,aws,True,22042.0,15.49
+Software Engineering,5,react,True,12911.0,9.07
+Software Engineering,6,javascript,True,16024.0,11.26
+Software Engineering,7,docker,True,12198.0,8.57
+Software Engineering,8,kubernetes,True,13172.0,9.26
+Software Engineering,9,git,True,21083.0,14.82
+Software Engineering,10,sql,True,18902.0,13.28
+ML Engineer,1,python,True,4419.0,69.49
+ML Engineer,2,ai,False,,
+ML Engineer,3,machine learning,True,4805.0,75.56
+ML Engineer,4,pytorch,True,2755.0,43.32
+ML Engineer,5,tensorflow,True,1765.0,27.76
+ML Engineer,6,data science,False,,
+ML Engineer,7,aws,True,1898.0,29.85
+ML Engineer,8,sql,True,1039.0,16.34
+ML Engineer,9,deep learning,True,1939.0,30.49
+ML Engineer,10,azure,True,1181.0,18.57
+AI Engineer,1,python,True,5439.0,59.61
+AI Engineer,2,ai,False,,
+AI Engineer,3,machine learning,True,2585.0,28.33
+AI Engineer,4,pytorch,True,1154.0,12.65
+AI Engineer,5,tensorflow,True,758.0,8.31
+AI Engineer,6,data science,False,,
+AI Engineer,7,aws,True,2811.0,30.81
+AI Engineer,8,sql,True,1485.0,16.27
+AI Engineer,9,deep learning,True,625.0,6.85
+AI Engineer,10,azure,True,2330.0,25.53
+Data Scientist,1,python,True,3803.0,66.58
+Data Scientist,2,ai,False,,
+Data Scientist,3,machine learning,True,3324.0,58.19
+Data Scientist,4,pytorch,True,1026.0,17.96
+Data Scientist,5,tensorflow,True,670.0,11.73
+Data Scientist,6,data science,False,,
+Data Scientist,7,aws,True,995.0,17.42
+Data Scientist,8,sql,True,2463.0,43.12
+Data Scientist,9,deep learning,True,952.0,16.67
+Data Scientist,10,azure,True,724.0,12.68
+Data Engineer,1,python,True,5878.0,53.76
+Data Engineer,2,sql,True,7695.0,70.38
+Data Engineer,3,data engineering,False,,
+Data Engineer,4,aws,True,3557.0,32.53
+Data Engineer,5,azure,True,3486.0,31.89
+Data Engineer,6,ai,False,,
+Data Engineer,7,databricks,True,2629.0,24.05
+Data Engineer,8,spark,True,2515.0,23.0
+Data Engineer,9,snowflake,True,2399.0,21.94
+Data Engineer,10,etl,True,4277.0,39.12
+Data Analyst,1,sql,True,6663.0,37.75
+Data Analyst,2,power bi,True,3950.0,22.38
+Data Analyst,3,python,True,3805.0,21.56
+Data Analyst,4,tableau,True,2749.0,15.57
+Data Analyst,5,analytical,False,,
+Data Analyst,6,communication,False,,
+Data Analyst,7,data analysis,False,,
+Data Analyst,8,ai,False,,
+Data Analyst,9,excel,True,3875.0,21.95
+Data Analyst,10,bi,False,,
+"Cloud, DevOps & Infra",1,terraform,True,11085.0,19.47
+"Cloud, DevOps & Infra",2,devops,False,,
+"Cloud, DevOps & Infra",3,kubernetes,True,12986.0,22.8
+"Cloud, DevOps & Infra",4,aws,True,15201.0,26.69
+"Cloud, DevOps & Infra",5,python,True,15063.0,26.45
+"Cloud, DevOps & Infra",6,ci/cd pipelines,True,13946.0,24.49
+"Cloud, DevOps & Infra",7,azure,True,11806.0,20.73
+"Cloud, DevOps & Infra",8,docker,True,7137.0,12.53
+"Cloud, DevOps & Infra",9,security,False,,
+"Cloud, DevOps & Infra",10,ci/cd,True,13946.0,24.49
+Cybersecurity,1,security,False,,
+Cybersecurity,2,cybersecurity,False,,
+Cybersecurity,3,siem,False,,
+Cybersecurity,4,incident response,False,,
+Cybersecurity,5,compliance,False,,
+Cybersecurity,6,cyber security,False,,
+Cybersecurity,7,communication,False,,
+Cybersecurity,8,information security,False,,
+Cybersecurity,9,ai,False,,
+Cybersecurity,10,python,True,5335.0,17.59
+QA & IT Ops,1,testing,False,,
+QA & IT Ops,2,automation,False,,
+QA & IT Ops,3,selenium,False,,
+QA & IT Ops,4,quality assurance,False,,
+QA & IT Ops,5,jira,False,,
+QA & IT Ops,6,communication,False,,
+QA & IT Ops,7,python,True,4962.0,19.43
+QA & IT Ops,8,postman,False,,
+QA & IT Ops,9,java,True,1989.0,7.79
+QA & IT Ops,10,analytical,False,,
+"Product, Project & Design",1,ai,False,,
+"Product, Project & Design",2,product management,False,,
+"Product, Project & Design",3,communication,False,,
+"Product, Project & Design",4,leadership,False,,
+"Product, Project & Design",5,analytical,False,,
+"Product, Project & Design",6,stakeholder management,False,,
+"Product, Project & Design",7,marketing,False,,
+"Product, Project & Design",8,collaboration,False,,
+"Product, Project & Design",9,product strategy,False,,
+"Product, Project & Design",10,jira,False,,

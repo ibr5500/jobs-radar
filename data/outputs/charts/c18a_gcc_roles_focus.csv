@@ -1,0 +1,20 @@
+role,country_iso,n,country
+AI Engineer,AE,29,UAE
+AI Engineer,QA,3,Qatar
+AI Engineer,SA,27,Saudi Arabia
+Data Analyst,AE,39,UAE
+Data Analyst,BH,1,Bahrain
+Data Analyst,KW,1,Kuwait
+Data Analyst,OM,3,Oman
+Data Analyst,QA,12,Qatar
+Data Analyst,SA,40,Saudi Arabia
+Data Engineer,AE,16,UAE
+Data Engineer,QA,8,Qatar
+Data Engineer,SA,13,Saudi Arabia
+Data Scientist,AE,13,UAE
+Data Scientist,KW,1,Kuwait
+Data Scientist,QA,5,Qatar
+Data Scientist,SA,6,Saudi Arabia
+ML Engineer,AE,13,UAE
+ML Engineer,QA,1,Qatar
+ML Engineer,SA,7,Saudi Arabia

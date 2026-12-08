@@ -1,0 +1,36 @@
+seniority,role,postings,share_pct
+Entry / Junior / Intern,AI Engineer,460,17.93372319688109
+Entry / Junior / Intern,Data Analyst,1113,43.39181286549707
+Entry / Junior / Intern,Data Engineer,334,13.021442495126706
+Entry / Junior / Intern,Data Scientist,296,11.539961013645224
+Entry / Junior / Intern,ML Engineer,362,14.113060428849902
+Executive / Head / Director,AI Engineer,133,29.490022172949004
+Executive / Head / Director,Data Analyst,178,39.467849223946786
+Executive / Head / Director,Data Engineer,36,7.982261640798225
+Executive / Head / Director,Data Scientist,24,5.321507760532151
+Executive / Head / Director,ML Engineer,80,17.738359201773836
+Lead / Manager,AI Engineer,445,23.695420660276888
+Lead / Manager,Data Analyst,582,30.990415335463258
+Lead / Manager,Data Engineer,368,19.59531416400426
+Lead / Manager,Data Scientist,176,9.371671991480298
+Lead / Manager,ML Engineer,307,16.347177848775292
+Mid-level,AI Engineer,330,13.074484944532488
+Mid-level,Data Analyst,916,36.29160063391442
+Mid-level,Data Engineer,632,25.039619651347067
+Mid-level,Data Scientist,334,13.232963549920761
+Mid-level,ML Engineer,312,12.361331220285262
+Senior,AI Engineer,1598,17.373342030876277
+Senior,Data Analyst,2788,30.310937160252227
+Senior,Data Engineer,2265,24.624918460534897
+Senior,Data Scientist,1139,12.38312676668841
+Senior,ML Engineer,1408,15.307675581648184
+Staff / Principal / Architect,AI Engineer,729,33.03126415949252
+Staff / Principal / Architect,Data Analyst,224,10.149524241051202
+Staff / Principal / Architect,Data Engineer,349,15.813321250566378
+Staff / Principal / Architect,Data Scientist,341,15.450838241957406
+Staff / Principal / Architect,ML Engineer,564,25.555052106932486
+Unspecified,AI Engineer,1484,18.41191066997519
+Unspecified,Data Analyst,2808,34.83870967741935
+Unspecified,Data Engineer,1828,22.679900744416873
+Unspecified,Data Scientist,937,11.62531017369727
+Unspecified,ML Engineer,1003,12.444168734491315

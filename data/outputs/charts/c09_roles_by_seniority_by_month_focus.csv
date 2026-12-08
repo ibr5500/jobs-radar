@@ -1,0 +1,286 @@
+seniority,month_label,role,postings,n,share_pct
+Entry / Junior / Intern,2025-11,AI Engineer,8,31,25.806451612903224
+Entry / Junior / Intern,2025-12,AI Engineer,4,32,12.5
+Entry / Junior / Intern,2026-01,AI Engineer,13,103,12.62135922330097
+Entry / Junior / Intern,2026-02,AI Engineer,12,44,27.27272727272727
+Entry / Junior / Intern,2026-03,AI Engineer,11,66,16.666666666666664
+Entry / Junior / Intern,2026-04,AI Engineer,11,70,15.714285714285714
+Entry / Junior / Intern,2026-05,AI Engineer,45,125,36.0
+Entry / Junior / Intern,2026-06,AI Engineer,26,124,20.967741935483872
+Entry / Junior / Intern,2026-07,AI Engineer,61,209,29.1866028708134
+Entry / Junior / Intern,2026-08,AI Engineer,36,259,13.8996138996139
+Entry / Junior / Intern,2026-09,AI Engineer,80,536,14.925373134328357
+Entry / Junior / Intern,2026-10,AI Engineer,153,966,15.838509316770185
+Entry / Junior / Intern,2025-11,Data Analyst,10,31,32.25806451612903
+Entry / Junior / Intern,2025-12,Data Analyst,14,32,43.75
+Entry / Junior / Intern,2026-01,Data Analyst,63,103,61.165048543689316
+Entry / Junior / Intern,2026-02,Data Analyst,16,44,36.36363636363637
+Entry / Junior / Intern,2026-03,Data Analyst,27,66,40.909090909090914
+Entry / Junior / Intern,2026-04,Data Analyst,35,70,50.0
+Entry / Junior / Intern,2026-05,Data Analyst,43,125,34.4
+Entry / Junior / Intern,2026-06,Data Analyst,45,124,36.29032258064516
+Entry / Junior / Intern,2026-07,Data Analyst,79,209,37.79904306220095
+Entry / Junior / Intern,2026-08,Data Analyst,114,259,44.01544401544402
+Entry / Junior / Intern,2026-09,Data Analyst,239,536,44.58955223880597
+Entry / Junior / Intern,2026-10,Data Analyst,428,966,44.3064182194617
+Entry / Junior / Intern,2025-11,Data Engineer,4,31,12.903225806451612
+Entry / Junior / Intern,2025-12,Data Engineer,6,32,18.75
+Entry / Junior / Intern,2026-01,Data Engineer,8,103,7.766990291262135
+Entry / Junior / Intern,2026-02,Data Engineer,8,44,18.181818181818183
+Entry / Junior / Intern,2026-03,Data Engineer,3,66,4.545454545454546
+Entry / Junior / Intern,2026-04,Data Engineer,4,70,5.714285714285714
+Entry / Junior / Intern,2026-05,Data Engineer,12,125,9.6
+Entry / Junior / Intern,2026-06,Data Engineer,11,124,8.870967741935484
+Entry / Junior / Intern,2026-07,Data Engineer,28,209,13.397129186602871
+Entry / Junior / Intern,2026-08,Data Engineer,35,259,13.513513513513514
+Entry / Junior / Intern,2026-09,Data Engineer,82,536,15.298507462686567
+Entry / Junior / Intern,2026-10,Data Engineer,133,966,13.768115942028986
+Entry / Junior / Intern,2025-11,Data Scientist,5,31,16.129032258064516
+Entry / Junior / Intern,2025-12,Data Scientist,4,32,12.5
+Entry / Junior / Intern,2026-01,Data Scientist,10,103,9.70873786407767
+Entry / Junior / Intern,2026-02,Data Scientist,1,44,2.272727272727273
+Entry / Junior / Intern,2026-03,Data Scientist,8,66,12.121212121212121
+Entry / Junior / Intern,2026-04,Data Scientist,6,70,8.571428571428571
+Entry / Junior / Intern,2026-05,Data Scientist,9,125,7.199999999999999
+Entry / Junior / Intern,2026-06,Data Scientist,18,124,14.516129032258066
+Entry / Junior / Intern,2026-07,Data Scientist,25,209,11.961722488038278
+Entry / Junior / Intern,2026-08,Data Scientist,38,259,14.671814671814673
+Entry / Junior / Intern,2026-09,Data Scientist,61,536,11.380597014925373
+Entry / Junior / Intern,2026-10,Data Scientist,111,966,11.490683229813664
+Entry / Junior / Intern,2025-11,ML Engineer,4,31,12.903225806451612
+Entry / Junior / Intern,2025-12,ML Engineer,4,32,12.5
+Entry / Junior / Intern,2026-01,ML Engineer,9,103,8.737864077669903
+Entry / Junior / Intern,2026-02,ML Engineer,7,44,15.909090909090908
+Entry / Junior / Intern,2026-03,ML Engineer,17,66,25.757575757575758
+Entry / Junior / Intern,2026-04,ML Engineer,14,70,20.0
+Entry / Junior / Intern,2026-05,ML Engineer,16,125,12.8
+Entry / Junior / Intern,2026-06,ML Engineer,24,124,19.35483870967742
+Entry / Junior / Intern,2026-07,ML Engineer,16,209,7.655502392344498
+Entry / Junior / Intern,2026-08,ML Engineer,36,259,13.8996138996139
+Entry / Junior / Intern,2026-09,ML Engineer,74,536,13.805970149253731
+Entry / Junior / Intern,2026-10,ML Engineer,141,966,14.596273291925465
+Executive / Head / Director,2026-07,AI Engineer,13,34,38.23529411764706
+Executive / Head / Director,2026-08,AI Engineer,16,50,32.0
+Executive / Head / Director,2026-09,AI Engineer,30,106,28.30188679245283
+Executive / Head / Director,2026-10,AI Engineer,54,189,28.57142857142857
+Executive / Head / Director,2026-07,Data Analyst,12,34,35.294117647058826
+Executive / Head / Director,2026-08,Data Analyst,17,50,34.0
+Executive / Head / Director,2026-09,Data Analyst,48,106,45.28301886792453
+Executive / Head / Director,2026-10,Data Analyst,72,189,38.095238095238095
+Executive / Head / Director,2026-07,Data Engineer,1,34,2.941176470588235
+Executive / Head / Director,2026-08,Data Engineer,4,50,8.0
+Executive / Head / Director,2026-09,Data Engineer,6,106,5.660377358490567
+Executive / Head / Director,2026-10,Data Engineer,20,189,10.582010582010582
+Executive / Head / Director,2026-07,Data Scientist,1,34,2.941176470588235
+Executive / Head / Director,2026-08,Data Scientist,2,50,4.0
+Executive / Head / Director,2026-09,Data Scientist,5,106,4.716981132075472
+Executive / Head / Director,2026-10,Data Scientist,14,189,7.4074074074074066
+Executive / Head / Director,2026-07,ML Engineer,7,34,20.588235294117645
+Executive / Head / Director,2026-08,ML Engineer,11,50,22.0
+Executive / Head / Director,2026-09,ML Engineer,17,106,16.037735849056602
+Executive / Head / Director,2026-10,ML Engineer,29,189,15.343915343915343
+Lead / Manager,2026-03,AI Engineer,14,46,30.434782608695656
+Lead / Manager,2026-04,AI Engineer,16,55,29.09090909090909
+Lead / Manager,2026-05,AI Engineer,22,75,29.333333333333332
+Lead / Manager,2026-06,AI Engineer,22,115,19.130434782608695
+Lead / Manager,2026-07,AI Engineer,39,155,25.161290322580644
+Lead / Manager,2026-08,AI Engineer,45,209,21.5311004784689
+Lead / Manager,2026-09,AI Engineer,105,391,26.854219948849106
+Lead / Manager,2026-10,AI Engineer,166,744,22.311827956989248
+Lead / Manager,2026-03,Data Analyst,6,46,13.043478260869565
+Lead / Manager,2026-04,Data Analyst,11,55,20.0
+Lead / Manager,2026-05,Data Analyst,21,75,28.000000000000004
+Lead / Manager,2026-06,Data Analyst,42,115,36.52173913043478
+Lead / Manager,2026-07,Data Analyst,26,155,16.7741935483871
+Lead / Manager,2026-08,Data Analyst,68,209,32.535885167464116
+Lead / Manager,2026-09,Data Analyst,127,391,32.48081841432225
+Lead / Manager,2026-10,Data Analyst,253,744,34.00537634408602
+Lead / Manager,2026-03,Data Engineer,9,46,19.565217391304348
+Lead / Manager,2026-04,Data Engineer,6,55,10.909090909090908
+Lead / Manager,2026-05,Data Engineer,12,75,16.0
+Lead / Manager,2026-06,Data Engineer,25,115,21.73913043478261
+Lead / Manager,2026-07,Data Engineer,36,155,23.225806451612904
+Lead / Manager,2026-08,Data Engineer,42,209,20.095693779904305
+Lead / Manager,2026-09,Data Engineer,71,391,18.15856777493606
+Lead / Manager,2026-10,Data Engineer,145,744,19.489247311827956
+Lead / Manager,2026-03,Data Scientist,6,46,13.043478260869565
+Lead / Manager,2026-04,Data Scientist,9,55,16.363636363636363
+Lead / Manager,2026-05,Data Scientist,9,75,12.0
+Lead / Manager,2026-06,Data Scientist,7,115,6.086956521739131
+Lead / Manager,2026-07,Data Scientist,16,155,10.32258064516129
+Lead / Manager,2026-08,Data Scientist,20,209,9.569377990430622
+Lead / Manager,2026-09,Data Scientist,36,391,9.207161125319693
+Lead / Manager,2026-10,Data Scientist,64,744,8.60215053763441
+Lead / Manager,2026-03,ML Engineer,11,46,23.91304347826087
+Lead / Manager,2026-04,ML Engineer,13,55,23.636363636363637
+Lead / Manager,2026-05,ML Engineer,11,75,14.666666666666666
+Lead / Manager,2026-06,ML Engineer,19,115,16.52173913043478
+Lead / Manager,2026-07,ML Engineer,38,155,24.516129032258064
+Lead / Manager,2026-08,ML Engineer,34,209,16.267942583732058
+Lead / Manager,2026-09,ML Engineer,52,391,13.299232736572892
+Lead / Manager,2026-10,ML Engineer,116,744,15.591397849462366
+Mid-level,2025-12,AI Engineer,3,32,9.375
+Mid-level,2026-01,AI Engineer,6,53,11.320754716981133
+Mid-level,2026-02,AI Engineer,7,47,14.893617021276595
+Mid-level,2026-03,AI Engineer,6,102,5.88235294117647
+Mid-level,2026-04,AI Engineer,12,143,8.391608391608392
+Mid-level,2026-05,AI Engineer,24,99,24.242424242424242
+Mid-level,2026-06,AI Engineer,17,127,13.385826771653544
+Mid-level,2026-07,AI Engineer,36,187,19.25133689839572
+Mid-level,2026-08,AI Engineer,32,288,11.11111111111111
+Mid-level,2026-09,AI Engineer,79,534,14.794007490636703
+Mid-level,2026-10,AI Engineer,104,886,11.738148984198645
+Mid-level,2025-12,Data Analyst,8,32,25.0
+Mid-level,2026-01,Data Analyst,16,53,30.18867924528302
+Mid-level,2026-02,Data Analyst,13,47,27.659574468085108
+Mid-level,2026-03,Data Analyst,29,102,28.431372549019606
+Mid-level,2026-04,Data Analyst,63,143,44.05594405594406
+Mid-level,2026-05,Data Analyst,25,99,25.252525252525253
+Mid-level,2026-06,Data Analyst,49,127,38.582677165354326
+Mid-level,2026-07,Data Analyst,57,187,30.481283422459892
+Mid-level,2026-08,Data Analyst,94,288,32.63888888888889
+Mid-level,2026-09,Data Analyst,193,534,36.142322097378276
+Mid-level,2026-10,Data Analyst,359,886,40.51918735891648
+Mid-level,2025-12,Data Engineer,8,32,25.0
+Mid-level,2026-01,Data Engineer,14,53,26.41509433962264
+Mid-level,2026-02,Data Engineer,16,47,34.04255319148936
+Mid-level,2026-03,Data Engineer,43,102,42.15686274509804
+Mid-level,2026-04,Data Engineer,36,143,25.174825174825177
+Mid-level,2026-05,Data Engineer,15,99,15.151515151515152
+Mid-level,2026-06,Data Engineer,22,127,17.322834645669293
+Mid-level,2026-07,Data Engineer,49,187,26.203208556149733
+Mid-level,2026-08,Data Engineer,68,288,23.61111111111111
+Mid-level,2026-09,Data Engineer,124,534,23.220973782771537
+Mid-level,2026-10,Data Engineer,231,886,26.072234762979683
+Mid-level,2025-12,Data Scientist,7,32,21.875
+Mid-level,2026-01,Data Scientist,8,53,15.09433962264151
+Mid-level,2026-02,Data Scientist,4,47,8.51063829787234
+Mid-level,2026-03,Data Scientist,10,102,9.803921568627452
+Mid-level,2026-04,Data Scientist,10,143,6.993006993006993
+Mid-level,2026-05,Data Scientist,16,99,16.161616161616163
+Mid-level,2026-06,Data Scientist,21,127,16.535433070866144
+Mid-level,2026-07,Data Scientist,26,187,13.903743315508022
+Mid-level,2026-08,Data Scientist,48,288,16.666666666666664
+Mid-level,2026-09,Data Scientist,76,534,14.232209737827715
+Mid-level,2026-10,Data Scientist,103,886,11.62528216704289
+Mid-level,2025-12,ML Engineer,6,32,18.75
+Mid-level,2026-01,ML Engineer,9,53,16.9811320754717
+Mid-level,2026-02,ML Engineer,7,47,14.893617021276595
+Mid-level,2026-03,ML Engineer,14,102,13.725490196078432
+Mid-level,2026-04,ML Engineer,22,143,15.384615384615385
+Mid-level,2026-05,ML Engineer,19,99,19.19191919191919
+Mid-level,2026-06,ML Engineer,18,127,14.173228346456693
+Mid-level,2026-07,ML Engineer,19,187,10.16042780748663
+Mid-level,2026-08,ML Engineer,46,288,15.972222222222221
+Mid-level,2026-09,ML Engineer,62,534,11.610486891385769
+Mid-level,2026-10,ML Engineer,89,886,10.045146726862303
+Senior,2025-11,AI Engineer,11,103,10.679611650485436
+Senior,2025-12,AI Engineer,21,105,20.0
+Senior,2026-01,AI Engineer,34,166,20.481927710843372
+Senior,2026-02,AI Engineer,26,220,11.818181818181818
+Senior,2026-03,AI Engineer,53,296,17.905405405405407
+Senior,2026-04,AI Engineer,69,323,21.36222910216718
+Senior,2026-05,AI Engineer,74,404,18.316831683168317
+Senior,2026-06,AI Engineer,100,602,16.611295681063122
+Senior,2026-07,AI Engineer,134,773,17.335058214747736
+Senior,2026-08,AI Engineer,175,1070,16.355140186915886
+Senior,2026-09,AI Engineer,338,1874,18.036286019210245
+Senior,2026-10,AI Engineer,563,3262,17.259350091968116
+Senior,2025-11,Data Analyst,34,103,33.00970873786408
+Senior,2025-12,Data Analyst,23,105,21.904761904761905
+Senior,2026-01,Data Analyst,40,166,24.096385542168676
+Senior,2026-02,Data Analyst,55,220,25.0
+Senior,2026-03,Data Analyst,92,296,31.08108108108108
+Senior,2026-04,Data Analyst,68,323,21.052631578947366
+Senior,2026-05,Data Analyst,100,404,24.752475247524753
+Senior,2026-06,Data Analyst,146,602,24.25249169435216
+Senior,2026-07,Data Analyst,208,773,26.90815006468305
+Senior,2026-08,Data Analyst,336,1070,31.401869158878505
+Senior,2026-09,Data Analyst,573,1874,30.57630736392743
+Senior,2026-10,Data Analyst,1113,3262,34.12017167381974
+Senior,2025-11,Data Engineer,39,103,37.86407766990291
+Senior,2025-12,Data Engineer,31,105,29.523809523809526
+Senior,2026-01,Data Engineer,37,166,22.289156626506024
+Senior,2026-02,Data Engineer,84,220,38.18181818181819
+Senior,2026-03,Data Engineer,73,296,24.66216216216216
+Senior,2026-04,Data Engineer,70,323,21.671826625387
+Senior,2026-05,Data Engineer,84,404,20.792079207920793
+Senior,2026-06,Data Engineer,145,602,24.086378737541526
+Senior,2026-07,Data Engineer,193,773,24.967658473479947
+Senior,2026-08,Data Engineer,242,1070,22.61682242990654
+Senior,2026-09,Data Engineer,472,1874,25.18676627534685
+Senior,2026-10,Data Engineer,795,3262,24.371551195585532
+Senior,2025-11,Data Scientist,3,103,2.912621359223301
+Senior,2025-12,Data Scientist,12,105,11.428571428571429
+Senior,2026-01,Data Scientist,25,166,15.060240963855422
+Senior,2026-02,Data Scientist,20,220,9.090909090909092
+Senior,2026-03,Data Scientist,30,296,10.135135135135135
+Senior,2026-04,Data Scientist,48,323,14.860681114551083
+Senior,2026-05,Data Scientist,48,404,11.881188118811881
+Senior,2026-06,Data Scientist,87,602,14.451827242524917
+Senior,2026-07,Data Scientist,107,773,13.842173350582149
+Senior,2026-08,Data Scientist,145,1070,13.551401869158877
+Senior,2026-09,Data Scientist,220,1874,11.739594450373533
+Senior,2026-10,Data Scientist,394,3262,12.078479460453709
+Senior,2025-11,ML Engineer,16,103,15.53398058252427
+Senior,2025-12,ML Engineer,18,105,17.142857142857142
+Senior,2026-01,ML Engineer,30,166,18.072289156626507
+Senior,2026-02,ML Engineer,35,220,15.909090909090908
+Senior,2026-03,ML Engineer,48,296,16.216216216216218
+Senior,2026-04,ML Engineer,68,323,21.052631578947366
+Senior,2026-05,ML Engineer,98,404,24.257425742574256
+Senior,2026-06,ML Engineer,124,602,20.59800664451827
+Senior,2026-07,ML Engineer,131,773,16.946959896507117
+Senior,2026-08,ML Engineer,172,1070,16.074766355140188
+Senior,2026-09,ML Engineer,271,1874,14.461045891141943
+Senior,2026-10,ML Engineer,397,3262,12.170447578172901
+Staff / Principal / Architect,2026-01,AI Engineer,19,48,39.58333333333333
+Staff / Principal / Architect,2026-02,AI Engineer,11,59,18.64406779661017
+Staff / Principal / Architect,2026-03,AI Engineer,27,67,40.298507462686565
+Staff / Principal / Architect,2026-04,AI Engineer,16,83,19.27710843373494
+Staff / Principal / Architect,2026-05,AI Engineer,32,83,38.55421686746988
+Staff / Principal / Architect,2026-06,AI Engineer,47,151,31.125827814569533
+Staff / Principal / Architect,2026-07,AI Engineer,64,226,28.31858407079646
+Staff / Principal / Architect,2026-08,AI Engineer,77,265,29.056603773584904
+Staff / Principal / Architect,2026-09,AI Engineer,158,445,35.50561797752809
+Staff / Principal / Architect,2026-10,AI Engineer,262,735,35.64625850340136
+Staff / Principal / Architect,2026-01,Data Analyst,6,48,12.5
+Staff / Principal / Architect,2026-02,Data Analyst,4,59,6.779661016949152
+Staff / Principal / Architect,2026-03,Data Analyst,1,67,1.4925373134328357
+Staff / Principal / Architect,2026-04,Data Analyst,9,83,10.843373493975903
+Staff / Principal / Architect,2026-05,Data Analyst,6,83,7.228915662650602
+Staff / Principal / Architect,2026-06,Data Analyst,13,151,8.609271523178808
+Staff / Principal / Architect,2026-07,Data Analyst,20,226,8.849557522123893
+Staff / Principal / Architect,2026-08,Data Analyst,35,265,13.20754716981132
+Staff / Principal / Architect,2026-09,Data Analyst,39,445,8.764044943820224
+Staff / Principal / Architect,2026-10,Data Analyst,87,735,11.83673469387755
+Staff / Principal / Architect,2026-01,Data Engineer,8,48,16.666666666666664
+Staff / Principal / Architect,2026-02,Data Engineer,16,59,27.11864406779661
+Staff / Principal / Architect,2026-03,Data Engineer,6,67,8.955223880597014
+Staff / Principal / Architect,2026-04,Data Engineer,19,83,22.89156626506024
+Staff / Principal / Architect,2026-05,Data Engineer,9,83,10.843373493975903
+Staff / Principal / Architect,2026-06,Data Engineer,22,151,14.56953642384106
+Staff / Principal / Architect,2026-07,Data Engineer,32,226,14.15929203539823
+Staff / Principal / Architect,2026-08,Data Engineer,45,265,16.9811320754717
+Staff / Principal / Architect,2026-09,Data Engineer,74,445,16.629213483146067
+Staff / Principal / Architect,2026-10,Data Engineer,111,735,15.10204081632653
+Staff / Principal / Architect,2026-01,Data Scientist,7,48,14.583333333333334
+Staff / Principal / Architect,2026-02,Data Scientist,9,59,15.254237288135593
+Staff / Principal / Architect,2026-03,Data Scientist,15,67,22.388059701492537
+Staff / Principal / Architect,2026-04,Data Scientist,13,83,15.66265060240964
+Staff / Principal / Architect,2026-05,Data Scientist,15,83,18.072289156626507
+Staff / Principal / Architect,2026-06,Data Scientist,18,151,11.920529801324504
+Staff / Principal / Architect,2026-07,Data Scientist,40,226,17.699115044247787
+Staff / Principal / Architect,2026-08,Data Scientist,44,265,16.60377358490566
+Staff / Principal / Architect,2026-09,Data Scientist,65,445,14.606741573033707
+Staff / Principal / Architect,2026-10,Data Scientist,111,735,15.10204081632653
+Staff / Principal / Architect,2026-01,ML Engineer,8,48,16.666666666666664
+Staff / Principal / Architect,2026-02,ML Engineer,19,59,32.20338983050847
+Staff / Principal / Architect,2026-03,ML Engineer,18,67,26.865671641791046
+Staff / Principal / Architect,2026-04,ML Engineer,26,83,31.32530120481928
+Staff / Principal / Architect,2026-05,ML Engineer,21,83,25.301204819277107
+Staff / Principal / Architect,2026-06,ML Engineer,51,151,33.77483443708609
+Staff / Principal / Architect,2026-07,ML Engineer,70,226,30.973451327433626
+Staff / Principal / Architect,2026-08,ML Engineer,64,265,24.150943396226417
+Staff / Principal / Architect,2026-09,ML Engineer,109,445,24.49438202247191
+Staff / Principal / Architect,2026-10,ML Engineer,164,735,22.312925170068027

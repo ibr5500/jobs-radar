@@ -1,0 +1,71 @@
+seniority,skill,postings,share_pct
+Entry / Junior / Intern,python,1341,52.691552062868375
+Entry / Junior / Intern,sql,954,37.4852652259332
+Entry / Junior / Intern,machine learning,811,31.8664047151277
+Entry / Junior / Intern,llm,705,27.70137524557957
+Entry / Junior / Intern,data visualization,625,24.557956777996072
+Entry / Junior / Intern,statistics,604,23.732809430255404
+Entry / Junior / Intern,excel,467,18.349705304518665
+Entry / Junior / Intern,power bi,435,17.092337917485263
+Entry / Junior / Intern,aws,369,14.49901768172888
+Entry / Junior / Intern,git,349,13.713163064833006
+Executive / Head / Director,llm,158,35.11111111111111
+Executive / Head / Director,python,151,33.55555555555556
+Executive / Head / Director,machine learning,147,32.666666666666664
+Executive / Head / Director,sql,120,26.666666666666668
+Executive / Head / Director,statistics,98,21.777777777777775
+Executive / Head / Director,aws,96,21.333333333333336
+Executive / Head / Director,data visualization,80,17.77777777777778
+Executive / Head / Director,azure,68,15.11111111111111
+Executive / Head / Director,power bi,58,12.88888888888889
+Executive / Head / Director,tableau,54,12.0
+Lead / Manager,python,821,44.0450643776824
+Lead / Manager,sql,652,34.97854077253219
+Lead / Manager,llm,633,33.95922746781116
+Lead / Manager,machine learning,537,28.80901287553648
+Lead / Manager,aws,453,24.302575107296136
+Lead / Manager,azure,400,21.45922746781116
+Lead / Manager,data visualization,360,19.313304721030043
+Lead / Manager,ci/cd,359,19.259656652360515
+Lead / Manager,statistics,295,15.82618025751073
+Lead / Manager,gcp,261,14.00214592274678
+Mid-level,python,1333,52.8968253968254
+Mid-level,sql,1231,48.84920634920635
+Mid-level,data visualization,706,28.015873015873016
+Mid-level,machine learning,705,27.976190476190478
+Mid-level,llm,634,25.158730158730158
+Mid-level,aws,601,23.84920634920635
+Mid-level,statistics,543,21.547619047619047
+Mid-level,azure,500,19.841269841269842
+Mid-level,power bi,477,18.928571428571427
+Mid-level,etl,458,18.174603174603174
+Senior,python,5077,55.43181570040397
+Senior,sql,4121,44.993994977617646
+Senior,llm,2990,32.64548531499072
+Senior,machine learning,2631,28.725843432689157
+Senior,aws,2520,27.513920733704555
+Senior,azure,1984,21.66175346653565
+Senior,data visualization,1919,20.952069003166287
+Senior,ci/cd,1880,20.526258325144667
+Senior,statistics,1689,18.440877825090073
+Senior,gcp,1413,15.427448411398625
+Staff / Principal / Architect,python,1216,55.499771793701505
+Staff / Principal / Architect,llm,1131,51.62026471930625
+Staff / Principal / Architect,machine learning,917,41.853035143769965
+Staff / Principal / Architect,aws,674,30.762209036969416
+Staff / Principal / Architect,sql,613,27.97809219534459
+Staff / Principal / Architect,azure,420,19.169329073482427
+Staff / Principal / Architect,ci/cd,413,18.849840255591054
+Staff / Principal / Architect,pytorch,393,17.9370150616157
+Staff / Principal / Architect,statistics,364,16.61341853035144
+Staff / Principal / Architect,gcp,362,16.522136010953904
+Unspecified,python,3201,40.714830831849405
+Unspecified,sql,2582,32.84151615365047
+Unspecified,llm,1901,24.179598066649707
+Unspecified,machine learning,1711,21.762910200966676
+Unspecified,data visualization,1361,17.31111676418214
+Unspecified,azure,1221,15.530399389468327
+Unspecified,aws,1217,15.479521750190791
+Unspecified,power bi,991,12.60493513100992
+Unspecified,ci/cd,926,11.778173492749938
+Unspecified,git,884,11.243958280335791

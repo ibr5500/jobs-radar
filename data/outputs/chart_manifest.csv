@@ -1,0 +1,61 @@
+figure,title,scope
+c01a_role_share_pie_all.png,"1a. All roles: share of postings by role (every posting, including Other / Unclassified)",all
+c01a_role_share_pie_focus.png,1a. Focus roles: share of postings by role,focus
+c02_roles_by_country_all.png,2. All roles: roles by country - share of each country's postings,all
+c02_roles_by_country_focus.png,2. Focus roles: roles by country - share of each country's postings,focus
+c02a_top_countries_all.png,2a. All roles: top 15 countries by number of postings,all
+c02a_top_countries_focus.png,2a. Focus roles: top 15 countries by number of postings,focus
+c03a_roles_by_month_all.png,3a. All roles: roles by month - share of that month's postings (Nov 2025 to Oct 2026),all
+c03a_roles_by_month_focus.png,3a. Focus roles: roles by month - share of that month's postings (Nov 2025 to Oct 2026),focus
+c03b_roles_this_year_vs_last_year_all.png,"3b. All roles: role share by month - this year (Nov 2025 to Oct 2026, solid) vs last year (dashed)",all
+c03b_roles_this_year_vs_last_year_focus.png,"3b. Focus roles: role share by month - this year (Nov 2025 to Oct 2026, solid) vs last year (dashed)",focus
+c04_top15_skills_per_role_all.png,4. All roles: top 15 skills per role - % of the role's postings with a description,all
+c04_top15_skills_per_role_focus.png,4. Focus roles: top 15 skills per role - % of the role's postings with a description,focus
+c05_skills_by_month_12m_focus_data_analyst.png,5. Data Analyst: top 15 skills by month (last 12 months) - % of month's postings with a description,
+c05_skills_by_month_12m_focus_data_scientist.png,5. Data Scientist: top 15 skills by month (last 12 months) - % of month's postings with a description,
+c05_skills_by_month_12m_focus_ml_engineer.png,5. ML Engineer: top 15 skills by month (last 12 months) - % of month's postings with a description,
+c05_skills_by_month_12m_focus_ai_engineer.png,5. AI Engineer: top 15 skills by month (last 12 months) - % of month's postings with a description,
+c05_skills_by_month_12m_focus_data_engineer.png,5. Data Engineer: top 15 skills by month (last 12 months) - % of month's postings with a description,
+c05b_key_skills_by_month_all.png,5b. All roles: top 5 skills by month,all
+c05b_key_skills_by_month_focus.png,5b. Focus roles: top 5 skills by month,focus
+c06_top10_skills_by_seniority_all.png,6. All roles: skills by seniority - % of that level's postings with a description,all
+c06_top10_skills_by_seniority_focus.png,6. Focus roles: skills by seniority - % of that level's postings with a description,focus
+c07_top_skills_by_seniority_over_time_all.png,7. All roles: top skills by seniority over time - % of that level's postings with a description (by month),all
+c08a_roles_by_seniority_all.png,8a. All roles: roles by seniority - share of each level's postings,all
+c08b_role_mix_by_seniority_all.png,8b. All roles: role mix inside each seniority level,all
+c08a_roles_by_seniority_focus.png,8a. Focus roles: roles by seniority - share of each level's postings,focus
+c08b_role_mix_by_seniority_focus.png,8b. Focus roles: role mix inside each seniority level,focus
+c09_roles_by_seniority_by_month_all.png,9. All roles: roles inside each seniority level by month - % of the level's postings,all
+c09_roles_by_seniority_by_month_focus.png,9. Focus roles: roles inside each seniority level by month - % of the level's postings,focus
+c10_salary_role_by_seniority_all.png,10. All roles: median salary by role and seniority (only groups with n >= 30),all
+c10_salary_role_by_seniority_focus.png,10. Focus roles: median salary by role and seniority (only groups with n >= 30),focus
+c11_salary_by_country_per_role_all.png,11. All roles: median annual salary (USD) by country - only countries with n >= 30 disclosed,all
+c11_salary_by_country_per_role_focus.png,11. Focus roles: median annual salary (USD) by country - only countries with n >= 30 disclosed,focus
+c12a_work_mode_by_role_all.png,12a. All roles: work mode by role,all
+c12b_work_mode_by_country_all.png,12b. All roles: work mode by country (top 10),all
+c12c_work_mode_by_month_all.png,12c. All roles: work mode by month,all
+c12a_work_mode_by_role_focus.png,12a. Focus roles: work mode by role,focus
+c12b_work_mode_by_country_focus.png,12b. Focus roles: work mode by country (top 10),focus
+c12c_work_mode_by_month_focus.png,12c. Focus roles: work mode by month,focus
+c13_skill_cooccurrence_all.png,13. All roles: skills asked together - % of postings with the row skill that also ask for the column skill,all
+c13_skill_cooccurrence_focus.png,13. Focus roles: skills asked together - % of postings with the row skill that also ask for the column skill,focus
+c14_signature_skills_lift_all.png,14. All roles: signature skills - how many times more common in the role than in all postings (dashed line = average),all
+c14_signature_skills_lift_focus.png,14. Focus roles: signature skills - how many times more common in the role than in all focus-role postings (dashed line = average),focus
+c15_role_skill_overlap_all.png,15. All roles: skill overlap between roles (100 = identical skill profile),all
+c15_role_skill_overlap_focus.png,15. Focus roles: skill overlap between roles (100 = identical skill profile),focus
+c16_rising_falling_skills_all.png,"16. All roles: rising (blue) and falling (orange) skills, May 2026 to Oct 2026 vs Nov 2025 to Apr 2026",all
+c16_rising_falling_skills_focus.png,"16. Focus roles: rising (blue) and falling (orange) skills, May 2026 to Oct 2026 vs Nov 2025 to Apr 2026",focus
+c17a_seniority_mix_by_role_all.png,17a. All roles: seniority mix of each role (the entry-level reality),all
+c17b_entry_level_skills_all.png,17b. All roles: skills asked at entry level (top 15) versus all postings,all
+c17a_seniority_mix_by_role_focus.png,17a. Focus roles: seniority mix of each role (the entry-level reality),focus
+c17b_entry_level_skills_focus.png,17b. Focus roles: skills asked at entry level (top 15) versus all postings,focus
+c17c_entry_share_all.png,"17c. All roles: entry / junior share - 8.8% of all postings, 12.7% of those that state a level",all
+c17c_entry_share_focus.png,"17c. Focus roles: entry / junior share - 9.5% of all postings, 13.6% of those that state a level",focus
+c18a_gcc_roles_all.png,"18a. All roles, GCC: top 10 roles by number of postings, split by country",all
+c18b_gcc_top_skills_all.png,"18b. All roles, GCC: top 10 skills (n=2,143)",all
+c18a_gcc_roles_focus.png,"18a. Focus roles, GCC: top 10 roles by number of postings, split by country",focus
+c18b_gcc_top_skills_focus.png,"18b. Focus roles, GCC: top 10 skills (n=235)",focus
+c19_top_companies_per_role_all.png,19. All roles: top 10 hiring companies per role (distinct company-title-location postings),all
+c19_top_companies_per_role_focus.png,19. Focus roles: top 10 hiring companies per role (distinct company-title-location postings),focus
+c21_my_skill_coverage_all.png,21. All roles: your skill coverage per role,all
+c21_my_skill_coverage_focus.png,21. Focus roles: your skill coverage per role,focus

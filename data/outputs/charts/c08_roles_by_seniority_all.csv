@@ -1,0 +1,71 @@
+seniority,role,postings,share_pct
+Entry / Junior / Intern,AI Engineer,460,2.62692022157501
+Entry / Junior / Intern,"Cloud, DevOps & Infra",1755,10.022271714922049
+Entry / Junior / Intern,Cybersecurity,1220,6.967049283307636
+Entry / Junior / Intern,Data Analyst,1113,6.356004796984753
+Entry / Junior / Intern,Data Engineer,334,1.9073725087088118
+Entry / Junior / Intern,"Hardware, Embedded & Robotics",1354,7.732282565244704
+Entry / Junior / Intern,"Product, Project & Design",571,3.2608074924333277
+Entry / Junior / Intern,QA & IT Ops,2009,11.472788532922165
+Entry / Junior / Intern,Software Engineering,7236,41.32259722460168
+Entry / Junior / Intern,Solutions & Field Engineering,801,4.574267603220833
+Executive / Head / Director,AI Engineer,133,3.9832285115303985
+Executive / Head / Director,"Cloud, DevOps & Infra",967,28.960766696615753
+Executive / Head / Director,Cybersecurity,734,21.98262952979934
+Executive / Head / Director,Data Analyst,178,5.330937406409104
+Executive / Head / Director,Data Engineer,36,1.078167115902965
+Executive / Head / Director,"Hardware, Embedded & Robotics",46,1.3776579814315664
+Executive / Head / Director,"Product, Project & Design",185,5.540581012279126
+Executive / Head / Director,QA & IT Ops,136,4.073075771188979
+Executive / Head / Director,Software Engineering,710,21.263851452530698
+Executive / Head / Director,Solutions & Field Engineering,110,3.294399520814615
+Lead / Manager,AI Engineer,445,2.953278470931776
+Lead / Manager,"Cloud, DevOps & Infra",3470,23.028935492434297
+Lead / Manager,Cybersecurity,2014,13.366073798778869
+Lead / Manager,Data Analyst,582,3.86249004512875
+Lead / Manager,Data Engineer,368,2.442261746748075
+Lead / Manager,"Hardware, Embedded & Robotics",542,3.5970268117865674
+Lead / Manager,"Product, Project & Design",408,2.7077249800902576
+Lead / Manager,QA & IT Ops,1239,8.222723652774091
+Lead / Manager,Software Engineering,5202,34.52349349615078
+Lead / Manager,Solutions & Field Engineering,315,2.0905229625696844
+Mid-level,AI Engineer,330,2.0150210661293277
+Mid-level,"Cloud, DevOps & Infra",2461,15.027172253770532
+Mid-level,Cybersecurity,976,5.959577456188557
+Mid-level,Data Analyst,916,5.593209989619589
+Mid-level,Data Engineer,632,3.859070647859803
+Mid-level,"Hardware, Embedded & Robotics",1089,6.649569518226782
+Mid-level,"Product, Project & Design",732,4.469683092141418
+Mid-level,QA & IT Ops,1452,8.866092690969042
+Mid-level,Software Engineering,6436,39.29901691396471
+Mid-level,Solutions & Field Engineering,707,4.317029981071014
+Senior,AI Engineer,1598,2.6164123387255223
+Senior,"Cloud, DevOps & Infra",9012,14.755386731285611
+Senior,Cybersecurity,3984,6.5230204990503635
+Senior,Data Analyst,2788,4.56480450586155
+Senior,Data Engineer,2265,3.708494334926976
+Senior,"Hardware, Embedded & Robotics",4026,6.59178728141987
+Senior,"Product, Project & Design",4235,6.9339838889252725
+Senior,QA & IT Ops,3049,4.992140939157771
+Senior,Software Engineering,25273,41.37959263867968
+Senior,Solutions & Field Engineering,2299,3.764162682559434
+Staff / Principal / Architect,AI Engineer,729,2.9687245479719824
+Staff / Principal / Architect,"Cloud, DevOps & Infra",3464,14.106532008470435
+Staff / Principal / Architect,Cybersecurity,1666,6.784492588369441
+Staff / Principal / Architect,Data Analyst,224,0.9122006841505131
+Staff / Principal / Architect,Data Engineer,349,1.421241244502362
+Staff / Principal / Architect,"Hardware, Embedded & Robotics",1241,5.053754683173155
+Staff / Principal / Architect,"Product, Project & Design",1002,4.08046913178042
+Staff / Principal / Architect,QA & IT Ops,514,2.0931747841668025
+Staff / Principal / Architect,Software Engineering,12742,51.88955856002606
+Staff / Principal / Architect,Solutions & Field Engineering,1720,7.00439811044144
+Unspecified,AI Engineer,1484,2.4681091689257735
+Unspecified,"Cloud, DevOps & Infra",11822,19.661716034393866
+Unspecified,Cybersecurity,4884,8.1228067257638
+Unspecified,Data Analyst,2808,4.670114923412111
+Unspecified,Data Engineer,1828,3.040231509970562
+Unspecified,"Hardware, Embedded & Robotics",4295,7.143213531358625
+Unspecified,"Product, Project & Design",2357,3.9200359239609495
+Unspecified,QA & IT Ops,4922,8.186006286693166
+Unspecified,Software Engineering,20874,34.716516706304986
+Unspecified,Solutions & Field Engineering,2913,4.8447452891379905

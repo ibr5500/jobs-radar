@@ -1,0 +1,21 @@
+role,seniority,n,median_usd
+AI Engineer,Entry / Junior / Intern,52,101252.25
+AI Engineer,Lead / Manager,43,225000.0
+AI Engineer,Mid-level,52,115890.0
+AI Engineer,Senior,172,166200.0
+AI Engineer,Staff / Principal / Architect,96,245600.0
+Data Analyst,Entry / Junior / Intern,102,70756.69999999998
+Data Analyst,Mid-level,113,85758.59999999999
+Data Analyst,Senior,245,109000.0
+Data Engineer,Entry / Junior / Intern,31,82500.0
+Data Engineer,Mid-level,111,102058.66500000001
+Data Engineer,Senior,251,140000.0
+Data Engineer,Staff / Principal / Architect,54,199500.0
+Data Scientist,Entry / Junior / Intern,33,105000.0
+Data Scientist,Mid-level,43,127800.0
+Data Scientist,Senior,112,172008.59999999998
+Data Scientist,Staff / Principal / Architect,46,230000.0
+ML Engineer,Entry / Junior / Intern,37,150000.0
+ML Engineer,Mid-level,49,171000.0
+ML Engineer,Senior,182,187500.0
+ML Engineer,Staff / Principal / Architect,92,243575.0

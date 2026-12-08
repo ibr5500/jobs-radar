@@ -1,0 +1,49 @@
+role,seniority,n,median_usd
+AI Engineer,Entry / Junior / Intern,52,101252.25
+AI Engineer,Lead / Manager,43,225000.0
+AI Engineer,Mid-level,52,115890.0
+AI Engineer,Senior,172,166200.0
+AI Engineer,Staff / Principal / Architect,96,245600.0
+"Cloud, DevOps & Infra",Entry / Junior / Intern,111,80000.0
+"Cloud, DevOps & Infra",Executive / Head / Director,77,275000.0
+"Cloud, DevOps & Infra",Lead / Manager,263,181514.5
+"Cloud, DevOps & Infra",Mid-level,229,110800.0
+"Cloud, DevOps & Infra",Senior,856,160160.0
+"Cloud, DevOps & Infra",Staff / Principal / Architect,390,220000.0
+Cybersecurity,Entry / Junior / Intern,122,57200.0
+Cybersecurity,Executive / Head / Director,67,225000.0
+Cybersecurity,Lead / Manager,154,138500.0
+Cybersecurity,Mid-level,109,109200.0
+Cybersecurity,Senior,363,150000.0
+Cybersecurity,Staff / Principal / Architect,158,222000.0
+Data Analyst,Entry / Junior / Intern,102,70756.69999999998
+Data Analyst,Mid-level,113,85758.59999999999
+Data Analyst,Senior,245,109000.0
+Data Engineer,Entry / Junior / Intern,31,82500.0
+Data Engineer,Mid-level,111,102058.66500000001
+Data Engineer,Senior,251,140000.0
+Data Engineer,Staff / Principal / Architect,54,199500.0
+"Hardware, Embedded & Robotics",Entry / Junior / Intern,111,100000.0
+"Hardware, Embedded & Robotics",Mid-level,123,130000.0
+"Hardware, Embedded & Robotics",Senior,354,154000.0
+"Hardware, Embedded & Robotics",Staff / Principal / Architect,118,204500.0
+"Product, Project & Design",Entry / Junior / Intern,53,125000.0
+"Product, Project & Design",Mid-level,98,147000.0
+"Product, Project & Design",Senior,528,180000.0
+"Product, Project & Design",Staff / Principal / Architect,154,225250.0
+QA & IT Ops,Entry / Junior / Intern,164,51495.799999999996
+QA & IT Ops,Lead / Manager,105,101500.0
+QA & IT Ops,Mid-level,162,64214.8
+QA & IT Ops,Senior,264,122000.0
+QA & IT Ops,Staff / Principal / Architect,37,175000.0
+Software Engineering,Entry / Junior / Intern,658,91664.76000000001
+Software Engineering,Executive / Head / Director,45,210000.0
+Software Engineering,Lead / Manager,343,140400.0
+Software Engineering,Mid-level,706,128682.66500000001
+Software Engineering,Senior,2591,152500.0
+Software Engineering,Staff / Principal / Architect,1253,201500.0
+Solutions & Field Engineering,Entry / Junior / Intern,97,115000.0
+Solutions & Field Engineering,Lead / Manager,34,166492.5
+Solutions & Field Engineering,Mid-level,136,126250.0
+Solutions & Field Engineering,Senior,268,178800.0
+Solutions & Field Engineering,Staff / Principal / Architect,161,185000.0

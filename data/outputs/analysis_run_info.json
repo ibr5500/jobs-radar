@@ -1,0 +1,23 @@
+{
+  "clean_file": "../data/processed/clean_data_jobs.parquet",
+  "window_months": 12,
+  "postings_before_window_cut": 391020,
+  "postings_in_clean_table": 212500,
+  "postings_charted": 198054,
+  "excluded_roles": [
+    "Other / Unclassified"
+  ],
+  "postings_excluded": 14446,
+  "focus_roles": [
+    "Data Analyst",
+    "Data Scientist",
+    "ML Engineer",
+    "AI Engineer",
+    "Data Engineer"
+  ],
+  "date_from": "2025-11-01",
+  "date_to": "2026-10-31",
+  "min_n": 30,
+  "min_month_n": 100,
+  "figures": 60
+}

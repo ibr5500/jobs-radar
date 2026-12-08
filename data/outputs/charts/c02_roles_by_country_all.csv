@@ -1,0 +1,121 @@
+country_iso,role,n,total,share_pct,country
+BE,AI Engineer,58,3642,1.5925315760571115,Belgium
+BE,"Cloud, DevOps & Infra",381,3642,10.461285008237233,Belgium
+BE,Cybersecurity,216,3642,5.930807248764415,Belgium
+BE,Data Analyst,258,3642,7.0840197693574956,Belgium
+BE,Data Engineer,167,3642,4.585392641405821,Belgium
+BE,Data Scientist,6,3642,0.16474464579901155,Belgium
+BE,"Hardware, Embedded & Robotics",337,3642,9.253157605711147,Belgium
+BE,ML Engineer,16,3642,0.43931905546403077,Belgium
+BE,"Product, Project & Design",65,3642,1.7847336628226251,Belgium
+BE,QA & IT Ops,443,3642,12.163646348160352,Belgium
+BE,Software Engineering,1436,3642,39.42888522789676,Belgium
+BE,Solutions & Field Engineering,259,3642,7.111477210323998,Belgium
+CA,AI Engineer,195,5748,3.392484342379958,Canada
+CA,"Cloud, DevOps & Infra",817,5748,14.213639526791926,Canada
+CA,Cybersecurity,399,5748,6.9415448851774535,Canada
+CA,Data Analyst,326,5748,5.671537926235212,Canada
+CA,Data Engineer,158,5748,2.7487821851078635,Canada
+CA,Data Scientist,104,5748,1.8093249826026443,Canada
+CA,"Hardware, Embedded & Robotics",310,5748,5.393180236604036,Canada
+CA,ML Engineer,143,5748,2.4878218510786363,Canada
+CA,"Product, Project & Design",332,5748,5.775922059846903,Canada
+CA,QA & IT Ops,276,5748,4.801670146137787,Canada
+CA,Software Engineering,2454,5748,42.693110647181626,Canada
+CA,Solutions & Field Engineering,234,5748,4.07098121085595,Canada
+CN,AI Engineer,45,2344,1.9197952218430034,China
+CN,"Cloud, DevOps & Infra",233,2344,9.940273037542662,China
+CN,Cybersecurity,60,2344,2.5597269624573378,China
+CN,Data Analyst,58,2344,2.474402730375427,China
+CN,Data Engineer,19,2344,0.810580204778157,China
+CN,Data Scientist,36,2344,1.5358361774744027,China
+CN,"Hardware, Embedded & Robotics",271,2344,11.561433447098976,China
+CN,ML Engineer,59,2344,2.5170648464163823,China
+CN,"Product, Project & Design",121,2344,5.162116040955631,China
+CN,QA & IT Ops,202,2344,8.617747440273039,China
+CN,Software Engineering,1091,2344,46.544368600682596,China
+CN,Solutions & Field Engineering,149,2344,6.356655290102389,China
+DE,AI Engineer,250,9332,2.6789541363051863,Germany
+DE,"Cloud, DevOps & Infra",1781,9332,19.084869267038147,Germany
+DE,Cybersecurity,1054,9332,11.294470638662666,Germany
+DE,Data Analyst,372,9332,3.9862837548221175,Germany
+DE,Data Engineer,285,9332,3.054007715387913,Germany
+DE,Data Scientist,119,9332,1.2751821688812688,Germany
+DE,"Hardware, Embedded & Robotics",512,9332,5.486498071153021,Germany
+DE,ML Engineer,129,9332,1.3823403343334761,Germany
+DE,"Product, Project & Design",378,9332,4.050578654093441,Germany
+DE,QA & IT Ops,496,9332,5.315045006429489,Germany
+DE,Software Engineering,3628,9332,38.87698242606086,Germany
+DE,Solutions & Field Engineering,328,9332,3.5147878268324044,Germany
+FR,AI Engineer,167,3408,4.900234741784038,France
+FR,"Cloud, DevOps & Infra",667,3408,19.571596244131456,France
+FR,Cybersecurity,201,3408,5.897887323943662,France
+FR,Data Analyst,356,3408,10.44600938967136,France
+FR,Data Engineer,236,3408,6.924882629107981,France
+FR,Data Scientist,78,3408,2.2887323943661975,France
+FR,"Hardware, Embedded & Robotics",84,3408,2.464788732394366,France
+FR,ML Engineer,66,3408,1.936619718309859,France
+FR,"Product, Project & Design",218,3408,6.396713615023473,France
+FR,QA & IT Ops,142,3408,4.166666666666666,France
+FR,Software Engineering,1063,3408,31.191314553990612,France
+FR,Solutions & Field Engineering,130,3408,3.814553990610329,France
+GB,AI Engineer,246,8493,2.8965030024726244,United Kingdom
+GB,"Cloud, DevOps & Infra",1446,8493,17.025785941363473,United Kingdom
+GB,Cybersecurity,660,8493,7.771105616389969,United Kingdom
+GB,Data Analyst,302,8493,3.5558695396208644,United Kingdom
+GB,Data Engineer,194,8493,2.2842340751206875,United Kingdom
+GB,Data Scientist,160,8493,1.8839043918521134,United Kingdom
+GB,"Hardware, Embedded & Robotics",543,8493,6.393500529848111,United Kingdom
+GB,ML Engineer,233,8493,2.7434357706346404,United Kingdom
+GB,"Product, Project & Design",413,8493,4.862828211468268,United Kingdom
+GB,QA & IT Ops,424,8493,4.992346638408101,United Kingdom
+GB,Software Engineering,3405,8493,40.09184033910279,United Kingdom
+GB,Solutions & Field Engineering,467,8493,5.498645943718357,United Kingdom
+IN,AI Engineer,603,15935,3.784122999686225,India
+IN,"Cloud, DevOps & Infra",2120,15935,13.304047693755884,India
+IN,Cybersecurity,993,15935,6.231565735801695,India
+IN,Data Analyst,792,15935,4.9701914025729526,India
+IN,Data Engineer,678,15935,4.254785064323816,India
+IN,Data Scientist,279,15935,1.7508628804518356,India
+IN,"Hardware, Embedded & Robotics",805,15935,5.051772827110135,India
+IN,ML Engineer,364,15935,2.2842798870411047,India
+IN,"Product, Project & Design",764,15935,4.794477565108252,India
+IN,QA & IT Ops,1281,15935,8.038908064010041,India
+IN,Software Engineering,6812,15935,42.74866645748352,India
+IN,Solutions & Field Engineering,444,15935,2.786319422654534,India
+NL,AI Engineer,118,6863,1.7193647093107969,Netherlands
+NL,"Cloud, DevOps & Infra",747,6863,10.884452863179368,Netherlands
+NL,Cybersecurity,390,6863,5.682646073145855,Netherlands
+NL,Data Analyst,134,6863,1.9524989071834475,Netherlands
+NL,Data Engineer,189,6863,2.753897712370683,Netherlands
+NL,Data Scientist,44,6863,0.6411190441497887,Netherlands
+NL,"Hardware, Embedded & Robotics",938,6863,13.667492350284133,Netherlands
+NL,ML Engineer,54,6863,0.7868279178201952,Netherlands
+NL,"Product, Project & Design",181,6863,2.637330613434358,Netherlands
+NL,QA & IT Ops,662,6863,9.645927436980912,Netherlands
+NL,Software Engineering,3107,6863,45.27174704939531,Netherlands
+NL,Solutions & Field Engineering,299,6863,4.356695322745155,Netherlands
+SG,AI Engineer,120,3581,3.3510192683607927,Singapore
+SG,"Cloud, DevOps & Infra",564,3581,15.749790561295725,Singapore
+SG,Cybersecurity,297,3581,8.293772689192963,Singapore
+SG,Data Analyst,194,3581,5.417481150516616,Singapore
+SG,Data Engineer,69,3581,1.926836079307456,Singapore
+SG,Data Scientist,88,3581,2.4574141301312484,Singapore
+SG,"Hardware, Embedded & Robotics",166,3581,4.635576654565764,Singapore
+SG,ML Engineer,65,3581,1.815135437028763,Singapore
+SG,"Product, Project & Design",202,3581,5.640882435074001,Singapore
+SG,QA & IT Ops,271,3581,7.567718514381458,Singapore
+SG,Software Engineering,1323,3581,36.944987433677746,Singapore
+SG,Solutions & Field Engineering,222,3581,6.1993856464674675,Singapore
+US,AI Engineer,1928,90789,2.123605282578286,United States
+US,"Cloud, DevOps & Infra",15077,90789,16.606637367963078,United States
+US,Cybersecurity,7818,90789,8.611175362654066,United States
+US,Data Analyst,3451,90789,3.8011212812124815,United States
+US,Data Engineer,1921,90789,2.1158950974236967,United States
+US,Data Scientist,1701,90789,1.8735749925651788,United States
+US,"Hardware, Embedded & Robotics",6506,90789,7.16606637367963,United States
+US,ML Engineer,2041,90789,2.2480697000737977,United States
+US,"Product, Project & Design",4722,90789,5.201070614281466,United States
+US,QA & IT Ops,5769,90789,6.354294022403595,United States
+US,Software Engineering,35575,90789,39.18426241064446,United States
+US,Solutions & Field Engineering,4280,90789,4.714227494520261,United States

@@ -1,0 +1,8 @@
+seniority,sort_order
+Executive / Head / Director,1
+Staff / Principal / Architect,2
+Lead / Manager,3
+Senior,4
+Mid-level,5
+Entry / Junior / Intern,6
+Unspecified,7

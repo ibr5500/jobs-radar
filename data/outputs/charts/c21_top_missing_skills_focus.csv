@@ -1,0 +1,26 @@
+role,skill,share_pct
+AI Engineer,llm,74.8
+AI Engineer,aws,32.3
+AI Engineer,machine learning,29.6
+AI Engineer,azure,25.9
+AI Engineer,ci/cd,24.7
+Data Analyst,data visualization,33.1
+Data Analyst,power bi,23.1
+Data Analyst,tableau,16.4
+Data Analyst,statistics,14.8
+Data Analyst,azure,7.8
+Data Engineer,etl,41.1
+Data Engineer,aws,34.8
+Data Engineer,azure,32.5
+Data Engineer,ci/cd,29.8
+Data Engineer,databricks,24.5
+Data Scientist,machine learning,57.0
+Data Scientist,statistics,51.0
+Data Scientist,llm,32.4
+Data Scientist,data visualization,20.2
+Data Scientist,pytorch,17.8
+ML Engineer,machine learning,75.4
+ML Engineer,llm,50.1
+ML Engineer,pytorch,44.2
+ML Engineer,deep learning,30.8
+ML Engineer,aws,30.7
