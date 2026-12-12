@@ -2,8 +2,8 @@
   "clean_file": "../data/processed/clean_data_jobs.parquet",
   "window_months": 12,
   "postings_before_window_cut": 391020,
-  "postings_in_clean_table": 212500,
-  "postings_charted": 198054,
+  "postings_in_clean_table": 212501,
+  "postings_charted": 198055,
   "excluded_roles": [
     "Other / Unclassified"
   ],

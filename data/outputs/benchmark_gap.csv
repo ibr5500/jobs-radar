@@ -1,13 +1,13 @@
 role,rank,benchmark_skill,extractable,postings_mentioning,pct_of_role_with_description
 Software Engineering,1,java,True,19648.0,13.81
-Software Engineering,2,python,True,31852.0,22.38
+Software Engineering,2,python,True,31853.0,22.39
 Software Engineering,3,ai,False,,
 Software Engineering,4,aws,True,22042.0,15.49
 Software Engineering,5,react,True,12911.0,9.07
 Software Engineering,6,javascript,True,16024.0,11.26
 Software Engineering,7,docker,True,12198.0,8.57
 Software Engineering,8,kubernetes,True,13172.0,9.26
-Software Engineering,9,git,True,21083.0,14.82
+Software Engineering,9,git,True,21084.0,14.82
 Software Engineering,10,sql,True,18902.0,13.28
 ML Engineer,1,python,True,4419.0,69.49
 ML Engineer,2,ai,False,,
@@ -36,7 +36,7 @@ Data Scientist,4,pytorch,True,1026.0,17.96
 Data Scientist,5,tensorflow,True,670.0,11.73
 Data Scientist,6,data science,False,,
 Data Scientist,7,aws,True,995.0,17.42
-Data Scientist,8,sql,True,2463.0,43.12
+Data Scientist,8,sql,True,2464.0,43.14
 Data Scientist,9,deep learning,True,952.0,16.67
 Data Scientist,10,azure,True,724.0,12.68
 Data Engineer,1,python,True,5878.0,53.76

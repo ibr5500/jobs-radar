@@ -1,16 +1,16 @@
 country_iso,role,n,total,share_pct,country
-BE,AI Engineer,58,3642,1.5925315760571115,Belgium
-BE,"Cloud, DevOps & Infra",381,3642,10.461285008237233,Belgium
-BE,Cybersecurity,216,3642,5.930807248764415,Belgium
-BE,Data Analyst,258,3642,7.0840197693574956,Belgium
-BE,Data Engineer,167,3642,4.585392641405821,Belgium
-BE,Data Scientist,6,3642,0.16474464579901155,Belgium
-BE,"Hardware, Embedded & Robotics",337,3642,9.253157605711147,Belgium
-BE,ML Engineer,16,3642,0.43931905546403077,Belgium
-BE,"Product, Project & Design",65,3642,1.7847336628226251,Belgium
-BE,QA & IT Ops,443,3642,12.163646348160352,Belgium
-BE,Software Engineering,1436,3642,39.42888522789676,Belgium
-BE,Solutions & Field Engineering,259,3642,7.111477210323998,Belgium
+BE,AI Engineer,58,3643,1.592094427669503,Belgium
+BE,"Cloud, DevOps & Infra",381,3643,10.458413395553116,Belgium
+BE,Cybersecurity,216,3643,5.929179247872632,Belgium
+BE,Data Analyst,258,3643,7.082075212736755,Belgium
+BE,Data Engineer,167,3643,4.584133955531156,Belgium
+BE,Data Scientist,6,3643,0.16469942355201758,Belgium
+BE,"Hardware, Embedded & Robotics",338,3643,9.278067526763657,Belgium
+BE,ML Engineer,16,3643,0.43919846280538016,Belgium
+BE,"Product, Project & Design",65,3643,1.784243755146857,Belgium
+BE,QA & IT Ops,443,3643,12.160307438923963,Belgium
+BE,Software Engineering,1436,3643,39.41806203678287,Belgium
+BE,Solutions & Field Engineering,259,3643,7.109525116662092,Belgium
 CA,AI Engineer,195,5748,3.392484342379958,Canada
 CA,"Cloud, DevOps & Infra",817,5748,14.213639526791926,Canada
 CA,Cybersecurity,399,5748,6.9415448851774535,Canada

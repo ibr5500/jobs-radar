@@ -1,10 +1,10 @@
 row_skill,column_skill,pct_of_row_skill
 python,python,100.0
-sql,python,68.8406502482235
+sql,python,68.84368308351178
 llm,python,69.81108930323848
 machine learning,python,73.8570854001877
 aws,python,76.50927487352445
-data visualization,python,53.41920818336806
+data visualization,python,53.428030303030305
 azure,python,73.39821573398216
 statistics,python,75.44774427567445
 ci/cd,python,82.29068673565381
@@ -19,12 +19,12 @@ tableau,python,66.12973443622116
 excel,python,33.86737872719181
 spark,python,88.06970509383379
 deep learning,python,77.60180995475113
-python,sql,53.82039573820395
+python,sql,53.828006088280056
 sql,sql,100.0
 llm,sql,29.67369970559372
 machine learning,sql,33.261831344684275
 aws,sql,50.6070826306914
-data visualization,sql,67.91058912672855
+data visualization,sql,67.91666666666667
 azure,sql,58.04947283049473
 statistics,sql,59.10224438902743
 ci/cd,sql,55.33866415804327
@@ -40,11 +40,11 @@ excel,sql,55.941255006675576
 spark,sql,76.72028596961573
 deep learning,sql,21.176470588235293
 python,llm,43.31050228310502
-sql,llm,23.547162464713324
+sql,llm,23.544870547011875
 llm,llm,100.0
 machine learning,llm,51.01220002681325
 aws,llm,49.915682967959526
-data visualization,llm,18.298920250047356
+data visualization,llm,18.295454545454547
 azure,llm,43.91727493917275
 statistics,llm,33.00838812060757
 ci/cd,llm,49.52963311382879
@@ -60,11 +60,11 @@ excel,llm,7.165109034267912
 spark,llm,33.64611260053619
 deep learning,llm,56.65158371040724
 python,machine learning,41.925418569254184
-sql,machine learning,24.150686264966417
+sql,machine learning,24.148335604438387
 llm,machine learning,46.6756624141315
 machine learning,machine learning,100.0
 aws,machine learning,40.0
-data visualization,machine learning,19.340784239439287
+data visualization,machine learning,19.33712121212121
 azure,machine learning,35.07704785077048
 statistics,machine learning,55.15756064384494
 ci/cd,machine learning,35.01881467544685
@@ -80,11 +80,11 @@ excel,machine learning,6.3640409434801954
 spark,machine learning,42.44861483467381
 deep learning,machine learning,83.84615384615385
 python,aws,34.52815829528158
-sql,aws,29.212498783218145
+sql,aws,29.209655440918823
 llm,aws,36.31010794896958
 machine learning,aws,31.80050945166912
 aws,aws,100.0
-data visualization,aws,17.86323167266528
+data visualization,aws,17.859848484848484
 azure,aws,60.46228710462287
 statistics,aws,21.831784175923826
 ci/cd,aws,52.140169332079026
@@ -99,8 +99,8 @@ tableau,aws,21.898127993034393
 excel,aws,5.5629728526924795
 spark,aws,53.26184092940125
 deep learning,aws,31.719457013574658
-python,data visualization,21.461187214611872
-sql,data visualization,34.897303611408546
+python,data visualization,21.468797564687975
+sql,data visualization,34.90364025695932
 llm,data visualization,11.849852796859667
 machine learning,data visualization,13.688161952004291
 aws,data visualization,15.902192242833053
@@ -120,11 +120,11 @@ excel,data visualization,49.84423676012461
 spark,data visualization,19.258266309204647
 deep learning,data visualization,6.877828054298643
 python,azure,27.54946727549467
-sql,azure,27.86917161491288
+sql,azure,27.866459022775942
 llm,azure,26.570166830225713
 machine learning,azure,23.19345756803861
 aws,azure,50.286677908937605
-data visualization,azure,18.071604470543665
+data visualization,azure,18.06818181818182
 azure,azure,100.0
 statistics,azure,16.57220584901383
 ci/cd,azure,48.63593603010348
@@ -140,11 +140,11 @@ excel,azure,8.811748998664887
 spark,azure,48.168007149240395
 deep learning,azure,21.402714932126695
 python,statistics,25.327245053272453
-sql,statistics,25.37720237515818
+sql,statistics,25.374732334047106
 llm,statistics,17.86064769381747
 machine learning,statistics,32.61831344684274
 aws,statistics,16.23946037099494
-data visualization,statistics,30.157226747490057
+data visualization,statistics,30.151515151515152
 azure,statistics,14.821573398215735
 statistics,statistics,100.0
 ci/cd,statistics,11.594543744120415
@@ -160,11 +160,11 @@ excel,statistics,24.833110814419225
 spark,statistics,22.56478999106345
 deep learning,statistics,32.30769230769231
 python,ci/cd,26.628614916286146
-sql,ci/cd,22.90470164508907
+sql,ci/cd,22.90247226007397
 llm,ci/cd,25.83415112855741
 machine learning,ci/cd,19.962461455959243
 aws,ci/cd,37.38617200674536
-data visualization,ci/cd,11.990907368819851
+data visualization,ci/cd,11.988636363636363
 azure,ci/cd,41.930251419302515
 statistics,ci/cd,11.176603944683745
 ci/cd,ci/cd,100.0
@@ -180,11 +180,11 @@ excel,ci/cd,2.2251891410769913
 spark,ci/cd,44.05719392314567
 deep learning,ci/cd,15.791855203619908
 python,power bi,14.238964992389649
-sql,power bi,26.447970407865277
+sql,power bi,26.445396145610278
 llm,power bi,4.857703631010795
 machine learning,power bi,6.810564418822898
 aws,power bi,8.971332209106238
-data visualization,power bi,43.96666035233946
+data visualization,power bi,43.958333333333336
 azure,power bi,20.823195458231954
 statistics,power bi,20.35819542053956
 ci/cd,power bi,11.547507055503292
@@ -200,11 +200,11 @@ excel,power bi,44.10324877614597
 spark,power bi,16.75603217158177
 deep learning,power bi,2.171945701357466
 python,git,21.69710806697108
-sql,git,21.05519322495863
+sql,git,21.053143858283043
 llm,git,18.940137389597645
 machine learning,git,16.154980560396837
 aws,git,25.497470489038786
-data visualization,git,14.339837090358024
+data visualization,git,14.337121212121213
 azure,git,28.50770478507705
 statistics,git,13.194287009748356
 ci/cd,git,47.01317027281279
@@ -220,11 +220,11 @@ excel,git,4.539385847797063
 spark,git,30.384271671134943
 deep learning,git,15.610859728506787
 python,gcp,21.704718417047182
-sql,gcp,17.842889126837342
+sql,gcp,17.841152423593538
 llm,gcp,22.043670264965655
 machine learning,gcp,20.01608794744604
 aws,gcp,44.95784148397976
-data visualization,gcp,10.53229778367115
+data visualization,gcp,10.53030303030303
 azure,gcp,46.67477696674777
 statistics,gcp,13.987757878032191
 ci/cd,gcp,34.05456255879586
@@ -240,11 +240,11 @@ excel,gcp,2.8927458834000888
 spark,gcp,31.322609472743522
 deep learning,gcp,20.995475113122172
 python,etl,18.02891933028919
-sql,etl,27.85943736007009
+sql,etl,27.85672571539809
 llm,etl,7.814033366045142
 machine learning,etl,8.942217455422979
 aws,etl,21.956155143338954
-data visualization,etl,21.67077097935215
+data visualization,etl,21.666666666666668
 azure,etl,27.49391727493917
 statistics,etl,11.08592155973702
 ci/cd,etl,28.057384760112885
@@ -260,11 +260,11 @@ excel,etl,8.856252781486425
 spark,etl,40.66130473637176
 deep learning,etl,3.484162895927602
 python,pytorch,20.570776255707763
-sql,pytorch,6.38567117687141
+sql,pytorch,6.385049639867627
 llm,pytorch,22.031403336604512
 machine learning,pytorch,33.08754524735219
 aws,pytorch,19.46037099494098
-data visualization,pytorch,4.129569994317105
+data visualization,pytorch,4.128787878787879
 azure,pytorch,16.240875912408757
 statistics,pytorch,20.10881886193607
 ci/cd,pytorch,16.204139228598308
@@ -280,11 +280,11 @@ excel,pytorch,0.26702269692923897
 spark,pytorch,16.175156389633603
 deep learning,pytorch,63.212669683257914
 python,databricks,15.8675799086758
-sql,databricks,19.15701353061423
+sql,databricks,19.155148919602883
 llm,databricks,11.51864573110893
 machine learning,databricks,12.173213567502346
 aws,databricks,21.14671163575042
-data visualization,databricks,12.00985035044516
+data visualization,databricks,12.007575757575758
 azure,databricks,30.859691808596917
 statistics,databricks,11.357968714577193
 ci/cd,databricks,25.987770460959545
@@ -300,11 +300,11 @@ excel,databricks,3.9608366711170446
 spark,databricks,49.01697944593387
 deep learning,databricks,8.597285067873303
 python,snowflake,13.302891933028919
-sql,snowflake,19.458775430740776
+sql,snowflake,19.45688144831614
 llm,snowflake,8.415112855740922
 machine learning,snowflake,7.440675693792734
 aws,snowflake,18.920741989881957
-data visualization,snowflake,14.131464292479636
+data visualization,snowflake,14.128787878787879
 azure,snowflake,17.31549067315491
 statistics,snowflake,10.949897982316935
 ci/cd,snowflake,19.04985888993415
@@ -320,11 +320,11 @@ excel,snowflake,5.607476635514018
 spark,snowflake,21.89454870420018
 deep learning,snowflake,3.4389140271493215
 python,tableau,11.560121765601219
-sql,tableau,18.903922904701645
+sql,tableau,18.90208292777886
 llm,tableau,4.2198233562316
 machine learning,tableau,6.274299503954954
 aws,tableau,8.4822934232715
-data visualization,tableau,31.729494222390603
+data visualization,tableau,31.72348484848485
 azure,tableau,8.637469586374696
 statistics,tableau,20.879619133983223
 ci/cd,tableau,6.373471307619943
@@ -340,11 +340,11 @@ excel,tableau,28.126390743213175
 spark,tableau,10.411081322609473
 deep learning,tableau,3.4389140271493215
 python,excel,5.7914764079147645
-sql,excel,12.235958337389272
+sql,excel,12.23476737395367
 llm,excel,1.974975466143278
 machine learning,excel,1.9171470706529026
 aws,excel,2.1079258010118047
-data visualization,excel,21.216139420344764
+data visualization,excel,21.21212121212121
 azure,excel,4.014598540145985
 statistics,excel,12.650192700068011
 ci/cd,excel,1.175917215428034
@@ -360,11 +360,11 @@ excel,excel,100.0
 spark,excel,1.7873100983020553
 deep learning,excel,0.4977375565610859
 python,spark,15.0
-sql,spark,16.713715565073496
+sql,spark,16.712088767763287
 llm,spark,9.236997055937193
 machine learning,spark,12.736291728113688
 aws,spark,20.101180438448566
-data visualization,spark,8.164425080507671
+data visualization,spark,8.162878787878789
 azure,spark,21.857258718572588
 statistics,spark,11.448651099523916
 ci/cd,spark,23.18908748824083
@@ -380,11 +380,11 @@ excel,spark,1.7801513128615931
 spark,spark,100.0
 deep learning,spark,11.176470588235295
 python,deep learning,13.051750380517504
-sql,deep learning,4.5556312664265555
+sql,deep learning,4.555187852832392
 llm,deep learning,15.35819430814524
 machine learning,deep learning,24.84247218125754
 aws,deep learning,11.821247892074199
-data visualization,deep learning,2.8793332070467894
+data visualization,deep learning,2.878787878787879
 azure,deep learning,9.590429845904298
 statistics,deep learning,16.186805712990253
 ci/cd,deep learning,8.207902163687676

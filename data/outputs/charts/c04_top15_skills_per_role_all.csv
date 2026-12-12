@@ -77,9 +77,9 @@ Data Engineer,gcp,1111,5741,19.352029263194563
 Data Scientist,python,2116,3216,65.79601990049751
 Data Scientist,machine learning,1833,3216,56.99626865671642
 Data Scientist,statistics,1641,3216,51.026119402985074
-Data Scientist,sql,1369,3216,42.568407960199
+Data Scientist,sql,1370,3216,42.59950248756219
 Data Scientist,llm,1043,3216,32.431592039801
-Data Scientist,data visualization,649,3216,20.180348258706466
+Data Scientist,data visualization,650,3216,20.211442786069654
 Data Scientist,pytorch,574,3216,17.84825870646766
 Data Scientist,deep learning,559,3216,17.3818407960199
 Data Scientist,aws,558,3216,17.350746268656717
@@ -89,21 +89,21 @@ Data Scientist,r,373,3216,11.598258706467663
 Data Scientist,azure,369,3216,11.473880597014926
 Data Scientist,tensorflow,366,3216,11.380597014925373
 Data Scientist,pandas,353,3216,10.97636815920398
-"Hardware, Embedded & Robotics",python,2810,12481,22.514221616857625
-"Hardware, Embedded & Robotics",c++,2346,12481,18.796570787597148
-"Hardware, Embedded & Robotics",linux,1440,12481,11.537537056325615
-"Hardware, Embedded & Robotics",git,976,12481,7.819886227065139
-"Hardware, Embedded & Robotics",ci/cd,699,12481,5.600512779424725
-"Hardware, Embedded & Robotics",excel,408,12481,3.268968832625591
-"Hardware, Embedded & Robotics",llm,385,12481,3.084688726864835
-"Hardware, Embedded & Robotics",machine learning,385,12481,3.084688726864835
-"Hardware, Embedded & Robotics",aws,317,12481,2.539860588093903
-"Hardware, Embedded & Robotics",sql,290,12481,2.3235317682877974
-"Hardware, Embedded & Robotics",rust,289,12481,2.31551958977646
-"Hardware, Embedded & Robotics",c#,270,12481,2.1632881980610525
-"Hardware, Embedded & Robotics",data visualization,267,12481,2.139251662527041
-"Hardware, Embedded & Robotics",statistics,229,12481,1.8347888790962263
-"Hardware, Embedded & Robotics",java,211,12481,1.690569665892156
+"Hardware, Embedded & Robotics",python,2810,12482,22.51241788174972
+"Hardware, Embedded & Robotics",c++,2346,12482,18.795064893446565
+"Hardware, Embedded & Robotics",linux,1440,12482,11.536612722320141
+"Hardware, Embedded & Robotics",git,976,12482,7.819259734016984
+"Hardware, Embedded & Robotics",ci/cd,699,12482,5.600064092292902
+"Hardware, Embedded & Robotics",excel,408,12482,3.2687069379907063
+"Hardware, Embedded & Robotics",llm,385,12482,3.084441595898093
+"Hardware, Embedded & Robotics",machine learning,385,12482,3.084441595898093
+"Hardware, Embedded & Robotics",aws,317,12482,2.5396571062329754
+"Hardware, Embedded & Robotics",sql,290,12482,2.3233456176894727
+"Hardware, Embedded & Robotics",rust,289,12482,2.3153340810767506
+"Hardware, Embedded & Robotics",c#,270,12482,2.1631148854350264
+"Hardware, Embedded & Robotics",data visualization,267,12482,2.1390802755968594
+"Hardware, Embedded & Robotics",statistics,229,12482,1.8346418843134114
+"Hardware, Embedded & Robotics",java,211,12482,1.6904342252844096
 ML Engineer,machine learning,3024,4013,75.35509593820085
 ML Engineer,python,2806,4013,69.92275105905806
 ML Engineer,llm,2009,4013,50.0622975330177
@@ -149,7 +149,7 @@ QA & IT Ops,typescript,610,13152,4.638077858880778
 QA & IT Ops,statistics,564,13152,4.288321167883212
 QA & IT Ops,data visualization,553,13152,4.204683698296837
 QA & IT Ops,docker,531,13152,4.037408759124088
-Software Engineering,python,18860,77580,24.31038927558649
+Software Engineering,python,18861,77580,24.31167826759474
 Software Engineering,ci/cd,12453,77580,16.051817478731632
 Software Engineering,aws,12432,77580,16.024748646558393
 Software Engineering,git,10980,77580,14.153132250580047
