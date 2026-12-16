@@ -1,8 +1,15 @@
 role,country_iso,n,median_usd,country
-AI Engineer,IN,47,23650.0,India
-AI Engineer,US,420,214380.0,United States
-Data Analyst,SG,53,71388.24,Singapore
-Data Analyst,US,483,105000.0,United States
-Data Engineer,US,413,150000.0,United States
-Data Scientist,US,279,200000.0,United States
-ML Engineer,US,390,210000.0,United States
+AI Engineer,CA,32,103970.0,Canada
+AI Engineer,IN,32,20156.25,India
+AI Engineer,SG,79,74169.59999999999,Singapore
+AI Engineer,US,738,205000.0,United States
+Data Analyst,FR,37,51466.24999999999,France
+Data Analyst,SG,268,64898.399999999994,Singapore
+Data Analyst,US,1196,105000.0,United States
+Data Engineer,NL,37,68260.5,Netherlands
+Data Engineer,SG,128,67216.2,Singapore
+Data Engineer,US,763,140400.0,United States
+Data Scientist,SG,43,78805.19999999998,Singapore
+Data Scientist,US,515,186000.0,United States
+ML Engineer,SG,49,69534.0,Singapore
+ML Engineer,US,613,203000.0,United States

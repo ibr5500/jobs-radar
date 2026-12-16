@@ -1,71 +1,71 @@
 seniority,skill,postings,share_pct
-Entry / Junior / Intern,python,5192,29.811667432246207
-Entry / Junior / Intern,sql,2453,14.084749655489206
-Entry / Junior / Intern,git,2079,11.937299035369776
-Entry / Junior / Intern,c++,1854,10.645383555351401
-Entry / Junior / Intern,linux,1768,10.15158474965549
-Entry / Junior / Intern,aws,1762,10.117133670188332
-Entry / Junior / Intern,llm,1662,9.542949012402389
-Entry / Junior / Intern,excel,1584,9.095084979329354
-Entry / Junior / Intern,ci/cd,1496,8.589802480477722
-Entry / Junior / Intern,machine learning,1455,8.354386770785485
-Executive / Head / Director,aws,585,17.66837813349441
-Executive / Head / Director,llm,530,16.0072485653881
-Executive / Head / Director,python,475,14.346118997281787
-Executive / Head / Director,ci/cd,426,12.866203563877981
-Executive / Head / Director,azure,395,11.929930534581699
-Executive / Head / Director,gcp,327,9.87617034128662
-Executive / Head / Director,machine learning,325,9.815765629719118
-Executive / Head / Director,sql,307,9.272123225611598
-Executive / Head / Director,data visualization,275,8.305647840531561
-Executive / Head / Director,kubernetes,266,8.0338266384778
-Lead / Manager,python,2812,18.818175734457608
-Lead / Manager,aws,2644,17.69390349996654
-Lead / Manager,ci/cd,2509,16.79047045439336
-Lead / Manager,azure,1891,12.654754734658368
-Lead / Manager,sql,1692,11.323027504517166
-Lead / Manager,llm,1648,11.028575252626647
-Lead / Manager,git,1424,9.529545606638559
-Lead / Manager,kubernetes,1298,8.686341430770259
-Lead / Manager,java,1222,8.177742086595732
-Lead / Manager,data visualization,1114,7.454995650137188
-Mid-level,python,5086,31.097523693060225
-Mid-level,sql,2912,17.80495261387955
-Mid-level,aws,2860,17.48700703148884
-Mid-level,ci/cd,2689,16.44145521247325
-Mid-level,git,2421,14.802812595536533
-Mid-level,linux,2153,13.164169978599816
-Mid-level,azure,2143,13.103026597370834
-Mid-level,llm,1778,10.871293182512993
-Mid-level,kubernetes,1626,9.941913787832467
-Mid-level,data visualization,1584,9.685111586670743
-Senior,python,19572,32.229486060566146
-Senior,aws,12879,21.208029377377443
-Senior,ci/cd,12267,20.200240420241407
-Senior,sql,10420,17.158759695028568
-Senior,git,9474,15.600968267821564
-Senior,azure,9177,15.11189421509378
-Senior,llm,8370,13.782996031419303
-Senior,kubernetes,7960,13.10784329869745
-Senior,linux,6714,11.056037676815913
-Senior,java,6406,10.5488497702834
-Staff / Principal / Architect,python,7211,29.581162571276202
-Staff / Principal / Architect,aws,5930,24.326209131558436
-Staff / Principal / Architect,llm,4578,18.779997538663494
-Staff / Principal / Architect,azure,4487,18.406694835295564
-Staff / Principal / Architect,ci/cd,4151,17.028346392090906
-Staff / Principal / Architect,kubernetes,3603,14.780325716864256
-Staff / Principal / Architect,gcp,3211,13.172252533125487
-Staff / Principal / Architect,sql,2812,11.535463756819954
-Staff / Principal / Architect,java,2635,10.809369487631784
-Staff / Principal / Architect,git,2432,9.976617303195635
-Unspecified,python,11236,19.135855033465607
-Unspecified,linux,7481,12.740773540882538
-Unspecified,aws,6662,11.345947510942317
-Unspecified,sql,6020,10.252567399560604
-Unspecified,ci/cd,5825,9.920465963860552
-Unspecified,git,5476,9.326089548171739
-Unspecified,llm,5182,8.825382768193197
-Unspecified,azure,5154,8.777696408195242
-Unspecified,kubernetes,3848,6.553468331147709
-Unspecified,data visualization,3293,5.608256552616789
+Entry / Junior / Intern,python,9520,29.783506444750348
+Entry / Junior / Intern,sql,4992,15.617569765986735
+Entry / Junior / Intern,git,4079,12.761231385308472
+Entry / Junior / Intern,excel,3470,10.855962958328119
+Entry / Junior / Intern,linux,3404,10.649480665748968
+Entry / Junior / Intern,aws,3291,10.295957952696783
+Entry / Junior / Intern,c++,3254,10.180202728069078
+Entry / Junior / Intern,llm,3087,9.657739957452135
+Entry / Junior / Intern,azure,2943,9.20723313727944
+Entry / Junior / Intern,ci/cd,2865,8.963208609685896
+Executive / Head / Director,aws,1316,20.371517027863778
+Executive / Head / Director,llm,1213,18.777089783281735
+Executive / Head / Director,ci/cd,1136,17.58513931888545
+Executive / Head / Director,python,1099,17.012383900928793
+Executive / Head / Director,azure,1036,16.037151702786378
+Executive / Head / Director,sql,767,11.873065015479876
+Executive / Head / Director,gcp,738,11.424148606811144
+Executive / Head / Director,machine learning,738,11.424148606811144
+Executive / Head / Director,kubernetes,697,10.789473684210527
+Executive / Head / Director,data visualization,631,9.76780185758514
+Lead / Manager,python,5661,21.253989112070585
+Lead / Manager,aws,5142,19.305425192415996
+Lead / Manager,ci/cd,5078,19.06513985357612
+Lead / Manager,azure,4298,16.136662286465178
+Lead / Manager,sql,3471,13.031725173643702
+Lead / Manager,llm,3462,12.997935047869344
+Lead / Manager,git,3012,11.308428759151493
+Lead / Manager,kubernetes,2695,10.11826544021025
+Lead / Manager,gcp,2436,9.145860709592641
+Lead / Manager,java,2414,9.063262624366434
+Mid-level,python,9312,30.737745502558177
+Mid-level,sql,5768,19.039445453045055
+Mid-level,aws,5402,17.83132530120482
+Mid-level,ci/cd,5213,17.207459976893876
+Mid-level,git,4851,16.012543323980854
+Mid-level,azure,4582,15.1246080211256
+Mid-level,linux,3733,12.322165373824063
+Mid-level,llm,3389,11.186664466083512
+Mid-level,data visualization,3024,9.981845188975079
+Mid-level,kubernetes,3001,9.905925070143589
+Senior,python,34919,32.89218364386504
+Senior,ci/cd,22739,21.419151862248263
+Senior,aws,22576,21.265612931180648
+Senior,sql,19603,18.465175863303255
+Senior,azure,17753,16.722556093517454
+Senior,git,17711,16.682993914960157
+Senior,llm,14941,14.073774043443041
+Senior,kubernetes,14081,13.263691339650721
+Senior,linux,12277,11.56440157495149
+Senior,java,11421,10.758086697688439
+Staff / Principal / Architect,python,12903,30.923906530856797
+Staff / Principal / Architect,aws,10365,24.841222288795688
+Staff / Principal / Architect,azure,8592,20.591971240263632
+Staff / Principal / Architect,llm,8164,19.566207309766327
+Staff / Principal / Architect,ci/cd,8073,19.34811264230078
+Staff / Principal / Architect,kubernetes,6213,14.890353505092872
+Staff / Principal / Architect,gcp,5610,13.445176752546434
+Staff / Principal / Architect,sql,5338,12.793289394847212
+Staff / Principal / Architect,java,4774,11.4415817855003
+Staff / Principal / Architect,git,4622,11.077291791491911
+Unspecified,python,19526,21.40445496799088
+Unspecified,sql,11214,12.292817679558011
+Unspecified,linux,11073,12.138253091291764
+Unspecified,aws,10750,11.78417960185916
+Unspecified,ci/cd,10610,11.630711216346576
+Unspecified,git,10037,11.00258703849864
+Unspecified,azure,9514,10.429272998333772
+Unspecified,llm,8692,9.52819433482417
+Unspecified,kubernetes,6658,7.29851793387705
+Unspecified,data visualization,5927,6.4971937209506265

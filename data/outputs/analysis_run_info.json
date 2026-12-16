@@ -1,13 +1,13 @@
 {
   "clean_file": "../data/processed/clean_data_jobs.parquet",
   "window_months": 12,
-  "postings_before_window_cut": 391020,
-  "postings_in_clean_table": 212501,
-  "postings_charted": 198055,
+  "postings_before_window_cut": 409301,
+  "postings_in_clean_table": 359630,
+  "postings_charted": 335597,
   "excluded_roles": [
     "Other / Unclassified"
   ],
-  "postings_excluded": 14446,
+  "postings_excluded": 24033,
   "focus_roles": [
     "Data Analyst",
     "Data Scientist",
@@ -15,8 +15,8 @@
     "AI Engineer",
     "Data Engineer"
   ],
-  "date_from": "2025-11-01",
-  "date_to": "2026-10-31",
+  "date_from": "2025-12-01",
+  "date_to": "2026-11-30",
   "min_n": 30,
   "min_month_n": 100,
   "figures": 60

@@ -1,46 +1,59 @@
 role,country_iso,n,median_usd,country
-AI Engineer,IN,47,23650.0,India
-AI Engineer,US,420,214380.0,United States
-"Cloud, DevOps & Infra",CA,73,110643.75,Canada
-"Cloud, DevOps & Infra",DE,67,78553.74999999999,Germany
-"Cloud, DevOps & Infra",ES,34,43881.75,Spain
-"Cloud, DevOps & Infra",GB,53,188558.0,United Kingdom
-"Cloud, DevOps & Infra",IN,43,21500.0,India
-"Cloud, DevOps & Infra",NL,65,67805.43,Netherlands
-"Cloud, DevOps & Infra",SG,130,64898.399999999994,Singapore
-"Cloud, DevOps & Infra",US,2587,150000.0,United States
-Cybersecurity,CA,31,122024.25,Canada
-Cybersecurity,DE,61,73136.24999999999,Germany
-Cybersecurity,GB,35,201562.0,United Kingdom
-Cybersecurity,NL,43,71510.99999999999,Netherlands
-Cybersecurity,SG,74,64898.399999999994,Singapore
-Cybersecurity,US,1121,150000.0,United States
-Data Analyst,SG,53,71388.24,Singapore
-Data Analyst,US,483,105000.0,United States
-Data Engineer,US,413,150000.0,United States
-"Hardware, Embedded & Robotics",IN,36,8734.375,India
-"Hardware, Embedded & Robotics",SG,52,46356.0,Singapore
-"Hardware, Embedded & Robotics",US,865,160000.0,United States
-"Product, Project & Design",CA,36,107833.75,Canada
-"Product, Project & Design",GB,32,140768.3,United Kingdom
-"Product, Project & Design",IN,43,18000.0,India
-"Product, Project & Design",US,868,195000.0,United States
-QA & IT Ops,IN,54,10212.499999999998,India
-QA & IT Ops,NL,40,53091.5,Netherlands
-QA & IT Ops,SG,94,41720.399999999994,Singapore
-QA & IT Ops,US,826,96720.0,United States
-Software Engineering,CA,228,98350.0,Canada
-Software Engineering,CL,35,30000.0,Chile
-Software Engineering,DE,198,78553.75,Germany
-Software Engineering,ES,63,63384.75,Spain
-Software Engineering,FR,112,62301.25,France
-Software Engineering,GB,182,149546.0,United Kingdom
-Software Engineering,IN,265,16125.0,India
-Software Engineering,NL,196,68260.5,Netherlands
-Software Engineering,PL,40,72553.54999999999,Poland
-Software Engineering,SG,306,55627.2,Singapore
-Software Engineering,US,5438,175000.0,United States
+AI Engineer,CA,32,103970.0,Canada
+AI Engineer,IN,32,20156.25,India
+AI Engineer,SG,79,74169.59999999999,Singapore
+AI Engineer,US,738,205000.0,United States
+"Cloud, DevOps & Infra",CA,93,105375.0,Canada
+"Cloud, DevOps & Infra",DE,93,81262.5,Germany
+"Cloud, DevOps & Infra",ES,42,49840.99999999999,Spain
+"Cloud, DevOps & Infra",FR,52,64725.581249999996,France
+"Cloud, DevOps & Infra",GB,74,181577.4,United Kingdom
+"Cloud, DevOps & Infra",IN,52,21500.0,India
+"Cloud, DevOps & Infra",NL,78,68748.075,Netherlands
+"Cloud, DevOps & Infra",SG,725,68606.87999999999,Singapore
+"Cloud, DevOps & Infra",US,3966,150000.0,United States
+Cybersecurity,CA,48,107833.75,Canada
+Cybersecurity,DE,76,75032.375,Germany
+Cybersecurity,GB,42,182127.8,United Kingdom
+Cybersecurity,NL,44,74761.49999999999,Netherlands
+Cybersecurity,SG,383,64898.399999999994,Singapore
+Cybersecurity,US,2174,142577.5,United States
+Data Analyst,FR,37,51466.24999999999,France
+Data Analyst,SG,268,64898.399999999994,Singapore
+Data Analyst,US,1196,105000.0,United States
+Data Engineer,NL,37,68260.5,Netherlands
+Data Engineer,SG,128,67216.2,Singapore
+Data Engineer,US,763,140400.0,United States
+"Hardware, Embedded & Robotics",IN,39,10750.0,India
+"Hardware, Embedded & Robotics",SG,355,48673.799999999996,Singapore
+"Hardware, Embedded & Robotics",US,1405,150000.0,United States
+"Product, Project & Design",CA,55,108887.5,Canada
+"Product, Project & Design",DE,34,75845.0,Germany
+"Product, Project & Design",FR,58,62301.25,France
+"Product, Project & Design",GB,49,135241.59999999998,United Kingdom
+"Product, Project & Design",IN,47,16124.999999999998,India
+"Product, Project & Design",SG,140,69997.56,Singapore
+"Product, Project & Design",US,1654,180000.0,United States
+QA & IT Ops,CA,30,69547.5,Canada
+QA & IT Ops,DE,33,63384.75,Germany
+QA & IT Ops,IN,59,10212.499999999998,India
+QA & IT Ops,NL,56,51357.899999999994,Netherlands
+QA & IT Ops,SG,558,38475.479999999996,Singapore
+QA & IT Ops,US,1378,93250.0,United States
+Software Engineering,CA,281,98350.0,Canada
+Software Engineering,CL,43,29400.0,Chile
+Software Engineering,DE,248,81262.5,Germany
+Software Engineering,ES,74,62301.24999999999,Spain
+Software Engineering,FR,166,62301.25,France
+Software Engineering,GB,223,141093.40000000002,United Kingdom
+Software Engineering,IN,337,13437.5,India
+Software Engineering,IT,30,70698.375,Italy
+Software Engineering,LT,30,67074.06749999999,Lithuania
+Software Engineering,NL,238,68260.5,Netherlands
+Software Engineering,PL,46,77227.32,Poland
+Software Engineering,SG,1819,55627.2,Singapore
+Software Engineering,US,9033,162000.0,United States
 Solutions & Field Engineering,CA,33,107500.0,Canada
-Solutions & Field Engineering,GB,39,146272.5,United Kingdom
-Solutions & Field Engineering,SG,86,46356.0,Singapore
-Solutions & Field Engineering,US,829,176000.0,United States
+Solutions & Field Engineering,GB,37,156048.0,United Kingdom
+Solutions & Field Engineering,SG,377,45428.88,Singapore
+Solutions & Field Engineering,US,1357,170000.0,United States

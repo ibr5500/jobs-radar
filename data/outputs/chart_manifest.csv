@@ -5,10 +5,10 @@ c02_roles_by_country_all.png,2. All roles: roles by country - share of each coun
 c02_roles_by_country_focus.png,2. Focus roles: roles by country - share of each country's postings,focus
 c02a_top_countries_all.png,2a. All roles: top 15 countries by number of postings,all
 c02a_top_countries_focus.png,2a. Focus roles: top 15 countries by number of postings,focus
-c03a_roles_by_month_all.png,3a. All roles: roles by month - share of that month's postings (Nov 2025 to Oct 2026),all
-c03a_roles_by_month_focus.png,3a. Focus roles: roles by month - share of that month's postings (Nov 2025 to Oct 2026),focus
-c03b_roles_this_year_vs_last_year_all.png,"3b. All roles: role share by month - this year (Nov 2025 to Oct 2026, solid) vs last year (dashed)",all
-c03b_roles_this_year_vs_last_year_focus.png,"3b. Focus roles: role share by month - this year (Nov 2025 to Oct 2026, solid) vs last year (dashed)",focus
+c03a_roles_by_month_all.png,3a. All roles: roles by month - share of that month's postings (Dec 2025 to Nov 2026),all
+c03a_roles_by_month_focus.png,3a. Focus roles: roles by month - share of that month's postings (Dec 2025 to Nov 2026),focus
+c03b_roles_this_year_vs_last_year_all.png,"3b. All roles: role share by month - this year (Dec 2025 to Nov 2026, solid) vs last year (dashed)",all
+c03b_roles_this_year_vs_last_year_focus.png,"3b. Focus roles: role share by month - this year (Dec 2025 to Nov 2026, solid) vs last year (dashed)",focus
 c04_top15_skills_per_role_all.png,4. All roles: top 15 skills per role - % of the role's postings with a description,all
 c04_top15_skills_per_role_focus.png,4. Focus roles: top 15 skills per role - % of the role's postings with a description,focus
 c05_skills_by_month_12m_focus_data_analyst.png,5. Data Analyst: top 15 skills by month (last 12 months) - % of month's postings with a description,
@@ -43,18 +43,18 @@ c14_signature_skills_lift_all.png,14. All roles: signature skills - how many tim
 c14_signature_skills_lift_focus.png,14. Focus roles: signature skills - how many times more common in the role than in all focus-role postings (dashed line = average),focus
 c15_role_skill_overlap_all.png,15. All roles: skill overlap between roles (100 = identical skill profile),all
 c15_role_skill_overlap_focus.png,15. Focus roles: skill overlap between roles (100 = identical skill profile),focus
-c16_rising_falling_skills_all.png,"16. All roles: rising (blue) and falling (orange) skills, May 2026 to Oct 2026 vs Nov 2025 to Apr 2026",all
-c16_rising_falling_skills_focus.png,"16. Focus roles: rising (blue) and falling (orange) skills, May 2026 to Oct 2026 vs Nov 2025 to Apr 2026",focus
+c16_rising_falling_skills_all.png,"16. All roles: rising (blue) and falling (orange) skills, Jun 2026 to Nov 2026 vs Dec 2025 to May 2026",all
+c16_rising_falling_skills_focus.png,"16. Focus roles: rising (blue) and falling (orange) skills, Jun 2026 to Nov 2026 vs Dec 2025 to May 2026",focus
 c17a_seniority_mix_by_role_all.png,17a. All roles: seniority mix of each role (the entry-level reality),all
 c17b_entry_level_skills_all.png,17b. All roles: skills asked at entry level (top 15) versus all postings,all
 c17a_seniority_mix_by_role_focus.png,17a. Focus roles: seniority mix of each role (the entry-level reality),focus
 c17b_entry_level_skills_focus.png,17b. Focus roles: skills asked at entry level (top 15) versus all postings,focus
-c17c_entry_share_all.png,"17c. All roles: entry / junior share - 8.8% of all postings, 12.7% of those that state a level",all
-c17c_entry_share_focus.png,"17c. Focus roles: entry / junior share - 9.5% of all postings, 13.6% of those that state a level",focus
+c17c_entry_share_all.png,"17c. All roles: entry / junior share - 9.5% of all postings, 13.1% of those that state a level",all
+c17c_entry_share_focus.png,"17c. Focus roles: entry / junior share - 10.6% of all postings, 14.6% of those that state a level",focus
 c18a_gcc_roles_all.png,"18a. All roles, GCC: top 10 roles by number of postings, split by country",all
-c18b_gcc_top_skills_all.png,"18b. All roles, GCC: top 10 skills (n=2,143)",all
+c18b_gcc_top_skills_all.png,"18b. All roles, GCC: top 10 skills (n=3,259)",all
 c18a_gcc_roles_focus.png,"18a. Focus roles, GCC: top 10 roles by number of postings, split by country",focus
-c18b_gcc_top_skills_focus.png,"18b. Focus roles, GCC: top 10 skills (n=235)",focus
+c18b_gcc_top_skills_focus.png,"18b. Focus roles, GCC: top 10 skills (n=384)",focus
 c19_top_companies_per_role_all.png,19. All roles: top 10 hiring companies per role (distinct company-title-location postings),all
 c19_top_companies_per_role_focus.png,19. Focus roles: top 10 hiring companies per role (distinct company-title-location postings),focus
 c21_my_skill_coverage_all.png,21. All roles: your skill coverage per role,all

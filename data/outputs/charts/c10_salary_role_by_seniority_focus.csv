@@ -1,21 +1,26 @@
 role,seniority,n,median_usd
-AI Engineer,Entry / Junior / Intern,52,101252.25
-AI Engineer,Lead / Manager,43,225000.0
-AI Engineer,Mid-level,52,115890.0
-AI Engineer,Senior,172,166200.0
-AI Engineer,Staff / Principal / Architect,96,245600.0
-Data Analyst,Entry / Junior / Intern,102,70756.69999999998
-Data Analyst,Mid-level,113,85758.59999999999
-Data Analyst,Senior,245,109000.0
-Data Engineer,Entry / Junior / Intern,31,82500.0
-Data Engineer,Mid-level,111,102058.66500000001
-Data Engineer,Senior,251,140000.0
-Data Engineer,Staff / Principal / Architect,54,199500.0
-Data Scientist,Entry / Junior / Intern,33,105000.0
-Data Scientist,Mid-level,43,127800.0
-Data Scientist,Senior,112,172008.59999999998
-Data Scientist,Staff / Principal / Architect,46,230000.0
-ML Engineer,Entry / Junior / Intern,37,150000.0
-ML Engineer,Mid-level,49,171000.0
-ML Engineer,Senior,182,187500.0
-ML Engineer,Staff / Principal / Architect,92,243575.0
+AI Engineer,Entry / Junior / Intern,73,116130.0
+AI Engineer,Lead / Manager,89,212500.0
+AI Engineer,Mid-level,82,126250.0
+AI Engineer,Senior,313,160000.0
+AI Engineer,Staff / Principal / Architect,165,240000.0
+Data Analyst,Entry / Junior / Intern,253,70000.0
+Data Analyst,Executive / Head / Director,35,187352.5
+Data Analyst,Lead / Manager,94,119012.79999999999
+Data Analyst,Mid-level,251,85000.0
+Data Analyst,Senior,602,105000.0
+Data Analyst,Staff / Principal / Architect,41,187500.0
+Data Engineer,Entry / Junior / Intern,76,81850.0
+Data Engineer,Lead / Manager,48,133271.0
+Data Engineer,Mid-level,191,102058.66500000001
+Data Engineer,Senior,470,130182.55
+Data Engineer,Staff / Principal / Architect,91,199000.0
+Data Scientist,Entry / Junior / Intern,57,122500.0
+Data Scientist,Lead / Manager,32,141418.5
+Data Scientist,Mid-level,69,130000.0
+Data Scientist,Senior,223,165000.0
+Data Scientist,Staff / Principal / Architect,75,230000.0
+ML Engineer,Entry / Junior / Intern,76,143426.25
+ML Engineer,Mid-level,84,160000.0
+ML Engineer,Senior,262,187100.5
+ML Engineer,Staff / Principal / Architect,129,240000.0

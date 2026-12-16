@@ -1,181 +1,181 @@
 role,skill,postings,role_postings_with_description,share_pct
-AI Engineer,llm,3839,5134,74.77600311647838
-AI Engineer,python,3063,5134,59.661082976236855
-AI Engineer,aws,1658,5134,32.29450720685625
-AI Engineer,machine learning,1518,5134,29.56758862485391
-AI Engineer,azure,1330,5134,25.905726529022203
-AI Engineer,ci/cd,1268,5134,24.6980911569926
-AI Engineer,langchain,1222,5134,23.802103622906117
-AI Engineer,openai,1171,5134,22.808726139462408
-AI Engineer,gcp,1019,5134,19.848071679002725
-AI Engineer,vector db,996,5134,19.400077911959485
-AI Engineer,git,893,5134,17.393844955200624
-AI Engineer,sql,849,5134,16.53681340085703
-AI Engineer,typescript,830,5134,16.16673159329957
-AI Engineer,docker,810,5134,15.777171795870665
-AI Engineer,kubernetes,754,5134,14.68640436306973
-"Cloud, DevOps & Infra",linux,9271,32616,28.424699533971058
-"Cloud, DevOps & Infra",aws,8543,32616,26.192666176109885
-"Cloud, DevOps & Infra",python,8306,32616,25.466028942850134
-"Cloud, DevOps & Infra",ci/cd,7426,32616,22.76796664213883
-"Cloud, DevOps & Infra",kubernetes,7163,32616,21.961613931812607
-"Cloud, DevOps & Infra",azure,6232,32616,19.107186656855532
-"Cloud, DevOps & Infra",terraform,6075,32616,18.625827814569536
-"Cloud, DevOps & Infra",git,4955,32616,15.191930340936963
-"Cloud, DevOps & Infra",gcp,3863,32616,11.843880304145205
-"Cloud, DevOps & Infra",docker,3840,32616,11.77336276674025
-"Cloud, DevOps & Infra",sql,2537,32616,7.7783909737552115
-"Cloud, DevOps & Infra",llm,2370,32616,7.2663723325974985
-"Cloud, DevOps & Infra",java,2237,32616,6.85859700760363
-"Cloud, DevOps & Infra",data visualization,2228,32616,6.831003188619082
-"Cloud, DevOps & Infra",go,1738,32616,5.328673043904832
-Cybersecurity,aws,3045,15237,19.98424886788738
-Cybersecurity,python,2991,15237,19.629848395353417
-Cybersecurity,azure,2256,15237,14.80606418586336
-Cybersecurity,ci/cd,1682,15237,11.038918422261599
-Cybersecurity,gcp,1543,15237,10.126665354072324
-Cybersecurity,linux,1527,15237,10.021657806654853
-Cybersecurity,llm,1362,15237,8.938767473912188
-Cybersecurity,kubernetes,1342,15237,8.80750803964035
-Cybersecurity,terraform,888,15237,5.82791888166962
-Cybersecurity,data visualization,816,15237,5.355384918291002
-Cybersecurity,git,754,15237,4.948480672048303
-Cybersecurity,go,720,15237,4.725339633786178
-Cybersecurity,c++,646,15237,4.239679726980377
-Cybersecurity,java,627,15237,4.114983264422131
-Cybersecurity,machine learning,476,15237,3.1239745356697513
-Data Analyst,sql,3272,8487,38.55308118298574
-Data Analyst,data visualization,2809,8487,33.09767880287499
-Data Analyst,power bi,1960,8487,23.094143984918112
-Data Analyst,python,1933,8487,22.77601036879934
-Data Analyst,excel,1814,8487,21.373865912572168
-Data Analyst,tableau,1396,8487,16.448686225992695
-Data Analyst,statistics,1259,8487,14.834452692353011
-Data Analyst,azure,658,8487,7.75303405207965
-Data Analyst,etl,591,8487,6.963591375044185
-Data Analyst,llm,553,8487,6.515847767173325
-Data Analyst,looker,532,8487,6.268410510192059
-Data Analyst,snowflake,504,8487,5.938494167550371
-Data Analyst,aws,485,8487,5.714622363614941
-Data Analyst,machine learning,467,8487,5.502533286202428
-Data Analyst,r,443,8487,5.21974784965241
-Data Engineer,sql,4153,5741,72.33931370841317
-Data Engineer,python,3222,5741,56.122626720083616
-Data Engineer,etl,2360,5741,41.107820937118966
-Data Engineer,aws,1999,5741,34.81971781919526
-Data Engineer,azure,1865,5741,32.485629681240205
-Data Engineer,ci/cd,1712,5741,29.820588747604948
-Data Engineer,databricks,1405,5741,24.473088312140742
-Data Engineer,snowflake,1310,5741,22.818324333739767
-Data Engineer,git,1304,5741,22.7138129245776
-Data Engineer,data visualization,1281,5741,22.313185856122626
-Data Engineer,spark,1281,5741,22.313185856122626
-Data Engineer,dbt,1210,5741,21.07646751437032
-Data Engineer,power bi,1179,5741,20.53649190036579
-Data Engineer,airflow,1164,5741,20.27521337746037
-Data Engineer,gcp,1111,5741,19.352029263194563
-Data Scientist,python,2116,3216,65.79601990049751
-Data Scientist,machine learning,1833,3216,56.99626865671642
-Data Scientist,statistics,1641,3216,51.026119402985074
-Data Scientist,sql,1370,3216,42.59950248756219
-Data Scientist,llm,1043,3216,32.431592039801
-Data Scientist,data visualization,650,3216,20.211442786069654
-Data Scientist,pytorch,574,3216,17.84825870646766
-Data Scientist,deep learning,559,3216,17.3818407960199
-Data Scientist,aws,558,3216,17.350746268656717
-Data Scientist,nlp,421,3216,13.090796019900496
-Data Scientist,scikit-learn,392,3216,12.189054726368159
-Data Scientist,r,373,3216,11.598258706467663
-Data Scientist,azure,369,3216,11.473880597014926
-Data Scientist,tensorflow,366,3216,11.380597014925373
-Data Scientist,pandas,353,3216,10.97636815920398
-"Hardware, Embedded & Robotics",python,2810,12482,22.51241788174972
-"Hardware, Embedded & Robotics",c++,2346,12482,18.795064893446565
-"Hardware, Embedded & Robotics",linux,1440,12482,11.536612722320141
-"Hardware, Embedded & Robotics",git,976,12482,7.819259734016984
-"Hardware, Embedded & Robotics",ci/cd,699,12482,5.600064092292902
-"Hardware, Embedded & Robotics",excel,408,12482,3.2687069379907063
-"Hardware, Embedded & Robotics",llm,385,12482,3.084441595898093
-"Hardware, Embedded & Robotics",machine learning,385,12482,3.084441595898093
-"Hardware, Embedded & Robotics",aws,317,12482,2.5396571062329754
-"Hardware, Embedded & Robotics",sql,290,12482,2.3233456176894727
-"Hardware, Embedded & Robotics",rust,289,12482,2.3153340810767506
-"Hardware, Embedded & Robotics",c#,270,12482,2.1631148854350264
-"Hardware, Embedded & Robotics",data visualization,267,12482,2.1390802755968594
-"Hardware, Embedded & Robotics",statistics,229,12482,1.8346418843134114
-"Hardware, Embedded & Robotics",java,211,12482,1.6904342252844096
-ML Engineer,machine learning,3024,4013,75.35509593820085
-ML Engineer,python,2806,4013,69.92275105905806
-ML Engineer,llm,2009,4013,50.0622975330177
-ML Engineer,pytorch,1773,4013,44.18141041614752
-ML Engineer,deep learning,1238,4013,30.849738350361328
-ML Engineer,aws,1230,4013,30.65038624470471
-ML Engineer,tensorflow,1109,4013,27.63518564664839
-ML Engineer,statistics,818,4013,20.383752803388987
-ML Engineer,ci/cd,809,4013,20.159481684525293
-ML Engineer,gcp,721,4013,17.966608522302515
-ML Engineer,kubernetes,716,4013,17.842013456267132
-ML Engineer,azure,710,4013,17.69249937702467
-ML Engineer,docker,689,4013,17.16920009967605
-ML Engineer,c++,674,4013,16.795414901569895
-ML Engineer,nlp,661,4013,16.471467729877897
-"Product, Project & Design",llm,1262,9372,13.465642338881775
-"Product, Project & Design",data visualization,913,9372,9.741784037558686
-"Product, Project & Design",sql,819,9372,8.738796414852752
-"Product, Project & Design",machine learning,529,9372,5.644472897994024
-"Product, Project & Design",aws,423,9372,4.513444302176697
-"Product, Project & Design",a/b testing,420,9372,4.481434058898848
-"Product, Project & Design",python,355,9372,3.787878787878788
-"Product, Project & Design",excel,351,9372,3.745198463508323
-"Product, Project & Design",git,315,9372,3.3610755441741356
-"Product, Project & Design",azure,285,9372,3.0409731113956466
-"Product, Project & Design",openai,273,9372,2.9129321382842512
-"Product, Project & Design",javascript,267,9372,2.848911651728553
-"Product, Project & Design",ci/cd,256,9372,2.731540759709774
-"Product, Project & Design",react,217,9372,2.315407597097738
-"Product, Project & Design",typescript,192,9372,2.0486555697823303
-QA & IT Ops,python,2912,13152,22.14111922141119
-QA & IT Ops,ci/cd,1875,13152,14.25638686131387
-QA & IT Ops,git,1464,13152,11.13138686131387
-QA & IT Ops,sql,1331,13152,10.120133819951338
-QA & IT Ops,linux,1254,13152,9.534671532846716
-QA & IT Ops,azure,1027,13152,7.808698296836983
-QA & IT Ops,java,1021,13152,7.763077858880779
-QA & IT Ops,aws,902,13152,6.858272506082725
-QA & IT Ops,excel,836,13152,6.356447688564478
-QA & IT Ops,javascript,791,13152,6.014294403892944
-QA & IT Ops,c++,770,13152,5.854622871046229
-QA & IT Ops,typescript,610,13152,4.638077858880778
-QA & IT Ops,statistics,564,13152,4.288321167883212
-QA & IT Ops,data visualization,553,13152,4.204683698296837
-QA & IT Ops,docker,531,13152,4.037408759124088
-Software Engineering,python,18861,77580,24.31167826759474
-Software Engineering,ci/cd,12453,77580,16.051817478731632
-Software Engineering,aws,12432,77580,16.024748646558393
-Software Engineering,git,10980,77580,14.153132250580047
-Software Engineering,java,10139,77580,13.069089971642175
-Software Engineering,sql,9802,77580,12.634699664862078
-Software Engineering,typescript,9012,77580,11.616395978344935
-Software Engineering,azure,8400,77580,10.827532869296212
-Software Engineering,llm,7920,77580,10.208816705336426
-Software Engineering,javascript,7907,77580,10.192059809229184
-Software Engineering,kubernetes,7533,77580,9.709976798143853
-Software Engineering,c++,7426,77580,9.57205465326115
-Software Engineering,react,7092,77580,9.1415313225058
-Software Engineering,docker,6746,77580,8.695540087651457
-Software Engineering,linux,6102,77580,7.865429234338747
-Solutions & Field Engineering,python,2209,8816,25.056715063520873
-Solutions & Field Engineering,llm,1771,8816,20.08847549909256
-Solutions & Field Engineering,aws,1730,8816,19.623411978221416
-Solutions & Field Engineering,azure,1377,8816,15.619328493647913
-Solutions & Field Engineering,sql,1098,8816,12.454627949183303
-Solutions & Field Engineering,gcp,1067,8816,12.102994555353902
-Solutions & Field Engineering,javascript,747,8816,8.47323049001815
-Solutions & Field Engineering,ci/cd,720,8816,8.166969147005444
-Solutions & Field Engineering,kubernetes,717,8816,8.132940108892923
-Solutions & Field Engineering,typescript,707,8816,8.01950998185118
-Solutions & Field Engineering,git,568,8816,6.442831215970962
-Solutions & Field Engineering,java,518,8816,5.875680580762251
-Solutions & Field Engineering,openai,480,8816,5.44464609800363
-Solutions & Field Engineering,databricks,466,8816,5.28584392014519
-Solutions & Field Engineering,machine learning,466,8816,5.28584392014519
+AI Engineer,llm,7093,9094,77.99648119639323
+AI Engineer,python,5900,9094,64.87794149989003
+AI Engineer,aws,3178,9094,34.94611831977128
+AI Engineer,machine learning,2869,9094,31.548273586980425
+AI Engineer,azure,2829,9094,31.108423136133716
+AI Engineer,ci/cd,2654,9094,29.18407741367935
+AI Engineer,langchain,2287,9094,25.148449527160764
+AI Engineer,openai,2044,9094,22.476358038266987
+AI Engineer,gcp,1963,9094,21.5856608753024
+AI Engineer,git,1830,9094,20.12315812623708
+AI Engineer,vector db,1793,9094,19.71629645920387
+AI Engineer,sql,1686,9094,18.539696503188914
+AI Engineer,docker,1582,9094,17.396085330987464
+AI Engineer,typescript,1538,9094,16.91224983505608
+AI Engineer,kubernetes,1527,9094,16.791290961073237
+"Cloud, DevOps & Infra",python,15223,53571,28.41649399861866
+"Cloud, DevOps & Infra",aws,15217,53571,28.405293909017935
+"Cloud, DevOps & Infra",linux,14346,53571,26.77941423531388
+"Cloud, DevOps & Infra",ci/cd,14163,53571,26.43781150249202
+"Cloud, DevOps & Infra",kubernetes,13117,53571,24.485262548767057
+"Cloud, DevOps & Infra",azure,12339,53571,23.032984263874113
+"Cloud, DevOps & Infra",terraform,11358,53571,21.201769614156913
+"Cloud, DevOps & Infra",git,9883,53571,18.4484142539807
+"Cloud, DevOps & Infra",gcp,7105,53571,13.26277276884882
+"Cloud, DevOps & Infra",docker,7029,53571,13.120904967239738
+"Cloud, DevOps & Infra",sql,4966,53571,9.269940826193276
+"Cloud, DevOps & Infra",llm,4395,53571,8.204065632525062
+"Cloud, DevOps & Infra",data visualization,4173,53571,7.789662317298538
+"Cloud, DevOps & Infra",java,4013,53571,7.490993261279423
+"Cloud, DevOps & Infra",go,2962,53571,5.529110899553863
+Cybersecurity,python,5935,28706,20.675120183933675
+Cybersecurity,aws,5765,28706,20.082909496272556
+Cybersecurity,azure,4833,28706,16.836201490977494
+Cybersecurity,ci/cd,3387,28706,11.798927053577648
+Cybersecurity,linux,3291,28706,11.464502194663137
+Cybersecurity,gcp,3037,28706,10.579669755451821
+Cybersecurity,llm,2798,28706,9.7470912004459
+Cybersecurity,kubernetes,2478,28706,8.632341670730858
+Cybersecurity,data visualization,1850,28706,6.444645718665088
+Cybersecurity,terraform,1679,28706,5.848951438723612
+Cybersecurity,git,1617,28706,5.632968717341322
+Cybersecurity,java,1376,28706,4.793422977774681
+Cybersecurity,go,1214,28706,4.2290810283564415
+Cybersecurity,c++,1203,28706,4.190761513272487
+Cybersecurity,sql,1007,28706,3.5079774263220234
+Data Analyst,sql,7063,16710,42.268102932375825
+Data Analyst,data visualization,5856,16710,35.044883303411126
+Data Analyst,power bi,4328,16710,25.90065828845003
+Data Analyst,excel,4202,16710,25.146618791143027
+Data Analyst,python,3981,16710,23.824057450628366
+Data Analyst,tableau,2854,16710,17.079593058049074
+Data Analyst,statistics,2828,16710,16.923997606223818
+Data Analyst,azure,1529,16710,9.150209455415919
+Data Analyst,llm,1293,16710,7.737881508078995
+Data Analyst,etl,1210,16710,7.241172950329144
+Data Analyst,snowflake,1068,16710,6.391382405745063
+Data Analyst,machine learning,1024,16710,6.128067025733094
+Data Analyst,r,992,16710,5.9365649311789355
+Data Analyst,aws,943,16710,5.643327348892878
+Data Analyst,git,873,16710,5.224416517055655
+Data Engineer,sql,7798,10168,76.69158143194336
+Data Engineer,python,6039,10168,59.392210857592445
+Data Engineer,etl,4358,10168,42.85995279307632
+Data Engineer,azure,3643,10168,35.82808811959087
+Data Engineer,aws,3619,10168,35.59205350118017
+Data Engineer,ci/cd,3318,10168,32.63178599527931
+Data Engineer,databricks,2762,10168,27.16365066876475
+Data Engineer,git,2631,10168,25.87529504327301
+Data Engineer,spark,2575,10168,25.324547600314713
+Data Engineer,snowflake,2472,10168,24.31156569630212
+Data Engineer,data visualization,2428,10168,23.878835562549174
+Data Engineer,power bi,2312,10168,22.738001573564123
+Data Engineer,dbt,2091,10168,20.56451612903226
+Data Engineer,airflow,2046,10168,20.121951219512198
+Data Engineer,gcp,1940,10168,19.079464988198268
+Data Scientist,python,4037,5607,71.99928660602818
+Data Scientist,machine learning,3475,5607,61.976101301944
+Data Scientist,statistics,3210,5607,57.24986623863029
+Data Scientist,sql,2637,5607,47.03049759229535
+Data Scientist,llm,1957,5607,34.9028000713394
+Data Scientist,data visualization,1256,5607,22.400570715177455
+Data Scientist,pytorch,1094,5607,19.511325129302655
+Data Scientist,aws,1069,5607,19.065453896914573
+Data Scientist,deep learning,975,5607,17.388978063135365
+Data Scientist,nlp,827,5607,14.749420367397894
+Data Scientist,scikit-learn,750,5607,13.376136971642591
+Data Scientist,azure,748,5607,13.340467273051543
+Data Scientist,r,733,5607,13.072944533618692
+Data Scientist,tensorflow,705,5607,12.573568753344034
+Data Scientist,git,702,5607,12.520064205457466
+"Hardware, Embedded & Robotics",python,5101,20540,24.834469328140212
+"Hardware, Embedded & Robotics",c++,3952,20540,19.240506329113924
+"Hardware, Embedded & Robotics",linux,2466,20540,12.005842259006815
+"Hardware, Embedded & Robotics",git,1837,20540,8.94352482960078
+"Hardware, Embedded & Robotics",ci/cd,1152,20540,5.60856864654333
+"Hardware, Embedded & Robotics",excel,923,20540,4.493670886075949
+"Hardware, Embedded & Robotics",machine learning,702,20540,3.4177215189873418
+"Hardware, Embedded & Robotics",llm,687,20540,3.344693281402142
+"Hardware, Embedded & Robotics",sql,579,20540,2.818889970788705
+"Hardware, Embedded & Robotics",statistics,492,20540,2.3953261927945473
+"Hardware, Embedded & Robotics",c#,488,20540,2.3758519961051605
+"Hardware, Embedded & Robotics",aws,487,20540,2.370983446932814
+"Hardware, Embedded & Robotics",data visualization,478,20540,2.3271665043816943
+"Hardware, Embedded & Robotics",rust,436,20540,2.122687439143135
+"Hardware, Embedded & Robotics",java,356,20540,1.7332035053554042
+ML Engineer,machine learning,4653,6112,76.12892670157068
+ML Engineer,python,4515,6112,73.87107329842932
+ML Engineer,llm,3134,6112,51.276178010471206
+ML Engineer,pytorch,2788,6112,45.6151832460733
+ML Engineer,deep learning,1999,6112,32.70615183246073
+ML Engineer,aws,1921,6112,31.429973821989527
+ML Engineer,tensorflow,1775,6112,29.041230366492147
+ML Engineer,statistics,1398,6112,22.873036649214658
+ML Engineer,ci/cd,1384,6112,22.643979057591622
+ML Engineer,azure,1247,6112,20.402486910994764
+ML Engineer,kubernetes,1212,6112,19.829842931937172
+ML Engineer,docker,1181,6112,19.32264397905759
+ML Engineer,gcp,1161,6112,18.99541884816754
+ML Engineer,sql,1081,6112,17.68651832460733
+ML Engineer,c++,1073,6112,17.555628272251308
+"Product, Project & Design",llm,2287,16091,14.212914051333042
+"Product, Project & Design",data visualization,1618,16091,10.055310421975017
+"Product, Project & Design",sql,1499,16091,9.315766577589956
+"Product, Project & Design",machine learning,925,16091,5.748555092909079
+"Product, Project & Design",excel,773,16091,4.803927661425641
+"Product, Project & Design",a/b testing,772,16091,4.797713007271145
+"Product, Project & Design",aws,720,16091,4.474550991237337
+"Product, Project & Design",azure,645,16091,4.008451929650115
+"Product, Project & Design",python,638,16091,3.964949350568641
+"Product, Project & Design",git,565,16091,3.5112795972904105
+"Product, Project & Design",javascript,499,16091,3.101112423093655
+"Product, Project & Design",openai,492,16091,3.057609844012181
+"Product, Project & Design",ci/cd,453,16091,2.815238331986825
+"Product, Project & Design",statistics,382,16091,2.3739978870175875
+"Product, Project & Design",power bi,331,16091,2.0570505251382762
+QA & IT Ops,python,5094,22864,22.27956613016095
+QA & IT Ops,ci/cd,3343,22864,14.621238628411476
+QA & IT Ops,git,2640,22864,11.546536039188243
+QA & IT Ops,sql,2437,22864,10.658677396780966
+QA & IT Ops,linux,2383,22864,10.422498250524843
+QA & IT Ops,azure,2028,22864,8.869839048285515
+QA & IT Ops,java,1927,22864,8.428096571028691
+QA & IT Ops,excel,1715,22864,7.500874737578727
+QA & IT Ops,aws,1629,22864,7.124737578726383
+QA & IT Ops,javascript,1427,22864,6.241252624212736
+QA & IT Ops,c++,1359,22864,5.943841847445766
+QA & IT Ops,statistics,1088,22864,4.758572428271519
+QA & IT Ops,c#,1021,22864,4.465535339398181
+QA & IT Ops,llm,996,22864,4.356193142057383
+QA & IT Ops,typescript,992,22864,4.338698390482855
+Software Engineering,python,32880,130616,25.173026275494582
+Software Engineering,ci/cd,23602,130616,18.06976174434985
+Software Engineering,aws,21536,130616,16.488025969253385
+Software Engineering,git,20382,130616,15.60452012004655
+Software Engineering,sql,18403,130616,14.089391804985606
+Software Engineering,java,18156,130616,13.900287866723831
+Software Engineering,azure,16214,130616,12.41348686225271
+Software Engineering,typescript,14935,130616,11.434280639431616
+Software Engineering,javascript,14403,130616,11.026979849329331
+Software Engineering,llm,13955,130616,10.683989710295828
+Software Engineering,kubernetes,13157,130616,10.073038525142403
+Software Engineering,c++,12912,130616,9.885465792858456
+Software Engineering,docker,11996,130616,9.184173455013168
+Software Engineering,react,11764,130616,9.006553561585104
+Software Engineering,linux,11002,130616,8.423164084032585
+Solutions & Field Engineering,python,3597,14386,25.003475601279025
+Solutions & Field Engineering,llm,2953,14386,20.526901153899622
+Solutions & Field Engineering,aws,2758,14386,19.17141665508133
+Solutions & Field Engineering,azure,2309,14386,16.05032670652023
+Solutions & Field Engineering,sql,1997,14386,13.881551508410956
+Solutions & Field Engineering,gcp,1664,14386,11.566801056582788
+Solutions & Field Engineering,ci/cd,1248,14386,8.675100792437092
+Solutions & Field Engineering,typescript,1165,14386,8.098150980119561
+Solutions & Field Engineering,javascript,1148,14386,7.979980536632837
+Solutions & Field Engineering,kubernetes,1128,14386,7.840956485471986
+Solutions & Field Engineering,java,911,14386,6.3325455303767555
+Solutions & Field Engineering,git,904,14386,6.283887112470457
+Solutions & Field Engineering,machine learning,843,14386,5.859863756429863
+Solutions & Field Engineering,excel,800,14386,5.560962046434033
+Solutions & Field Engineering,linux,783,14386,5.44279160294731

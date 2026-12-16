@@ -1,289 +1,289 @@
 k,role,n,total,share_pct,year,month
-0,AI Engineer,30,2909,1.0312822275696116,Last year,Nov
-1,AI Engineer,8,457,1.75054704595186,Last year,Dec
-2,AI Engineer,12,923,1.3001083423618636,Last year,Jan
-3,AI Engineer,11,944,1.1652542372881356,Last year,Feb
-4,AI Engineer,6,891,0.6734006734006733,Last year,Mar
-5,AI Engineer,16,976,1.639344262295082,Last year,Apr
-6,AI Engineer,28,1112,2.5179856115107913,Last year,May
-7,AI Engineer,23,1273,1.8067556952081696,Last year,Jun
-8,AI Engineer,44,1473,2.9871011541072643,Last year,Jul
-9,AI Engineer,40,1379,2.9006526468455403,Last year,Aug
-10,AI Engineer,44,1844,2.386117136659436,Last year,Sep
-11,AI Engineer,55,1929,2.851218247796786,Last year,Oct
-0,AI Engineer,65,2086,3.11601150527325,This year,Nov
-1,AI Engineer,62,2109,2.939781887150308,This year,Dec
-2,AI Engineer,113,3950,2.860759493670886,This year,Jan
-3,AI Engineer,89,7340,1.2125340599455041,This year,Feb
-4,AI Engineer,150,5614,2.6718916993231208,This year,Mar
-5,AI Engineer,183,6754,2.70950547823512,This year,Apr
-6,AI Engineer,277,7580,3.654353562005277,This year,May
-7,AI Engineer,311,11852,2.6240296996287547,This year,Jun
-8,AI Engineer,482,17154,2.809840270490848,This year,Jul
-9,AI Engineer,549,22370,2.454179704962003,This year,Aug
-10,AI Engineer,1091,39773,2.743066904684082,This year,Sep
-11,AI Engineer,1807,71473,2.528227442530746,This year,Oct
-0,"Cloud, DevOps & Infra",551,2909,18.941216913028533,Last year,Nov
-1,"Cloud, DevOps & Infra",54,457,11.816192560175056,Last year,Dec
-2,"Cloud, DevOps & Infra",122,923,13.217768147345613,Last year,Jan
-3,"Cloud, DevOps & Infra",133,944,14.088983050847459,Last year,Feb
-4,"Cloud, DevOps & Infra",142,891,15.937149270482603,Last year,Mar
-5,"Cloud, DevOps & Infra",147,976,15.061475409836063,Last year,Apr
-6,"Cloud, DevOps & Infra",177,1112,15.91726618705036,Last year,May
-7,"Cloud, DevOps & Infra",194,1273,15.239591516103692,Last year,Jun
-8,"Cloud, DevOps & Infra",181,1473,12.287847929395792,Last year,Jul
-9,"Cloud, DevOps & Infra",193,1379,13.995649021029733,Last year,Aug
-10,"Cloud, DevOps & Infra",257,1844,13.937093275488069,Last year,Sep
-11,"Cloud, DevOps & Infra",257,1929,13.32296526697771,Last year,Oct
-0,"Cloud, DevOps & Infra",275,2086,13.18312559923298,This year,Nov
-1,"Cloud, DevOps & Infra",288,2109,13.655761024182079,This year,Dec
-2,"Cloud, DevOps & Infra",533,3950,13.493670886075948,This year,Jan
-3,"Cloud, DevOps & Infra",4038,7340,55.01362397820163,This year,Feb
-4,"Cloud, DevOps & Infra",861,5614,15.336658354114713,This year,Mar
-5,"Cloud, DevOps & Infra",1021,6754,15.116967722830916,This year,Apr
-6,"Cloud, DevOps & Infra",1149,7580,15.158311345646439,This year,May
-7,"Cloud, DevOps & Infra",2369,11852,19.988187647654403,This year,Jun
-8,"Cloud, DevOps & Infra",2581,17154,15.04605339862423,This year,Jul
-9,"Cloud, DevOps & Infra",3377,22370,15.096110862762629,This year,Aug
-10,"Cloud, DevOps & Infra",5868,39773,14.753727403012093,This year,Sep
-11,"Cloud, DevOps & Infra",10591,71473,14.818183090117948,This year,Oct
-0,Cybersecurity,332,2909,11.412856651770367,Last year,Nov
-1,Cybersecurity,28,457,6.12691466083151,Last year,Dec
-2,Cybersecurity,56,923,6.067172264355363,Last year,Jan
-3,Cybersecurity,93,944,9.851694915254237,Last year,Feb
-4,Cybersecurity,65,891,7.295173961840629,Last year,Mar
-5,Cybersecurity,54,976,5.532786885245901,Last year,Apr
-6,Cybersecurity,85,1112,7.643884892086331,Last year,May
-7,Cybersecurity,90,1273,7.0699135899450125,Last year,Jun
-8,Cybersecurity,92,1473,6.245756958587916,Last year,Jul
-9,Cybersecurity,95,1379,6.889050036258158,Last year,Aug
-10,Cybersecurity,115,1844,6.236442516268981,Last year,Sep
-11,Cybersecurity,146,1929,7.568688439606014,Last year,Oct
-0,Cybersecurity,128,2086,6.136145733461169,This year,Nov
-1,Cybersecurity,127,2109,6.02181128496918,This year,Dec
-2,Cybersecurity,376,3950,9.518987341772151,This year,Jan
-3,Cybersecurity,266,7340,3.6239782016348774,This year,Feb
-4,Cybersecurity,316,5614,5.628785179907374,This year,Mar
-5,Cybersecurity,458,6754,6.781166716020135,This year,Apr
-6,Cybersecurity,535,7580,7.058047493403693,This year,May
-7,Cybersecurity,836,11852,7.053661829227134,This year,Jun
-8,Cybersecurity,1275,17154,7.432668765302554,This year,Jul
-9,Cybersecurity,1715,22370,7.666517657577113,This year,Aug
-10,Cybersecurity,3237,39773,8.138687049003092,This year,Sep
-11,Cybersecurity,6209,71473,8.687196563737356,This year,Oct
-0,Data Analyst,215,2909,7.390855964248883,Last year,Nov
-1,Data Analyst,19,457,4.157549234135667,Last year,Dec
-2,Data Analyst,45,923,4.8754062838569885,Last year,Jan
-3,Data Analyst,40,944,4.23728813559322,Last year,Feb
-4,Data Analyst,40,891,4.489337822671156,Last year,Mar
-5,Data Analyst,55,976,5.635245901639344,Last year,Apr
-6,Data Analyst,46,1112,4.136690647482014,Last year,May
-7,Data Analyst,58,1273,4.556166535742341,Last year,Jun
-8,Data Analyst,57,1473,3.8696537678207736,Last year,Jul
-9,Data Analyst,44,1379,3.1907179115300943,Last year,Aug
-10,Data Analyst,62,1844,3.3622559652928414,Last year,Sep
-11,Data Analyst,78,1929,4.043545878693624,Last year,Oct
-0,Data Analyst,91,2086,4.3624161073825505,This year,Nov
-1,Data Analyst,84,2109,3.982930298719772,This year,Dec
-2,Data Analyst,179,3950,4.531645569620253,This year,Jan
-3,Data Analyst,158,7340,2.1525885558583107,This year,Feb
-4,Data Analyst,213,5614,3.7940862130388315,This year,Mar
-5,Data Analyst,273,6754,4.042049156055671,This year,Apr
-6,Data Analyst,289,7580,3.8126649076517154,This year,May
-7,Data Analyst,426,11852,3.594330070874114,This year,Jun
-8,Data Analyst,620,17154,3.614317360382418,This year,Jul
-9,Data Analyst,960,22370,4.29146177916853,This year,Aug
-10,Data Analyst,1814,39773,4.560883011087924,This year,Sep
-11,Data Analyst,3502,71473,4.8997523540357895,This year,Oct
-0,Data Engineer,96,2909,3.300103128222757,Last year,Nov
-1,Data Engineer,14,457,3.063457330415755,Last year,Dec
-2,Data Engineer,32,923,3.4669555796316356,Last year,Jan
-3,Data Engineer,43,944,4.555084745762712,Last year,Feb
-4,Data Engineer,28,891,3.1425364758698096,Last year,Mar
-5,Data Engineer,53,976,5.4303278688524586,Last year,Apr
-6,Data Engineer,44,1112,3.9568345323741005,Last year,May
-7,Data Engineer,41,1273,3.2207384131971715,Last year,Jun
-8,Data Engineer,53,1473,3.5980991174473864,Last year,Jul
-9,Data Engineer,48,1379,3.4807831762146484,Last year,Aug
-10,Data Engineer,57,1844,3.091106290672451,Last year,Sep
-11,Data Engineer,50,1929,2.5920165889061693,Last year,Oct
-0,Data Engineer,81,2086,3.883029721955897,This year,Nov
-1,Data Engineer,81,2109,3.8406827880512093,This year,Dec
-2,Data Engineer,100,3950,2.5316455696202533,This year,Jan
-3,Data Engineer,162,7340,2.20708446866485,This year,Feb
-4,Data Engineer,189,5614,3.366583541147132,This year,Mar
-5,Data Engineer,189,6754,2.7983417234231567,This year,Apr
-6,Data Engineer,247,7580,3.258575197889182,This year,May
-7,Data Engineer,329,11852,2.775902801214985,This year,Jun
-8,Data Engineer,486,17154,2.8331584470094437,This year,Jul
-9,Data Engineer,643,22370,2.8743853375055877,This year,Aug
-10,Data Engineer,1203,39773,3.0246649737258946,This year,Sep
-11,Data Engineer,2102,71473,2.9409707162145144,This year,Oct
-0,Data Scientist,31,2909,1.0656583018219319,Last year,Nov
-1,Data Scientist,5,457,1.0940919037199124,Last year,Dec
-2,Data Scientist,12,923,1.3001083423618636,Last year,Jan
-3,Data Scientist,17,944,1.8008474576271187,Last year,Feb
-4,Data Scientist,9,891,1.0101010101010102,Last year,Mar
-5,Data Scientist,16,976,1.639344262295082,Last year,Apr
-6,Data Scientist,21,1112,1.8884892086330936,Last year,May
-7,Data Scientist,24,1273,1.8853102906520032,Last year,Jun
-8,Data Scientist,27,1473,1.8329938900203666,Last year,Jul
-9,Data Scientist,30,1379,2.1754894851341553,Last year,Aug
-10,Data Scientist,34,1844,1.843817787418655,Last year,Sep
-11,Data Scientist,30,1929,1.5552099533437014,Last year,Oct
-0,Data Scientist,39,2086,1.8696069031639502,This year,Nov
-1,Data Scientist,32,2109,1.5173067804646752,This year,Dec
-2,Data Scientist,78,3950,1.9746835443037976,This year,Jan
-3,Data Scientist,62,7340,0.8446866485013624,This year,Feb
-4,Data Scientist,89,5614,1.5853224082650517,This year,Mar
-5,Data Scientist,118,6754,1.7471128220313887,This year,Apr
-6,Data Scientist,142,7580,1.8733509234828496,This year,May
-7,Data Scientist,208,11852,1.7549780627742155,This year,Jun
-8,Data Scientist,303,17154,1.7663518712836657,This year,Jul
-9,Data Scientist,420,22370,1.8775145283862316,This year,Aug
-10,Data Scientist,641,39773,1.6116460915696578,This year,Sep
-11,Data Scientist,1115,71473,1.5600296615505156,This year,Oct
-0,"Hardware, Embedded & Robotics",115,2909,3.9532485390168444,Last year,Nov
-1,"Hardware, Embedded & Robotics",21,457,4.595185995623632,Last year,Dec
-2,"Hardware, Embedded & Robotics",37,923,4.008667388949079,Last year,Jan
-3,"Hardware, Embedded & Robotics",40,944,4.23728813559322,Last year,Feb
-4,"Hardware, Embedded & Robotics",59,891,6.621773288439956,Last year,Mar
-5,"Hardware, Embedded & Robotics",47,976,4.815573770491803,Last year,Apr
-6,"Hardware, Embedded & Robotics",44,1112,3.9568345323741005,Last year,May
-7,"Hardware, Embedded & Robotics",53,1273,4.163393558523174,Last year,Jun
-8,"Hardware, Embedded & Robotics",66,1473,4.480651731160896,Last year,Jul
-9,"Hardware, Embedded & Robotics",55,1379,3.9883973894126177,Last year,Aug
-10,"Hardware, Embedded & Robotics",64,1844,3.470715835140998,Last year,Sep
-11,"Hardware, Embedded & Robotics",118,1929,6.1171591498185585,Last year,Oct
-0,"Hardware, Embedded & Robotics",93,2086,4.458293384467881,This year,Nov
-1,"Hardware, Embedded & Robotics",118,2109,5.59506875296349,This year,Dec
-2,"Hardware, Embedded & Robotics",250,3950,6.329113924050633,This year,Jan
-3,"Hardware, Embedded & Robotics",207,7340,2.8201634877384194,This year,Feb
-4,"Hardware, Embedded & Robotics",318,5614,5.664410402565016,This year,Mar
-5,"Hardware, Embedded & Robotics",396,6754,5.863192182410423,This year,Apr
-6,"Hardware, Embedded & Robotics",535,7580,7.058047493403693,This year,May
-7,"Hardware, Embedded & Robotics",716,11852,6.041174485318933,This year,Jun
-8,"Hardware, Embedded & Robotics",1185,17154,6.908009793634137,This year,Jul
-9,"Hardware, Embedded & Robotics",1522,22370,6.803755029056773,This year,Aug
-10,"Hardware, Embedded & Robotics",2475,39773,6.2228144721293335,This year,Sep
-11,"Hardware, Embedded & Robotics",4779,71473,6.686441033677053,This year,Oct
-0,ML Engineer,34,2909,1.168786524578893,Last year,Nov
-1,ML Engineer,11,457,2.4070021881838075,Last year,Dec
-2,ML Engineer,26,923,2.8169014084507045,Last year,Jan
-3,ML Engineer,16,944,1.694915254237288,Last year,Feb
-4,ML Engineer,17,891,1.9079685746352413,Last year,Mar
-5,ML Engineer,25,976,2.5614754098360657,Last year,Apr
-6,ML Engineer,27,1112,2.4280575539568345,Last year,May
-7,ML Engineer,26,1273,2.04241948153967,Last year,Jun
-8,ML Engineer,34,1473,2.308214528173795,Last year,Jul
-9,ML Engineer,43,1379,3.118201595358956,Last year,Aug
-10,ML Engineer,50,1844,2.711496746203905,Last year,Sep
-11,ML Engineer,52,1929,2.695697252462416,Last year,Oct
-0,ML Engineer,45,2086,2.1572387344199426,This year,Nov
-1,ML Engineer,54,2109,2.5604551920341394,This year,Dec
-2,ML Engineer,89,3950,2.2531645569620253,This year,Jan
-3,ML Engineer,104,7340,1.416893732970027,This year,Feb
-4,ML Engineer,157,5614,2.7965799786248664,This year,Mar
-5,ML Engineer,210,6754,3.1092685815812855,This year,Apr
-6,ML Engineer,215,7580,2.836411609498681,This year,May
-7,ML Engineer,314,11852,2.6493418832264597,This year,Jun
-8,ML Engineer,359,17154,2.092806342544013,This year,Jul
-9,ML Engineer,478,22370,2.1367903442109966,This year,Aug
-10,ML Engineer,762,39773,1.9158725768737586,This year,Sep
-11,ML Engineer,1249,71473,1.7475130468848374,This year,Oct
-0,"Product, Project & Design",99,2909,3.4032313509797176,Last year,Nov
-1,"Product, Project & Design",19,457,4.157549234135667,Last year,Dec
-2,"Product, Project & Design",27,923,2.925243770314193,Last year,Jan
-3,"Product, Project & Design",34,944,3.6016949152542375,Last year,Feb
-4,"Product, Project & Design",21,891,2.356902356902357,Last year,Mar
-5,"Product, Project & Design",37,976,3.790983606557377,Last year,Apr
-6,"Product, Project & Design",39,1112,3.507194244604316,Last year,May
-7,"Product, Project & Design",49,1273,3.8491751767478397,Last year,Jun
-8,"Product, Project & Design",47,1473,3.1907671418873047,Last year,Jul
-9,"Product, Project & Design",55,1379,3.9883973894126177,Last year,Aug
-10,"Product, Project & Design",60,1844,3.2537960954446854,Last year,Sep
-11,"Product, Project & Design",77,1929,3.9917055469155,Last year,Oct
-0,"Product, Project & Design",88,2086,4.218600191754554,This year,Nov
-1,"Product, Project & Design",88,2109,4.172593646277857,This year,Dec
-2,"Product, Project & Design",161,3950,4.075949367088608,This year,Jan
-3,"Product, Project & Design",176,7340,2.3978201634877383,This year,Feb
-4,"Product, Project & Design",255,5614,4.542215888849306,This year,Mar
-5,"Product, Project & Design",291,6754,4.308557891619781,This year,Apr
-6,"Product, Project & Design",341,7580,4.4986807387862795,This year,May
-7,"Product, Project & Design",513,11852,4.32838339520756,This year,Jun
-8,"Product, Project & Design",814,17154,4.745248921534336,This year,Jul
-9,"Product, Project & Design",1033,22370,4.6177916852928025,This year,Aug
-10,"Product, Project & Design",2010,39773,5.053679631911096,This year,Sep
-11,"Product, Project & Design",3720,71473,5.204762637639388,This year,Oct
-0,QA & IT Ops,201,2909,6.909590924716398,Last year,Nov
-1,QA & IT Ops,42,457,9.190371991247265,Last year,Dec
-2,QA & IT Ops,58,923,6.28385698808234,Last year,Jan
-3,QA & IT Ops,55,944,5.826271186440677,Last year,Feb
-4,QA & IT Ops,68,891,7.631874298540965,Last year,Mar
-5,QA & IT Ops,65,976,6.659836065573771,Last year,Apr
-6,QA & IT Ops,91,1112,8.183453237410072,Last year,May
-7,QA & IT Ops,78,1273,6.12725844461901,Last year,Jun
-8,QA & IT Ops,136,1473,9.23285811269518,Last year,Jul
-9,QA & IT Ops,102,1379,7.396664249456128,Last year,Aug
-10,QA & IT Ops,113,1844,6.127982646420825,Last year,Sep
-11,QA & IT Ops,119,1929,6.168999481596682,Last year,Oct
-0,QA & IT Ops,136,2086,6.519654841802493,This year,Nov
-1,QA & IT Ops,143,2109,6.780464675201517,This year,Dec
-2,QA & IT Ops,226,3950,5.721518987341772,This year,Jan
-3,QA & IT Ops,222,7340,3.024523160762943,This year,Feb
-4,QA & IT Ops,400,5614,7.125044531528323,This year,Mar
-5,QA & IT Ops,434,6754,6.42582173526799,This year,Apr
-6,QA & IT Ops,460,7580,6.068601583113456,This year,May
-7,QA & IT Ops,631,11852,5.323995950050624,This year,Jun
-8,QA & IT Ops,1207,17154,7.0362597644864175,This year,Jul
-9,QA & IT Ops,1508,22370,6.741171211443898,This year,Aug
-10,QA & IT Ops,2715,39773,6.82623890579036,This year,Sep
-11,QA & IT Ops,5239,71473,7.330040714675472,This year,Oct
-0,Software Engineering,1070,2909,36.78239944998281,Last year,Nov
-1,Software Engineering,217,457,47.4835886214442,Last year,Dec
-2,Software Engineering,473,923,51.24593716143012,Last year,Jan
-3,Software Engineering,437,944,46.29237288135593,Last year,Feb
-4,Software Engineering,406,891,45.56677890011223,Last year,Mar
-5,Software Engineering,436,976,44.67213114754098,Last year,Apr
-6,Software Engineering,472,1112,42.44604316546763,Last year,May
-7,Software Engineering,599,1273,47.05420267085624,Last year,Jun
-8,Software Engineering,694,1473,47.114731839782756,Last year,Jul
-9,Software Engineering,612,1379,44.379985496736765,Last year,Aug
-10,Software Engineering,929,1844,50.37960954446855,Last year,Sep
-11,Software Engineering,869,1929,45.04924831518922,Last year,Oct
-0,Software Engineering,956,2086,45.82933844678811,This year,Nov
-1,Software Engineering,947,2109,44.90279753437648,This year,Dec
-2,Software Engineering,1671,3950,42.30379746835443,This year,Jan
-3,Software Engineering,1677,7340,22.847411444141688,This year,Feb
-4,Software Engineering,2420,5614,43.10651941574635,This year,Mar
-5,Software Engineering,2881,6754,42.6562037311223,This year,Apr
-6,Software Engineering,3056,7580,40.31662269129288,This year,May
-7,Software Engineering,4702,11852,39.67262909213635,This year,Jun
-8,Software Engineering,7041,17154,41.04582021685904,This year,Jul
-9,Software Engineering,9071,22370,40.54984354045597,This year,Aug
-10,Software Engineering,16160,39773,40.63057853317577,This year,Sep
-11,Software Engineering,27891,71473,39.023127614623704,This year,Oct
-0,Solutions & Field Engineering,135,2909,4.640770024063252,Last year,Nov
-1,Solutions & Field Engineering,19,457,4.157549234135667,Last year,Dec
-2,Solutions & Field Engineering,23,923,2.4918743228602382,Last year,Jan
-3,Solutions & Field Engineering,25,944,2.6483050847457625,Last year,Feb
-4,Solutions & Field Engineering,30,891,3.3670033670033668,Last year,Mar
-5,Solutions & Field Engineering,25,976,2.5614754098360657,Last year,Apr
-6,Solutions & Field Engineering,38,1112,3.41726618705036,Last year,May
-7,Solutions & Field Engineering,38,1273,2.9850746268656714,Last year,Jun
-8,Solutions & Field Engineering,42,1473,2.8513238289205702,Last year,Jul
-9,Solutions & Field Engineering,62,1379,4.496011602610587,Last year,Aug
-10,Solutions & Field Engineering,59,1844,3.1995661605206074,Last year,Sep
-11,Solutions & Field Engineering,78,1929,4.043545878693624,Last year,Oct
-0,Solutions & Field Engineering,89,2086,4.266538830297219,This year,Nov
-1,Solutions & Field Engineering,85,2109,4.030346135609293,This year,Dec
-2,Solutions & Field Engineering,174,3950,4.405063291139241,This year,Jan
-3,Solutions & Field Engineering,179,7340,2.438692098092643,This year,Feb
-4,Solutions & Field Engineering,246,5614,4.381902386889918,This year,Mar
-5,Solutions & Field Engineering,300,6754,4.441812259401836,This year,Apr
-6,Solutions & Field Engineering,334,7580,4.406332453825858,This year,May
-7,Solutions & Field Engineering,497,11852,4.193385082686466,This year,Jun
-8,Solutions & Field Engineering,801,17154,4.669464847848898,This year,Jul
-9,Solutions & Field Engineering,1094,22370,4.89047831917747,This year,Aug
-10,Solutions & Field Engineering,1797,39773,4.518140447036935,This year,Sep
-11,Solutions & Field Engineering,3269,71473,4.573755124312678,This year,Oct
+0,AI Engineer,28,2581,1.084850833010461,Last year,Dec
+1,AI Engineer,14,1006,1.3916500994035785,Last year,Jan
+2,AI Engineer,13,1047,1.241642788920726,Last year,Feb
+3,AI Engineer,7,1045,0.6698564593301436,Last year,Mar
+4,AI Engineer,16,1096,1.4598540145985401,Last year,Apr
+5,AI Engineer,29,1260,2.301587301587302,Last year,May
+6,AI Engineer,23,1408,1.6335227272727273,Last year,Jun
+7,AI Engineer,48,1718,2.7939464493597206,Last year,Jul
+8,AI Engineer,41,1582,2.5916561314791404,Last year,Aug
+9,AI Engineer,48,2110,2.2748815165876777,Last year,Sep
+10,AI Engineer,62,2117,2.9286726499763818,Last year,Oct
+11,AI Engineer,75,2319,3.2341526520051747,Last year,Nov
+0,AI Engineer,70,2341,2.99017513882956,This year,Dec
+1,AI Engineer,102,4394,2.321347291761493,This year,Jan
+2,AI Engineer,113,7807,1.4474189829640067,This year,Feb
+3,AI Engineer,164,6092,2.6920551543007223,This year,Mar
+4,AI Engineer,186,7249,2.5658711546420196,This year,Apr
+5,AI Engineer,292,8103,3.6036036036036037,This year,May
+6,AI Engineer,339,12576,2.6956106870229006,This year,Jun
+7,AI Engineer,508,18036,2.8165890441339543,This year,Jul
+8,AI Engineer,809,29279,2.763072509307012,This year,Aug
+9,AI Engineer,1226,42656,2.8741560390097525,This year,Sep
+10,AI Engineer,1959,72533,2.700839617829126,This year,Oct
+11,AI Engineer,3343,124531,2.6844721394672812,This year,Nov
+0,"Cloud, DevOps & Infra",509,2581,19.721038357225883,Last year,Dec
+1,"Cloud, DevOps & Infra",133,1006,13.220675944333996,Last year,Jan
+2,"Cloud, DevOps & Infra",151,1047,14.422158548233046,Last year,Feb
+3,"Cloud, DevOps & Infra",155,1045,14.832535885167463,Last year,Mar
+4,"Cloud, DevOps & Infra",168,1096,15.328467153284672,Last year,Apr
+5,"Cloud, DevOps & Infra",196,1260,15.555555555555555,Last year,May
+6,"Cloud, DevOps & Infra",207,1408,14.701704545454545,Last year,Jun
+7,"Cloud, DevOps & Infra",222,1718,12.922002328288706,Last year,Jul
+8,"Cloud, DevOps & Infra",222,1582,14.032869785082175,Last year,Aug
+9,"Cloud, DevOps & Infra",304,2110,14.407582938388625,Last year,Sep
+10,"Cloud, DevOps & Infra",285,2117,13.4624468587624,Last year,Oct
+11,"Cloud, DevOps & Infra",309,2319,13.32470892626132,Last year,Nov
+0,"Cloud, DevOps & Infra",327,2341,13.968389577103801,This year,Dec
+1,"Cloud, DevOps & Infra",591,4394,13.450159308147475,This year,Jan
+2,"Cloud, DevOps & Infra",4118,7807,52.747534264121946,This year,Feb
+3,"Cloud, DevOps & Infra",910,6092,14.937623112278398,This year,Mar
+4,"Cloud, DevOps & Infra",1077,7249,14.857221685749758,This year,Apr
+5,"Cloud, DevOps & Infra",1198,8103,14.78464766135999,This year,May
+6,"Cloud, DevOps & Infra",2452,12576,19.49745547073791,This year,Jun
+7,"Cloud, DevOps & Infra",2680,18036,14.859170547793301,This year,Jul
+8,"Cloud, DevOps & Infra",4186,29279,14.29693637077769,This year,Aug
+9,"Cloud, DevOps & Infra",6270,42656,14.698987246811704,This year,Sep
+10,"Cloud, DevOps & Infra",10693,72533,14.742255249334784,This year,Oct
+11,"Cloud, DevOps & Infra",19206,124531,15.422665842240086,This year,Nov
+0,Cybersecurity,270,2581,10.461061604029446,Last year,Dec
+1,Cybersecurity,63,1006,6.262425447316103,Last year,Jan
+2,Cybersecurity,106,1047,10.124164278892072,Last year,Feb
+3,Cybersecurity,77,1045,7.368421052631578,Last year,Mar
+4,Cybersecurity,67,1096,6.1131386861313874,Last year,Apr
+5,Cybersecurity,103,1260,8.174603174603174,Last year,May
+6,Cybersecurity,103,1408,7.315340909090909,Last year,Jun
+7,Cybersecurity,107,1718,6.228172293364377,Last year,Jul
+8,Cybersecurity,117,1582,7.395701643489254,Last year,Aug
+9,Cybersecurity,143,2110,6.777251184834124,Last year,Sep
+10,Cybersecurity,167,2117,7.8885214926783185,Last year,Oct
+11,Cybersecurity,141,2319,6.0802069857697285,Last year,Nov
+0,Cybersecurity,160,2341,6.834686031610423,This year,Dec
+1,Cybersecurity,445,4394,10.127446517979061,This year,Jan
+2,Cybersecurity,313,7807,4.009222492634815,This year,Feb
+3,Cybersecurity,379,6092,6.221273801707157,This year,Mar
+4,Cybersecurity,505,7249,6.96647813491516,This year,Apr
+5,Cybersecurity,627,8103,7.737874861162532,This year,May
+6,Cybersecurity,901,12576,7.16444020356234,This year,Jun
+7,Cybersecurity,1384,18036,7.673541805278332,This year,Jul
+8,Cybersecurity,2105,29279,7.189453191707367,This year,Aug
+9,Cybersecurity,3391,42656,7.949643660915228,This year,Sep
+10,Cybersecurity,6228,72533,8.586436518550176,This year,Oct
+11,Cybersecurity,12380,124531,9.94129975668709,This year,Nov
+0,Data Analyst,151,2581,5.850445563734986,Last year,Dec
+1,Data Analyst,62,1006,6.163021868787276,Last year,Jan
+2,Data Analyst,55,1047,5.253104106972302,Last year,Feb
+3,Data Analyst,52,1045,4.976076555023924,Last year,Mar
+4,Data Analyst,64,1096,5.839416058394161,Last year,Apr
+5,Data Analyst,63,1260,5.0,Last year,May
+6,Data Analyst,71,1408,5.042613636363636,Last year,Jun
+7,Data Analyst,85,1718,4.947613504074505,Last year,Jul
+8,Data Analyst,67,1582,4.235145385587864,Last year,Aug
+9,Data Analyst,99,2110,4.691943127962086,Last year,Sep
+10,Data Analyst,94,2117,4.440245630609352,Last year,Oct
+11,Data Analyst,120,2319,5.17464424320828,Last year,Nov
+0,Data Analyst,98,2341,4.186245194361384,This year,Dec
+1,Data Analyst,212,4394,4.8247610377787895,This year,Jan
+2,Data Analyst,192,7807,2.459331369283976,This year,Feb
+3,Data Analyst,240,6092,3.939592908732764,This year,Mar
+4,Data Analyst,304,7249,4.193681887156849,This year,Apr
+5,Data Analyst,314,8103,3.875107984697026,This year,May
+6,Data Analyst,449,12576,3.57029262086514,This year,Jun
+7,Data Analyst,699,18036,3.8755821689953422,This year,Jul
+8,Data Analyst,1462,29279,4.99333993647324,This year,Aug
+9,Data Analyst,2032,42656,4.7636909227306825,This year,Sep
+10,Data Analyst,3669,72533,5.058387216853019,This year,Oct
+11,Data Analyst,7102,124531,5.70299764717219,This year,Nov
+0,Data Engineer,89,2581,3.4482758620689653,Last year,Dec
+1,Data Engineer,34,1006,3.3797216699801194,Last year,Jan
+2,Data Engineer,42,1047,4.011461318051576,Last year,Feb
+3,Data Engineer,38,1045,3.6363636363636362,Last year,Mar
+4,Data Engineer,60,1096,5.474452554744526,Last year,Apr
+5,Data Engineer,50,1260,3.968253968253968,Last year,May
+6,Data Engineer,47,1408,3.3380681818181817,Last year,Jun
+7,Data Engineer,64,1718,3.7252619324796274,Last year,Jul
+8,Data Engineer,54,1582,3.4134007585335016,Last year,Aug
+9,Data Engineer,72,2110,3.4123222748815163,Last year,Sep
+10,Data Engineer,67,2117,3.164855928200284,Last year,Oct
+11,Data Engineer,83,2319,3.5791289348857265,Last year,Nov
+0,Data Engineer,76,2341,3.2464758650149506,This year,Dec
+1,Data Engineer,113,4394,2.571688666363223,This year,Jan
+2,Data Engineer,159,7807,2.0366337901882923,This year,Feb
+3,Data Engineer,193,6092,3.1680892974392645,This year,Mar
+4,Data Engineer,206,7249,2.8417712787970757,This year,Apr
+5,Data Engineer,262,8103,3.2333703566580283,This year,May
+6,Data Engineer,364,12576,2.8944020356234095,This year,Jun
+7,Data Engineer,527,18036,2.921933909957862,This year,Jul
+8,Data Engineer,933,29279,3.1865842412650704,This year,Aug
+9,Data Engineer,1290,42656,3.024193548387097,This year,Sep
+10,Data Engineer,2187,72533,3.0151792976989786,This year,Oct
+11,Data Engineer,3894,124531,3.1269322498012544,This year,Nov
+0,Data Scientist,29,2581,1.1235955056179776,Last year,Dec
+1,Data Scientist,12,1006,1.1928429423459244,Last year,Jan
+2,Data Scientist,17,1047,1.6236867239732569,Last year,Feb
+3,Data Scientist,11,1045,1.0526315789473684,Last year,Mar
+4,Data Scientist,21,1096,1.916058394160584,Last year,Apr
+5,Data Scientist,24,1260,1.9047619047619049,Last year,May
+6,Data Scientist,25,1408,1.7755681818181819,Last year,Jun
+7,Data Scientist,25,1718,1.4551804423748544,Last year,Jul
+8,Data Scientist,34,1582,2.1491782553729455,Last year,Aug
+9,Data Scientist,38,2110,1.8009478672985781,Last year,Sep
+10,Data Scientist,38,2117,1.7949929145016534,Last year,Oct
+11,Data Scientist,38,2319,1.6386373436826216,Last year,Nov
+0,Data Scientist,35,2341,1.49508756941478,This year,Dec
+1,Data Scientist,87,4394,1.9799726900318615,This year,Jan
+2,Data Scientist,62,7807,0.7941590879979507,This year,Feb
+3,Data Scientist,98,6092,1.608667104399212,This year,Mar
+4,Data Scientist,130,7249,1.7933508070078632,This year,Apr
+5,Data Scientist,146,8103,1.8018018018018018,This year,May
+6,Data Scientist,214,12576,1.7016539440203562,This year,Jun
+7,Data Scientist,319,18036,1.7686848525171879,This year,Jul
+8,Data Scientist,623,29279,2.127804911369924,This year,Aug
+9,Data Scientist,725,42656,1.6996436609152288,This year,Sep
+10,Data Scientist,1186,72533,1.635117808445811,This year,Oct
+11,Data Scientist,2011,124531,1.614858950783339,This year,Nov
+0,"Hardware, Embedded & Robotics",110,2581,4.261913986826811,Last year,Dec
+1,"Hardware, Embedded & Robotics",38,1006,3.7773359840954273,Last year,Jan
+2,"Hardware, Embedded & Robotics",45,1047,4.297994269340974,Last year,Feb
+3,"Hardware, Embedded & Robotics",63,1045,6.028708133971292,Last year,Mar
+4,"Hardware, Embedded & Robotics",52,1096,4.744525547445255,Last year,Apr
+5,"Hardware, Embedded & Robotics",48,1260,3.8095238095238098,Last year,May
+6,"Hardware, Embedded & Robotics",64,1408,4.545454545454546,Last year,Jun
+7,"Hardware, Embedded & Robotics",68,1718,3.958090803259604,Last year,Jul
+8,"Hardware, Embedded & Robotics",63,1582,3.982300884955752,Last year,Aug
+9,"Hardware, Embedded & Robotics",72,2110,3.4123222748815163,Last year,Sep
+10,"Hardware, Embedded & Robotics",119,2117,5.621162021728861,Last year,Oct
+11,"Hardware, Embedded & Robotics",100,2319,4.3122035360068995,Last year,Nov
+0,"Hardware, Embedded & Robotics",123,2341,5.254164886800513,This year,Dec
+1,"Hardware, Embedded & Robotics",263,4394,5.985434683659536,This year,Jan
+2,"Hardware, Embedded & Robotics",236,7807,3.022928141411554,This year,Feb
+3,"Hardware, Embedded & Robotics",367,6092,6.024294156270519,This year,Mar
+4,"Hardware, Embedded & Robotics",419,7249,5.78010760104842,This year,Apr
+5,"Hardware, Embedded & Robotics",540,8103,6.664198445020363,This year,May
+6,"Hardware, Embedded & Robotics",751,12576,5.971692111959288,This year,Jun
+7,"Hardware, Embedded & Robotics",1279,18036,7.091372809935684,This year,Jul
+8,"Hardware, Embedded & Robotics",1782,29279,6.086273438300489,This year,Aug
+9,"Hardware, Embedded & Robotics",2662,42656,6.240622655663916,This year,Sep
+10,"Hardware, Embedded & Robotics",4805,72533,6.624570884976494,This year,Oct
+11,"Hardware, Embedded & Robotics",7362,124531,5.911781002320708,This year,Nov
+0,ML Engineer,20,2581,0.7748934521503293,Last year,Dec
+1,ML Engineer,23,1006,2.286282306163022,Last year,Jan
+2,ML Engineer,16,1047,1.5281757402101241,Last year,Feb
+3,ML Engineer,21,1045,2.0095693779904304,Last year,Mar
+4,ML Engineer,27,1096,2.4635036496350367,Last year,Apr
+5,ML Engineer,24,1260,1.9047619047619049,Last year,May
+6,ML Engineer,27,1408,1.9176136363636365,Last year,Jun
+7,ML Engineer,34,1718,1.979045401629802,Last year,Jul
+8,ML Engineer,43,1582,2.718078381795196,Last year,Aug
+9,ML Engineer,56,2110,2.654028436018957,Last year,Sep
+10,ML Engineer,47,2117,2.220122815304676,Last year,Oct
+11,ML Engineer,50,2319,2.1561017680034498,Last year,Nov
+0,ML Engineer,50,2341,2.135839384878257,This year,Dec
+1,ML Engineer,91,4394,2.0710059171597637,This year,Jan
+2,ML Engineer,112,7807,1.4346099654156528,This year,Feb
+3,ML Engineer,165,6092,2.7084701247537755,This year,Mar
+4,ML Engineer,207,7249,2.8555662850048282,This year,Apr
+5,ML Engineer,220,8103,2.7150438109342216,This year,May
+6,ML Engineer,311,12576,2.4729643765903306,This year,Jun
+7,ML Engineer,342,18036,1.8962075848303395,This year,Jul
+8,ML Engineer,666,29279,2.2746678506779605,This year,Aug
+9,ML Engineer,838,42656,1.9645536384096025,This year,Sep
+10,ML Engineer,1329,72533,1.8322694497676921,This year,Oct
+11,ML Engineer,1805,124531,1.44943829247336,This year,Nov
+0,"Product, Project & Design",98,2581,3.7969779155366137,Last year,Dec
+1,"Product, Project & Design",27,1006,2.68389662027833,Last year,Jan
+2,"Product, Project & Design",37,1047,3.5339063992359123,Last year,Feb
+3,"Product, Project & Design",27,1045,2.583732057416268,Last year,Mar
+4,"Product, Project & Design",37,1096,3.375912408759124,Last year,Apr
+5,"Product, Project & Design",43,1260,3.4126984126984126,Last year,May
+6,"Product, Project & Design",56,1408,3.977272727272727,Last year,Jun
+7,"Product, Project & Design",61,1718,3.5506402793946448,Last year,Jul
+8,"Product, Project & Design",61,1582,3.8558786346396965,Last year,Aug
+9,"Product, Project & Design",67,2110,3.175355450236967,Last year,Sep
+10,"Product, Project & Design",84,2117,3.9678790741615497,Last year,Oct
+11,"Product, Project & Design",90,2319,3.8809831824062093,Last year,Nov
+0,"Product, Project & Design",87,2341,3.7163605296881674,This year,Dec
+1,"Product, Project & Design",159,4394,3.618570778334092,This year,Jan
+2,"Product, Project & Design",179,7807,2.2928141411553735,This year,Feb
+3,"Product, Project & Design",264,6092,4.333552199606041,This year,Mar
+4,"Product, Project & Design",308,7249,4.24886191198786,This year,Apr
+5,"Product, Project & Design",336,8103,4.146612365790448,This year,May
+6,"Product, Project & Design",497,12576,3.9519720101781166,This year,Jun
+7,"Product, Project & Design",775,18036,4.296961632290974,This year,Jul
+8,"Product, Project & Design",1455,29279,4.969432016120769,This year,Aug
+9,"Product, Project & Design",2031,42656,4.7613465866466615,This year,Sep
+10,"Product, Project & Design",3811,72533,5.254160175368453,This year,Oct
+11,"Product, Project & Design",6272,124531,5.0364969365057695,This year,Nov
+0,QA & IT Ops,197,2581,7.632700503680743,Last year,Dec
+1,QA & IT Ops,70,1006,6.958250497017893,Last year,Jan
+2,QA & IT Ops,58,1047,5.5396370582617,Last year,Feb
+3,QA & IT Ops,82,1045,7.84688995215311,Last year,Mar
+4,QA & IT Ops,80,1096,7.2992700729927,Last year,Apr
+5,QA & IT Ops,100,1260,7.936507936507936,Last year,May
+6,QA & IT Ops,86,1408,6.107954545454546,Last year,Jun
+7,QA & IT Ops,160,1718,9.31315483119907,Last year,Jul
+8,QA & IT Ops,116,1582,7.332490518331227,Last year,Aug
+9,QA & IT Ops,132,2110,6.2559241706161135,Last year,Sep
+10,QA & IT Ops,134,2117,6.329711856400568,Last year,Oct
+11,QA & IT Ops,163,2319,7.028891763691246,Last year,Nov
+0,QA & IT Ops,167,2341,7.133703545493379,This year,Dec
+1,QA & IT Ops,267,4394,6.0764679107874375,This year,Jan
+2,QA & IT Ops,266,7807,3.4071986678621746,This year,Feb
+3,QA & IT Ops,434,6092,7.1240971766250825,This year,Mar
+4,QA & IT Ops,477,7249,6.580217961098082,This year,Apr
+5,QA & IT Ops,487,8103,6.010119708749846,This year,May
+6,QA & IT Ops,700,12576,5.566157760814249,This year,Jun
+7,QA & IT Ops,1282,18036,7.108006209802617,This year,Jul
+8,QA & IT Ops,1855,29279,6.33559889340483,This year,Aug
+9,QA & IT Ops,2747,42656,6.439891222805702,This year,Sep
+10,QA & IT Ops,5052,72533,6.965105538168833,This year,Oct
+11,QA & IT Ops,9238,124531,7.418233211007701,This year,Nov
+0,Software Engineering,937,2581,36.30375823324293,Last year,Dec
+1,Software Engineering,508,1006,50.49701789264414,Last year,Jan
+2,Software Engineering,477,1047,45.55873925501432,Last year,Feb
+3,Software Engineering,482,1045,46.124401913875595,Last year,Mar
+4,Software Engineering,474,1096,43.24817518248175,Last year,Apr
+5,Software Engineering,534,1260,42.38095238095238,Last year,May
+6,Software Engineering,661,1408,46.94602272727273,Last year,Jun
+7,Software Engineering,797,1718,46.39115250291036,Last year,Jul
+8,Software Engineering,697,1582,44.05815423514539,Last year,Aug
+9,Software Engineering,1018,2110,48.24644549763033,Last year,Sep
+10,Software Engineering,940,2117,44.40245630609353,Last year,Oct
+11,Software Engineering,1053,2319,45.40750323415265,Last year,Nov
+0,Software Engineering,1057,2341,45.151644596326356,This year,Dec
+1,Software Engineering,1865,4394,42.44424214838416,This year,Jan
+2,Software Engineering,1878,7807,24.055334955808892,This year,Feb
+3,Software Engineering,2602,6092,42.711753118844385,This year,Mar
+4,Software Engineering,3134,7249,43.233549455097254,This year,Apr
+5,Software Engineering,3317,8103,40.935456003949156,This year,May
+6,Software Engineering,5094,12576,40.50572519083969,This year,Jun
+7,Software Engineering,7411,18036,41.090042137946334,This year,Jul
+8,Software Engineering,12015,29279,41.03623757641996,This year,Aug
+9,Software Engineering,17591,42656,41.239216054013504,This year,Sep
+10,Software Engineering,28445,72533,39.21663242937697,This year,Oct
+11,Software Engineering,46648,124531,37.45894596526166,This year,Nov
+0,Solutions & Field Engineering,143,2581,5.540488182874855,Last year,Dec
+1,Solutions & Field Engineering,22,1006,2.1868787276341948,Last year,Jan
+2,Solutions & Field Engineering,30,1047,2.865329512893983,Last year,Feb
+3,Solutions & Field Engineering,30,1045,2.8708133971291865,Last year,Mar
+4,Solutions & Field Engineering,30,1096,2.737226277372263,Last year,Apr
+5,Solutions & Field Engineering,46,1260,3.650793650793651,Last year,May
+6,Solutions & Field Engineering,38,1408,2.6988636363636362,Last year,Jun
+7,Solutions & Field Engineering,47,1718,2.7357392316647267,Last year,Jul
+8,Solutions & Field Engineering,67,1582,4.235145385587864,Last year,Aug
+9,Solutions & Field Engineering,61,2110,2.890995260663507,Last year,Sep
+10,Solutions & Field Engineering,80,2117,3.7789324515824276,Last year,Oct
+11,Solutions & Field Engineering,97,2319,4.182837429926693,Last year,Nov
+0,Solutions & Field Engineering,91,2341,3.8872276804784276,This year,Dec
+1,Solutions & Field Engineering,199,4394,4.528903049613109,This year,Jan
+2,Solutions & Field Engineering,179,7807,2.2928141411553735,This year,Feb
+3,Solutions & Field Engineering,276,6092,4.530531845042679,This year,Mar
+4,Solutions & Field Engineering,296,7249,4.083321837494827,This year,Apr
+5,Solutions & Field Engineering,364,8103,4.492163396272985,This year,May
+6,Solutions & Field Engineering,504,12576,4.007633587786259,This year,Jun
+7,Solutions & Field Engineering,830,18036,4.601907296518075,This year,Jul
+8,Solutions & Field Engineering,1388,29279,4.740599064175689,This year,Aug
+9,Solutions & Field Engineering,1853,42656,4.344054763690923,This year,Sep
+10,Solutions & Field Engineering,3169,72533,4.369045813629658,This year,Oct
+11,Solutions & Field Engineering,5270,124531,4.231878006279561,This year,Nov

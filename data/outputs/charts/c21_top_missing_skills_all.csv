@@ -1,51 +1,51 @@
 role,skill,share_pct
-AI Engineer,llm,74.8
-AI Engineer,aws,32.3
-AI Engineer,machine learning,29.6
-AI Engineer,azure,25.9
-AI Engineer,ci/cd,24.7
-"Cloud, DevOps & Infra",linux,28.4
-"Cloud, DevOps & Infra",aws,26.2
-"Cloud, DevOps & Infra",ci/cd,22.8
-"Cloud, DevOps & Infra",kubernetes,22.0
-"Cloud, DevOps & Infra",azure,19.1
-Cybersecurity,aws,20.0
-Cybersecurity,azure,14.8
-Cybersecurity,ci/cd,11.0
-Cybersecurity,gcp,10.1
-Cybersecurity,linux,10.0
-Data Analyst,data visualization,33.1
-Data Analyst,power bi,23.1
-Data Analyst,tableau,16.4
-Data Analyst,statistics,14.8
-Data Analyst,azure,7.8
-Data Engineer,etl,41.1
-Data Engineer,aws,34.8
-Data Engineer,azure,32.5
-Data Engineer,ci/cd,29.8
-Data Engineer,databricks,24.5
-"Hardware, Embedded & Robotics",c++,18.8
-"Hardware, Embedded & Robotics",linux,11.5
+AI Engineer,llm,78.0
+AI Engineer,aws,34.9
+AI Engineer,machine learning,31.5
+AI Engineer,azure,31.1
+AI Engineer,ci/cd,29.2
+"Cloud, DevOps & Infra",aws,28.4
+"Cloud, DevOps & Infra",linux,26.8
+"Cloud, DevOps & Infra",ci/cd,26.4
+"Cloud, DevOps & Infra",kubernetes,24.5
+"Cloud, DevOps & Infra",azure,23.0
+Cybersecurity,aws,20.1
+Cybersecurity,azure,16.8
+Cybersecurity,ci/cd,11.8
+Cybersecurity,linux,11.5
+Cybersecurity,gcp,10.6
+Data Analyst,data visualization,35.0
+Data Analyst,power bi,25.9
+Data Analyst,tableau,17.1
+Data Analyst,statistics,16.9
+Data Analyst,azure,9.2
+Data Engineer,etl,42.9
+Data Engineer,azure,35.8
+Data Engineer,aws,35.6
+Data Engineer,ci/cd,32.6
+Data Engineer,databricks,27.2
+"Hardware, Embedded & Robotics",c++,19.2
+"Hardware, Embedded & Robotics",linux,12.0
 "Hardware, Embedded & Robotics",ci/cd,5.6
-"Hardware, Embedded & Robotics",llm,3.1
-"Hardware, Embedded & Robotics",machine learning,3.1
-"Product, Project & Design",llm,13.5
-"Product, Project & Design",data visualization,9.7
-"Product, Project & Design",machine learning,5.6
+"Hardware, Embedded & Robotics",machine learning,3.4
+"Hardware, Embedded & Robotics",llm,3.3
+"Product, Project & Design",llm,14.2
+"Product, Project & Design",data visualization,10.1
+"Product, Project & Design",machine learning,5.7
+"Product, Project & Design",a/b testing,4.8
 "Product, Project & Design",aws,4.5
-"Product, Project & Design",a/b testing,4.5
-QA & IT Ops,ci/cd,14.3
-QA & IT Ops,linux,9.5
-QA & IT Ops,azure,7.8
-QA & IT Ops,java,7.8
-QA & IT Ops,aws,6.9
-Software Engineering,ci/cd,16.1
-Software Engineering,aws,16.0
-Software Engineering,java,13.1
-Software Engineering,azure,10.8
-Software Engineering,llm,10.2
-Solutions & Field Engineering,llm,20.1
-Solutions & Field Engineering,aws,19.6
-Solutions & Field Engineering,azure,15.6
-Solutions & Field Engineering,gcp,12.1
-Solutions & Field Engineering,ci/cd,8.2
+QA & IT Ops,ci/cd,14.6
+QA & IT Ops,linux,10.4
+QA & IT Ops,azure,8.9
+QA & IT Ops,java,8.4
+QA & IT Ops,aws,7.1
+Software Engineering,ci/cd,18.1
+Software Engineering,aws,16.5
+Software Engineering,java,13.9
+Software Engineering,azure,12.4
+Software Engineering,llm,10.7
+Solutions & Field Engineering,llm,20.5
+Solutions & Field Engineering,aws,19.2
+Solutions & Field Engineering,azure,16.1
+Solutions & Field Engineering,gcp,11.6
+Solutions & Field Engineering,ci/cd,8.7

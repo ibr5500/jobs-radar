@@ -1,101 +1,101 @@
 role,company,postings
-AI Engineer,Amazon,150
-AI Engineer,JPMorgan Chase,68
-AI Engineer,OpenAI,60
-AI Engineer,Innodata Inc.,52
-AI Engineer,Anthropic,51
-AI Engineer,BCG,46
-AI Engineer,Apple,43
-AI Engineer,NVIDIA Corporation,33
-AI Engineer,Urban Ridge Supplies,33
-AI Engineer,Fa Ewjt Saasfaprod1,28
-"Cloud, DevOps & Infra",RM Staffing B.V.,3486
-"Cloud, DevOps & Infra",Amazon,1146
+AI Engineer,Amazon,172
+AI Engineer,Accenture,106
+AI Engineer,JPMorgan Chase,83
+AI Engineer,NVIDIA Corporation,78
+AI Engineer,NVIDIA,76
+AI Engineer,Capital One,71
+AI Engineer,Anthropic,70
+AI Engineer,OpenAI,62
+AI Engineer,Innodata Inc.,53
+AI Engineer,Apple,47
+"Cloud, DevOps & Infra",RM Staffing B.V.,3503
+"Cloud, DevOps & Infra",Amazon,1364
 "Cloud, DevOps & Infra",Satori Mortgage,704
-"Cloud, DevOps & Infra",Eeho,418
-"Cloud, DevOps & Infra",Apple,342
-"Cloud, DevOps & Infra",Turner & Townsend,292
-"Cloud, DevOps & Infra",JPMorgan Chase,189
-"Cloud, DevOps & Infra",SpaceX,185
-"Cloud, DevOps & Infra",AECOM,179
-"Cloud, DevOps & Infra",Peraton,160
-Cybersecurity,Amazon,463
-Cybersecurity,Allied Universal,307
-Cybersecurity,Apple,146
-Cybersecurity,Planet Green Search,103
-Cybersecurity,Qualcomm,89
-Cybersecurity,SpaceX,82
-Cybersecurity,SECURITY INDUSTRY SPECIALISTS INC,76
-Cybersecurity,NTT DATA,73
-Cybersecurity,Peraton,70
-Cybersecurity,Edel,61
-Data Analyst,Amazon,135
-Data Analyst,Capco,62
-Data Analyst,Publicis Groupe,52
-Data Analyst,Fa Ewjt Saasfaprod1,45
-Data Analyst,Kingfisher Recruitment,44
-Data Analyst,Sopra Steria,43
-Data Analyst,Nuyew Tech Academy,39
-Data Analyst,Triunity Software,39
-Data Analyst,"Contact Government Services, LLC",38
-Data Analyst,JPMorgan Chase,34
-Data Engineer,Amazon,83
+"Cloud, DevOps & Infra",Eeho,511
+"Cloud, DevOps & Infra",Apple,385
+"Cloud, DevOps & Infra",Turner & Townsend,374
+"Cloud, DevOps & Infra",Accenture,370
+"Cloud, DevOps & Infra",NVIDIA Corporation,317
+"Cloud, DevOps & Infra",NVIDIA,310
+"Cloud, DevOps & Infra",SpaceX,289
+Cybersecurity,Amazon,563
+Cybersecurity,Allied Universal,479
+Cybersecurity,Accenture,310
+Cybersecurity,Target,198
+Cybersecurity,Apple,192
+Cybersecurity,Deloitte US,143
+Cybersecurity,Pwc,140
+Cybersecurity,SpaceX,133
+Cybersecurity,Bah,125
+Cybersecurity,SECURITY INDUSTRY SPECIALISTS INC,117
+Data Analyst,Amazon,153
+Data Analyst,Accenture,101
+Data Analyst,Capco,81
+Data Analyst,Citi,73
+Data Analyst,Publicis Groupe,66
+Data Analyst,Pwc,62
+Data Analyst,Sopra Steria,54
+Data Analyst,Capgemini,51
+Data Analyst,Kingfisher Recruitment,48
+Data Analyst,Ocbc,47
+Data Engineer,Amazon,118
 Data Engineer,"Contact Government Services, LLC",82
-Data Engineer,Fa Ewjt Saasfaprod1,66
+Data Engineer,TECDATA ENGINEERING,81
 Data Engineer,Prolific Academic Ltd,65
-Data Engineer,Capgemini,37
-Data Engineer,NTT DATA,30
-Data Engineer,Inetum,28
-Data Engineer,Devoteam,26
-Data Engineer,Tieto,26
-Data Engineer,Fa Ertb Saasfaprod1,25
-"Hardware, Embedded & Robotics",Amazon,402
-"Hardware, Embedded & Robotics",Apple,217
-"Hardware, Embedded & Robotics",Qualcomm,185
-"Hardware, Embedded & Robotics",Bosch Group,128
-"Hardware, Embedded & Robotics",Anduril Industries,124
-"Hardware, Embedded & Robotics",Northrop Grumman,118
-"Hardware, Embedded & Robotics",SpaceX,108
-"Hardware, Embedded & Robotics",NVIDIA Corporation,101
-"Hardware, Embedded & Robotics",Sargent & Lundy,96
-"Hardware, Embedded & Robotics",Quest Global,92
-"Product, Project & Design",Amazon,467
-"Product, Project & Design",JPMorgan Chase,96
-"Product, Project & Design",Apple,83
+Data Engineer,Fa Ewjt Saasfaprod1,63
+Data Engineer,Capgemini,55
+Data Engineer,Accenture,46
+Data Engineer,Bah,45
+Data Engineer,Inetum,38
+Data Engineer,Sopra Steria,36
+"Hardware, Embedded & Robotics",Amazon,447
+"Hardware, Embedded & Robotics",Apple,255
+"Hardware, Embedded & Robotics",NVIDIA Corporation,240
+"Hardware, Embedded & Robotics",NVIDIA,230
+"Hardware, Embedded & Robotics",Qualcomm,211
+"Hardware, Embedded & Robotics",Sargent & Lundy,166
+"Hardware, Embedded & Robotics",RTX,155
+"Hardware, Embedded & Robotics",Bosch Group,148
+"Hardware, Embedded & Robotics",Blueorigin,147
+"Hardware, Embedded & Robotics",SpaceX,144
+"Product, Project & Design",Amazon,555
+"Product, Project & Design",JPMorgan Chase,125
+"Product, Project & Design",Apple,88
 "Product, Project & Design",Prolific Academic Ltd,76
-"Product, Project & Design",OKX,56
-"Product, Project & Design",Anduril Industries,54
-"Product, Project & Design",Fa Ertb Saasfaprod1,45
-"Product, Project & Design",Hcbt,44
-"Product, Project & Design",GovTech,41
-"Product, Project & Design","Contact Government Services, LLC",40
-QA & IT Ops,Brinker International,214
-QA & IT Ops,Amazon,189
-QA & IT Ops,Apple,112
-QA & IT Ops,Qualcomm,98
-QA & IT Ops,Northrop Grumman,90
-QA & IT Ops,Staley Technologies,74
-QA & IT Ops,Anduril Industries,71
-QA & IT Ops,Bosch Group,53
-QA & IT Ops,Renesas Electronics,47
-QA & IT Ops,SpaceX,47
-Software Engineering,Amazon,1375
-Software Engineering,Apple,674
-Software Engineering,Micron Technology,613
-Software Engineering,Northrop Grumman,565
-Software Engineering,Speechify,483
-Software Engineering,Qualcomm,459
-Software Engineering,Anduril Industries,458
-Software Engineering,Sargent & Lundy,458
-Software Engineering,SpaceX,431
-Software Engineering,Emit,419
-Solutions & Field Engineering,Amazon,245
-Solutions & Field Engineering,Databricks,176
-Solutions & Field Engineering,Cloudflare,54
-Solutions & Field Engineering,BCG,49
-Solutions & Field Engineering,HPE,49
-Solutions & Field Engineering,Apple,48
-Solutions & Field Engineering,Eaton,47
-Solutions & Field Engineering,Egup,42
-Solutions & Field Engineering,Cisco,39
-Solutions & Field Engineering,Edel,39
+"Product, Project & Design",Anduril Industries,60
+"Product, Project & Design",Microsoft,55
+"Product, Project & Design",Hcbt,54
+"Product, Project & Design",OKX,52
+"Product, Project & Design",Walmart,49
+"Product, Project & Design",Capital One,47
+QA & IT Ops,Amazon,287
+QA & IT Ops,Brinker International,237
+QA & IT Ops,Apple,144
+QA & IT Ops,Qualcomm,111
+QA & IT Ops,Anduril Industries,100
+QA & IT Ops,Ngc,99
+QA & IT Ops,Northrop Grumman,99
+QA & IT Ops,RTX,96
+QA & IT Ops,NVIDIA Corporation,81
+QA & IT Ops,NVIDIA,80
+Software Engineering,Amazon,1668
+Software Engineering,Apple,842
+Software Engineering,Micron Technology,754
+Software Engineering,Micron,714
+Software Engineering,Northrop Grumman,703
+Software Engineering,NVIDIA Corporation,660
+Software Engineering,NVIDIA,641
+Software Engineering,Ngc,634
+Software Engineering,Sargent & Lundy,607
+Software Engineering,Bluelight Consulting,606
+Solutions & Field Engineering,Amazon,315
+Solutions & Field Engineering,Databricks,177
+Solutions & Field Engineering,Applied Materials,136
+Solutions & Field Engineering,Cloudflare,60
+Solutions & Field Engineering,Cisco,58
+Solutions & Field Engineering,NVIDIA,56
+Solutions & Field Engineering,"SMC Corporation of America - US SMC Pneumatics, Inc - CAN",56
+Solutions & Field Engineering,Eaton,55
+Solutions & Field Engineering,Deloitte US,54
+Solutions & Field Engineering,NVIDIA Corporation,54

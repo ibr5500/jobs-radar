@@ -1,51 +1,51 @@
 role,company,postings
-AI Engineer,Amazon,150
-AI Engineer,JPMorgan Chase,68
-AI Engineer,OpenAI,60
-AI Engineer,Innodata Inc.,52
-AI Engineer,Anthropic,51
-AI Engineer,BCG,46
-AI Engineer,Apple,43
-AI Engineer,NVIDIA Corporation,33
-AI Engineer,Urban Ridge Supplies,33
-AI Engineer,Fa Ewjt Saasfaprod1,28
-Data Analyst,Amazon,135
-Data Analyst,Capco,62
-Data Analyst,Publicis Groupe,52
-Data Analyst,Fa Ewjt Saasfaprod1,45
-Data Analyst,Kingfisher Recruitment,44
-Data Analyst,Sopra Steria,43
-Data Analyst,Nuyew Tech Academy,39
-Data Analyst,Triunity Software,39
-Data Analyst,"Contact Government Services, LLC",38
-Data Analyst,JPMorgan Chase,34
-Data Engineer,Amazon,83
+AI Engineer,Amazon,172
+AI Engineer,Accenture,106
+AI Engineer,JPMorgan Chase,83
+AI Engineer,NVIDIA Corporation,78
+AI Engineer,NVIDIA,76
+AI Engineer,Capital One,71
+AI Engineer,Anthropic,70
+AI Engineer,OpenAI,62
+AI Engineer,Innodata Inc.,53
+AI Engineer,Apple,47
+Data Analyst,Amazon,153
+Data Analyst,Accenture,101
+Data Analyst,Capco,81
+Data Analyst,Citi,73
+Data Analyst,Publicis Groupe,66
+Data Analyst,Pwc,62
+Data Analyst,Sopra Steria,54
+Data Analyst,Capgemini,51
+Data Analyst,Kingfisher Recruitment,48
+Data Analyst,Ocbc,47
+Data Engineer,Amazon,118
 Data Engineer,"Contact Government Services, LLC",82
-Data Engineer,Fa Ewjt Saasfaprod1,66
+Data Engineer,TECDATA ENGINEERING,81
 Data Engineer,Prolific Academic Ltd,65
-Data Engineer,Capgemini,37
-Data Engineer,NTT DATA,30
-Data Engineer,Inetum,28
-Data Engineer,Devoteam,26
-Data Engineer,Tieto,26
-Data Engineer,Fa Ertb Saasfaprod1,25
-Data Scientist,Amazon,297
-Data Scientist,Apple,23
-Data Scientist,Micron Technology,20
-Data Scientist,Anthropic,18
-Data Scientist,Microsoft,18
-Data Scientist,"Momentum Engineering, Inc. Openings",17
-Data Scientist,Peraton,17
-Data Scientist,AbbVie,15
-Data Scientist,Fa Ewjt Saasfaprod1,14
-Data Scientist,OpenAI,13
-ML Engineer,Apple,208
-ML Engineer,Amazon,140
+Data Engineer,Fa Ewjt Saasfaprod1,63
+Data Engineer,Capgemini,55
+Data Engineer,Accenture,46
+Data Engineer,Bah,45
+Data Engineer,Inetum,38
+Data Engineer,Sopra Steria,36
+Data Scientist,Amazon,357
+Data Scientist,Bah,42
+Data Scientist,Capital One,36
+Data Scientist,Microsoft,32
+Data Scientist,Walmart,31
+Data Scientist,Apple,28
+Data Scientist,Micron,25
+Data Scientist,NVIDIA Corporation,25
+Data Scientist,Grab,24
+Data Scientist,NVIDIA,24
+ML Engineer,Apple,252
+ML Engineer,Amazon,159
+ML Engineer,JPMorgan Chase,69
 ML Engineer,Prolific Academic Ltd,65
-ML Engineer,TSMG,57
-ML Engineer,JPMorgan Chase,53
-ML Engineer,UnitedHealth Group,50
-ML Engineer,waymo,45
-ML Engineer,Qualcomm,44
-ML Engineer,Reddit,22
-ML Engineer,NVIDIA Corporation,21
+ML Engineer,TSMG,64
+ML Engineer,UnitedHealth Group,62
+ML Engineer,NVIDIA,58
+ML Engineer,NVIDIA Corporation,57
+ML Engineer,Qualcomm,49
+ML Engineer,waymo,40
