@@ -111,24 +111,26 @@ Raw job-posting datasets are noisy: duplicated across job boards and locations, 
 ```text
 .
 ├── notebooks/
-│   ├── 01_cleaning_eda.ipynb            # DuckDB extraction, pandas cleaning, classification & EDA
-│   └── 02_analysis_charts.ipynb         # 12-month analysis, matplotlib figures & Power BI export
+│   ├── Cleaning_(EDA).ipynb            # DuckDB extraction, pandas cleaning, classification & EDA
+│   └── Analysis_Charts.ipynb         # 12-month analysis, matplotlib figures & Power BI export
 ├── data/
 │   ├── raw/                             # all.parquet (source) - gitignored
 │   ├── interim/                         # tech_jobs_raw.parquet, cached benchmark - gitignored
 │   ├── processed/                       # clean_data_jobs.parquet - gitignored
 │   └── outputs/
 │       ├── benchmark_gap.csv
+│       ├── data_funnel.csv              # Row counts for each data-cleaning funnel stage
+│       ├── default_tier_countries.csv   # Country tier assignments used for salary validation
 │       ├── chart_manifest.csv           # Manifest of all generated figures
 │       ├── analysis_run_info.json       # Window boundaries, row counts & thresholds
 │       ├── charts/                      # Underlying CSV data for every chart
 │       ├── figures/                     # Exported PNG charts (_all and _focus)
-│       └── powerbi/
-│           ├── fact_postings.parquet
-│           ├── fact_posting_skill.parquet
-│           ├── dim_country.csv
+│       └── powerbi/                     # Power BI star-schema tables
+│           ├── fact_postings.csv
+│           ├── fact_posting_skill.csv
 │           ├── dim_role.csv
-│           └── dim_seniority.csv
+│           ├── dim_seniority.csv
+│           └── dim_country.csv
 └── README.md
 ```
 
@@ -137,8 +139,8 @@ Raw job-posting datasets are noisy: duplicated across job boards and locations, 
 ## How to Run
 
 1. Place the raw dataset at `data/raw/all.parquet`.
-2. Execute **`notebooks/01_cleaning_eda.ipynb`** from top to bottom to produce `data/processed/clean_data_jobs.parquet`.
-3. Execute **`notebooks/02_analysis_charts.ipynb`** (*Restart and Run All*). Configurable parameters (`WINDOW_MONTHS`, `MIN_N`, focus roles, and `MY_SKILLS`) are centralized in the first code cell.
+2. Execute **`notebooks/Cleaning_(EDA).ipynb`** from top to bottom to produce `data/processed/clean_data_jobs.parquet`.
+3. Execute **`notebooks/Analysis_Charts.ipynb`** (*Restart and Run All*). Configurable parameters (`WINDOW_MONTHS`, `MIN_N`, focus roles, and `MY_SKILLS`) are centralized in the first code cell.
 4. Load the tables in `data/outputs/powerbi/` into Power BI and link relationships on `posting_id`, `country_iso`, `role`, and `skill`. Use `dim_role[is_charted_role]` to exclude `Other / Unclassified` on comparative visuals and `dim_role[is_focus_role]` to isolate core Data & AI/ML roles.
 
 ---
